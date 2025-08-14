@@ -1,0 +1,864 @@
+[0.000000] (-) TimerEvent: {}
+[0.000104] (-) JobUnselected: {'identifier': 'atr_pkg'}
+[0.000128] (-) JobUnselected: {'identifier': 'ssr_pkg'}
+[0.000147] (wpr_simulation2) JobQueued: {'identifier': 'wpr_simulation2', 'dependencies': OrderedDict()}
+[0.000165] (wpr_simulation2) JobStarted: {'identifier': 'wpr_simulation2'}
+[0.007592] (wpr_simulation2) JobProgress: {'identifier': 'wpr_simulation2', 'progress': 'cmake'}
+[0.008009] (wpr_simulation2) Command: {'cmd': ['/usr/bin/cmake', '/home/blizzard/ros2_ws/src/wpr_simulation2', '-DCMAKE_INSTALL_PREFIX=/home/blizzard/ros2_ws/install/wpr_simulation2'], 'cwd': '/home/blizzard/ros2_ws/build/wpr_simulation2', 'env': OrderedDict([('GJS_DEBUG_TOPICS', 'JS ERROR;JS LOG'), ('LESSOPEN', '| /usr/bin/lesspipe %s'), ('HTTPS_PROXY', 'http://127.0.0.1:7890/'), ('no_proxy', 'localhost,127.0.0.0/8,::1'), ('USER', 'blizzard'), ('LC_TIME', 'zh_CN.UTF-8'), ('FONTCONFIG_PATH', '/etc/fonts'), ('all_proxy', 'socks://127.0.0.1:7890/'), ('GIO_MODULE_DIR', '/home/blizzard/snap/code/common/.cache/gio-modules'), ('XDG_SESSION_TYPE', 'x11'), ('GIT_ASKPASS', '/snap/code/202/usr/share/code/resources/app/extensions/git/dist/askpass.sh'), ('GTK_EXE_PREFIX_VSCODE_SNAP_ORIG', ''), ('GDK_BACKEND_VSCODE_SNAP_ORIG', ''), ('SHLVL', '2'), ('LD_LIBRARY_PATH', '/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins::/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:'), ('HOME', '/home/blizzard'), ('CHROME_DESKTOP', 'code.desktop'), ('LOCPATH_VSCODE_SNAP_ORIG', ''), ('OLDPWD', '/home/blizzard/ros2_ws'), ('TERM_PROGRAM_VERSION', '1.102.3'), ('DESKTOP_SESSION', 'ubuntu'), ('GTK_PATH', '/snap/code/202/usr/lib/x86_64-linux-gnu/gtk-3.0'), ('NO_PROXY', 'localhost,127.0.0.0/8,::1'), ('XDG_DATA_HOME_VSCODE_SNAP_ORIG', ''), ('GTK_IM_MODULE_FILE', '/home/blizzard/snap/code/common/.cache/immodules/immodules.cache'), ('GIO_LAUNCHED_DESKTOP_FILE', '/var/lib/snapd/desktop/applications/code_code.desktop'), ('GAZEBO_MASTER_URI', 'http://localhost:11345'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('GSETTINGS_SCHEMA_DIR_VSCODE_SNAP_ORIG', ''), ('VSCODE_GIT_ASKPASS_MAIN', '/snap/code/202/usr/share/code/resources/app/extensions/git/dist/askpass-main.js'), ('LC_MONETARY', 'zh_CN.UTF-8'), ('VSCODE_GIT_ASKPASS_NODE', '/snap/code/202/usr/share/code/code'), ('MANAGERPID', '1571'), ('PYDEVD_DISABLE_FILE_VALIDATION', '1'), ('DBUS_STARTER_BUS_TYPE', 'session'), ('SYSTEMD_EXEC_PID', '1798'), ('BUNDLED_DEBUGPY_PATH', '/home/blizzard/.vscode/extensions/ms-python.debugpy-2025.10.0-linux-x64/bundled/libs/debugpy'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus,guid=bb025825ba579d3fbe8726aa689588e1'), ('COLORTERM', 'truecolor'), ('GIO_LAUNCHED_DESKTOP_FILE_PID', '9633'), ('https_proxy', 'http://127.0.0.1:7890'), ('COLCON_PREFIX_PATH', '/home/blizzard/ros2_ws/install'), ('ROS_DISTRO', 'humble'), ('GTK_IM_MODULE', 'ibus'), ('LOGNAME', 'blizzard'), ('ALL_PROXY', 'socks://127.0.0.1:7890/'), ('http_proxy', 'http://127.0.0.1:7890'), ('JOURNAL_STREAM', '8:12070'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_CONFIG_DIRS_VSCODE_SNAP_ORIG', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('XDG_SESSION_CLASS', 'user'), ('XDG_DATA_DIRS_VSCODE_SNAP_ORIG', '/usr/share/ubuntu:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('USERNAME', 'blizzard'), ('TERM', 'xterm-256color'), ('GAZEBO_MODEL_PATH', '/usr/share/gazebo-11/models:/usr/share/gazebo-11/models:'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('WINDOWPATH', '2'), ('OGRE_RESOURCE_PATH', '/usr/lib/x86_64-linux-gnu/OGRE-1.9.0'), ('PATH', '/opt/ros/humble/bin:/home/blizzard/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin:/home/blizzard/.vscode/extensions/ms-python.debugpy-2025.10.0-linux-x64/bundled/scripts/noConfigScripts:/home/blizzard/.config/Code/User/globalStorage/github.copilot-chat/debugCommand'), ('SESSION_MANAGER', 'local/blizzard-Legion-Y7000-2019-PG0:@/tmp/.ICE-unix/1798,unix/blizzard-Legion-Y7000-2019-PG0:/tmp/.ICE-unix/1798'), ('GTK_EXE_PREFIX', '/snap/code/202/usr'), ('INVOCATION_ID', '92824f3183364ea5bee189379d912596'), ('XDG_MENU_PREFIX', 'gnome-'), ('LC_ADDRESS', 'zh_CN.UTF-8'), ('BAMF_DESKTOP_FILE_HINT', '/var/lib/snapd/desktop/applications/code_code.desktop'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/fcb3fe10_a825_441d_bdbe_e7d94a3e187b'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('GDK_BACKEND', 'x11'), ('DISPLAY', ':1'), ('LOCPATH', '/snap/code/202/usr/lib/locale'), ('VSCODE_DEBUGPY_ADAPTER_ENDPOINTS', '/home/blizzard/.vscode/extensions/ms-python.debugpy-2025.10.0-linux-x64/.noConfigDebugAdapterEndpoints/endpoint-f27f754a5ac667b0.txt'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'Unity'), ('LC_TELEPHONE', 'zh_CN.UTF-8'), ('GIO_MODULE_DIR_VSCODE_SNAP_ORIG', ''), ('XDG_DATA_HOME', '/home/blizzard/snap/code/202/.local/share'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/gdm/Xauthority'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('VSCODE_GIT_IPC_HANDLE', '/run/user/1000/vscode-git-c4995358de.sock'), ('GNOME_TERMINAL_SERVICE', ':1.94'), ('TERM_PROGRAM', 'vscode'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('GSETTINGS_SCHEMA_DIR', '/home/blizzard/snap/code/202/.local/share/glib-2.0/schemas'), ('AMENT_PREFIX_PATH', '/home/blizzard/ros2_ws/install/ssr_pkg:/home/blizzard/ros2_ws/install/atr_pkg:/opt/ros/humble'), ('ORIGINAL_XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('SHELL', '/bin/bash'), ('LC_NAME', 'zh_CN.UTF-8'), ('QT_ACCESSIBILITY', '1'), ('NO_AT_BRIDGE', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('GTK_PATH_VSCODE_SNAP_ORIG', ''), ('FONTCONFIG_FILE', '/etc/fonts/fonts.conf'), ('GTK_IM_MODULE_FILE_VSCODE_SNAP_ORIG', ''), ('LC_MEASUREMENT', 'zh_CN.UTF-8'), ('GPG_AGENT_INFO', '/run/user/1000/gnupg/S.gpg-agent:0:1'), ('GAZEBO_RESOURCE_PATH', '/usr/share/gazebo-11:/usr/share/gazebo-11:'), ('GJS_DEBUG_OUTPUT', 'stderr'), ('LC_IDENTIFICATION', 'zh_CN.UTF-8'), ('GAZEBO_MODEL_DATABASE_URI', 'http://models.gazebosim.org'), ('VSCODE_GIT_ASKPASS_EXTRA_ARGS', ''), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/blizzard/ros2_ws/build/wpr_simulation2'), ('LC_ALL', 'en_US.UTF-8'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('GAZEBO_PLUGIN_PATH', '/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:'), ('DBUS_STARTER_ADDRESS', 'unix:path=/run/user/1000/bus,guid=bb025825ba579d3fbe8726aa689588e1'), ('XDG_DATA_DIRS', '/home/blizzard/snap/code/202/.local/share:/home/blizzard/snap/code/202:/snap/code/202/usr/share:/usr/share/ubuntu:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('HTTP_PROXY', 'http://127.0.0.1:7890/'), ('LC_NUMERIC', 'zh_CN.UTF-8'), ('LC_PAPER', 'zh_CN.UTF-8'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/home/blizzard/ros2_ws/install/ssr_pkg:/home/blizzard/ros2_ws/install/atr_pkg:/opt/ros/humble')]), 'shell': False}
+[0.063071] (wpr_simulation2) StdoutLine: {'line': b'-- The C compiler identification is GNU 11.4.0\n'}
+[0.099408] (-) TimerEvent: {}
+[0.111628] (wpr_simulation2) StdoutLine: {'line': b'-- The CXX compiler identification is GNU 11.4.0\n'}
+[0.118664] (wpr_simulation2) StdoutLine: {'line': b'-- Detecting C compiler ABI info\n'}
+[0.174311] (wpr_simulation2) StdoutLine: {'line': b'-- Detecting C compiler ABI info - done\n'}
+[0.181166] (wpr_simulation2) StdoutLine: {'line': b'-- Check for working C compiler: /usr/bin/cc - skipped\n'}
+[0.181747] (wpr_simulation2) StdoutLine: {'line': b'-- Detecting C compile features\n'}
+[0.182222] (wpr_simulation2) StdoutLine: {'line': b'-- Detecting C compile features - done\n'}
+[0.184899] (wpr_simulation2) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info\n'}
+[0.199500] (-) TimerEvent: {}
+[0.250597] (wpr_simulation2) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info - done\n'}
+[0.257743] (wpr_simulation2) StdoutLine: {'line': b'-- Check for working CXX compiler: /usr/bin/c++ - skipped\n'}
+[0.257930] (wpr_simulation2) StdoutLine: {'line': b'-- Detecting CXX compile features\n'}
+[0.258373] (wpr_simulation2) StdoutLine: {'line': b'-- Detecting CXX compile features - done\n'}
+[0.260377] (wpr_simulation2) StdoutLine: {'line': b'-- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)\n'}
+[0.299624] (-) TimerEvent: {}
+[0.391234] (wpr_simulation2) StdoutLine: {'line': b'-- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter \n'}
+[0.399712] (-) TimerEvent: {}
+[0.482489] (wpr_simulation2) StdoutLine: {'line': b'-- Found gazebo_ros_pkgs: 3.9.0 (/opt/ros/humble/share/gazebo_ros_pkgs/cmake)\n'}
+[0.483865] (wpr_simulation2) StdoutLine: {'line': b'-- Found geometry_msgs: 4.9.0 (/opt/ros/humble/share/geometry_msgs/cmake)\n'}
+[0.499858] (-) TimerEvent: {}
+[0.524560] (wpr_simulation2) StdoutLine: {'line': b'-- Found rosidl_generator_c: 3.1.7 (/opt/ros/humble/share/rosidl_generator_c/cmake)\n'}
+[0.530163] (wpr_simulation2) StdoutLine: {'line': b'-- Found rosidl_adapter: 3.1.7 (/opt/ros/humble/share/rosidl_adapter/cmake)\n'}
+[0.539575] (wpr_simulation2) StdoutLine: {'line': b'-- Found rosidl_generator_cpp: 3.1.7 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)\n'}
+[0.552627] (wpr_simulation2) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[0.568794] (wpr_simulation2) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[0.599934] (-) TimerEvent: {}
+[0.610604] (wpr_simulation2) StdoutLine: {'line': b'-- Found nav_msgs: 4.9.0 (/opt/ros/humble/share/nav_msgs/cmake)\n'}
+[0.628727] (wpr_simulation2) StdoutLine: {'line': b'-- Found rclcpp: 16.0.14 (/opt/ros/humble/share/rclcpp/cmake)\n'}
+[0.673521] (wpr_simulation2) StdoutLine: {'line': b'-- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)\n'}
+[0.675960] (wpr_simulation2) StdoutLine: {'line': b'-- Found rmw_fastrtps_cpp: 6.2.8 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)\n'}
+[0.700022] (-) TimerEvent: {}
+[0.753159] (wpr_simulation2) StdoutLine: {'line': b'-- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.2")  \n'}
+[0.779385] (wpr_simulation2) StdoutLine: {'line': b'-- Found FastRTPS: /opt/ros/humble/include  \n'}
+[0.800172] (-) TimerEvent: {}
+[0.820704] (wpr_simulation2) StdoutLine: {'line': b"-- Using RMW implementation 'rmw_fastrtps_cpp' as default\n"}
+[0.829116] (wpr_simulation2) StdoutLine: {'line': b'-- Looking for pthread.h\n'}
+[0.892416] (wpr_simulation2) StdoutLine: {'line': b'-- Looking for pthread.h - found\n'}
+[0.892632] (wpr_simulation2) StdoutLine: {'line': b'-- Performing Test CMAKE_HAVE_LIBC_PTHREAD\n'}
+[0.900291] (-) TimerEvent: {}
+[0.954608] (wpr_simulation2) StdoutLine: {'line': b'-- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success\n'}
+[0.955563] (wpr_simulation2) StdoutLine: {'line': b'-- Found Threads: TRUE  \n'}
+[0.994566] (wpr_simulation2) StdoutLine: {'line': b'-- Found rclpy: 3.3.17 (/opt/ros/humble/share/rclpy/cmake)\n'}
+[0.996011] (wpr_simulation2) StdoutLine: {'line': b'-- Found rclcpp_action: 16.0.14 (/opt/ros/humble/share/rclcpp_action/cmake)\n'}
+[1.000388] (-) TimerEvent: {}
+[1.034662] (wpr_simulation2) StdoutLine: {'line': b'-- Found sensor_msgs: 4.9.0 (/opt/ros/humble/share/sensor_msgs/cmake)\n'}
+[1.052902] (wpr_simulation2) StdoutLine: {'line': b'-- Found tf2_geometry_msgs: 0.25.15 (/opt/ros/humble/share/tf2_geometry_msgs/cmake)\n'}
+[1.067554] (wpr_simulation2) StdoutLine: {'line': b'-- Found eigen3_cmake_module: 0.1.1 (/opt/ros/humble/share/eigen3_cmake_module/cmake)\n'}
+[1.068808] (wpr_simulation2) StdoutLine: {'line': b'-- Found Eigen3: TRUE (found version "3.4.0") \n'}
+[1.068935] (wpr_simulation2) StdoutLine: {'line': b'-- Ensuring Eigen3 include directory is part of orocos-kdl CMake target\n'}
+[1.100488] (-) TimerEvent: {}
+[1.143661] (wpr_simulation2) StdoutLine: {'line': b'-- Found nav2_msgs: 1.1.18 (/opt/ros/humble/share/nav2_msgs/cmake)\n'}
+[1.170335] (wpr_simulation2) StdoutLine: {'line': b'-- Found cv_bridge: 3.2.1 (/opt/ros/humble/share/cv_bridge/cmake)\n'}
+[1.178028] (wpr_simulation2) StdoutLine: {'line': b'-- Found image_transport: 3.1.12 (/opt/ros/humble/share/image_transport/cmake)\n'}
+[1.200050] (wpr_simulation2) StdoutLine: {'line': b'-- Found OpenCV: /usr/local (found version "4.4.0") \n'}
+[1.200553] (-) TimerEvent: {}
+[1.201806] (wpr_simulation2) StdoutLine: {'line': b'-- Found pcl_conversions: 2.4.5 (/opt/ros/humble/share/pcl_conversions/cmake)\n'}
+[1.238450] (wpr_simulation2) StdoutLine: {'line': b"-- Checking for module 'eigen3'\n"}
+[1.249167] (wpr_simulation2) StdoutLine: {'line': b'--   Found eigen3, version 3.4.0\n'}
+[1.274981] (wpr_simulation2) StdoutLine: {'line': b'-- Found Eigen: /usr/include/eigen3 (Required is at least version "3.1") \n'}
+[1.275122] (wpr_simulation2) StdoutLine: {'line': b'-- Eigen found (include: /usr/include/eigen3, version: 3.4.0)\n'}
+[1.300694] (-) TimerEvent: {}
+[1.308918] (wpr_simulation2) StdoutLine: {'line': b"-- Checking for module 'flann'\n"}
+[1.320410] (wpr_simulation2) StdoutLine: {'line': b'--   Found flann, version 1.9.1\n'}
+[1.349137] (wpr_simulation2) StdoutLine: {'line': b'-- Found FLANN: /usr/lib/x86_64-linux-gnu/libflann_cpp.so  \n'}
+[1.349301] (wpr_simulation2) StdoutLine: {'line': b'-- FLANN found (include: /usr/include, lib: /usr/lib/x86_64-linux-gnu/libflann_cpp.so)\n'}
+[1.400834] (-) TimerEvent: {}
+[1.501110] (-) TimerEvent: {}
+[1.601423] (-) TimerEvent: {}
+[1.701657] (-) TimerEvent: {}
+[1.801891] (-) TimerEvent: {}
+[1.902130] (-) TimerEvent: {}
+[2.002408] (-) TimerEvent: {}
+[2.102716] (-) TimerEvent: {}
+[2.156480] (wpr_simulation2) StdoutLine: {'line': b"-- Checking for module 'libusb-1.0'\n"}
+[2.168612] (wpr_simulation2) StdoutLine: {'line': b'--   Found libusb-1.0, version 1.0.25\n'}
+[2.197397] (wpr_simulation2) StdoutLine: {'line': b'-- Found libusb: /usr/lib/x86_64-linux-gnu/libusb-1.0.so  \n'}
+[2.198500] (wpr_simulation2) StdoutLine: {'line': b'-- OpenNI found (version: 1.5.4.0, include: /usr/include/ni, lib: /usr/lib/libOpenNI.so;libusb::libusb)\n'}
+[2.202834] (-) TimerEvent: {}
+[2.242929] (wpr_simulation2) StdoutLine: {'line': b'-- OpenNI2 found (version: 2.2.0.33, include: /usr/include/openni2, lib: /usr/lib/x86_64-linux-gnu/libOpenNI2.so;libusb::libusb)\n'}
+[2.302934] (-) TimerEvent: {}
+[2.380142] (wpr_simulation2) StdoutLine: {'line': b'-- Eigen found (include: /usr/include/eigen3, version: 3.4.0)\n'}
+[2.385876] (wpr_simulation2) StdoutLine: {'line': b'-- OpenNI found (version: 1.5.4.0, include: /usr/include/ni, lib: /usr/lib/libOpenNI.so;libusb::libusb)\n'}
+[2.390631] (wpr_simulation2) StdoutLine: {'line': b'-- OpenNI2 found (version: 2.2.0.33, include: /usr/include/openni2, lib: /usr/lib/x86_64-linux-gnu/libOpenNI2.so;libusb::libusb)\n'}
+[2.403023] (-) TimerEvent: {}
+[2.503287] (-) TimerEvent: {}
+[2.533375] (wpr_simulation2) StdoutLine: {'line': b'-- Found Qhull version 8.0.2\n'}
+[2.603422] (-) TimerEvent: {}
+[2.679366] (wpr_simulation2) StdoutLine: {'line': b'-- OpenNI found (version: 1.5.4.0, include: /usr/include/ni, lib: /usr/lib/libOpenNI.so;libusb::libusb)\n'}
+[2.703558] (-) TimerEvent: {}
+[2.803894] (-) TimerEvent: {}
+[2.808929] (wpr_simulation2) StdoutLine: {'line': b'-- Found PCL_COMMON: /usr/lib/x86_64-linux-gnu/libpcl_common.so  \n'}
+[2.809790] (wpr_simulation2) StdoutLine: {'line': b'-- Found PCL_KDTREE: /usr/lib/x86_64-linux-gnu/libpcl_kdtree.so  \n'}
+[2.810857] (wpr_simulation2) StdoutLine: {'line': b'-- Found PCL_OCTREE: /usr/lib/x86_64-linux-gnu/libpcl_octree.so  \n'}
+[2.811691] (wpr_simulation2) StdoutLine: {'line': b'-- Found PCL_SEARCH: /usr/lib/x86_64-linux-gnu/libpcl_search.so  \n'}
+[2.812539] (wpr_simulation2) StdoutLine: {'line': b'-- Found PCL_SAMPLE_CONSENSUS: /usr/lib/x86_64-linux-gnu/libpcl_sample_consensus.so  \n'}
+[2.813414] (wpr_simulation2) StdoutLine: {'line': b'-- Found PCL_FILTERS: /usr/lib/x86_64-linux-gnu/libpcl_filters.so  \n'}
+[2.813778] (wpr_simulation2) StdoutLine: {'line': b'-- Found PCL_2D: /usr/include/pcl-1.12  \n'}
+[2.814128] (wpr_simulation2) StdoutLine: {'line': b'-- Found PCL_GEOMETRY: /usr/include/pcl-1.12  \n'}
+[2.814918] (wpr_simulation2) StdoutLine: {'line': b'-- Found PCL_IO: /usr/lib/x86_64-linux-gnu/libpcl_io.so  \n'}
+[2.815828] (wpr_simulation2) StdoutLine: {'line': b'-- Found PCL_FEATURES: /usr/lib/x86_64-linux-gnu/libpcl_features.so  \n'}
+[2.816735] (wpr_simulation2) StdoutLine: {'line': b'-- Found PCL_ML: /usr/lib/x86_64-linux-gnu/libpcl_ml.so  \n'}
+[2.817740] (wpr_simulation2) StdoutLine: {'line': b'-- Found PCL_SEGMENTATION: /usr/lib/x86_64-linux-gnu/libpcl_segmentation.so  \n'}
+[2.819031] (wpr_simulation2) StdoutLine: {'line': b'-- Found PCL_VISUALIZATION: /usr/lib/x86_64-linux-gnu/libpcl_visualization.so  \n'}
+[2.819990] (wpr_simulation2) StdoutLine: {'line': b'-- Found PCL_SURFACE: /usr/lib/x86_64-linux-gnu/libpcl_surface.so  \n'}
+[2.820920] (wpr_simulation2) StdoutLine: {'line': b'-- Found PCL_REGISTRATION: /usr/lib/x86_64-linux-gnu/libpcl_registration.so  \n'}
+[2.821997] (wpr_simulation2) StdoutLine: {'line': b'-- Found PCL_KEYPOINTS: /usr/lib/x86_64-linux-gnu/libpcl_keypoints.so  \n'}
+[2.823238] (wpr_simulation2) StdoutLine: {'line': b'-- Found PCL_TRACKING: /usr/lib/x86_64-linux-gnu/libpcl_tracking.so  \n'}
+[2.825339] (wpr_simulation2) StdoutLine: {'line': b'-- Found PCL_RECOGNITION: /usr/lib/x86_64-linux-gnu/libpcl_recognition.so  \n'}
+[2.826269] (wpr_simulation2) StdoutLine: {'line': b'-- Found PCL_STEREO: /usr/lib/x86_64-linux-gnu/libpcl_stereo.so  \n'}
+[2.827123] (wpr_simulation2) StdoutLine: {'line': b'-- Found PCL_APPS: /usr/lib/x86_64-linux-gnu/libpcl_apps.so  \n'}
+[2.827783] (wpr_simulation2) StdoutLine: {'line': b'-- Found PCL_IN_HAND_SCANNER: /usr/include/pcl-1.12  \n'}
+[2.828151] (wpr_simulation2) StdoutLine: {'line': b'-- Found PCL_MODELER: /usr/include/pcl-1.12  \n'}
+[2.828487] (wpr_simulation2) StdoutLine: {'line': b'-- Found PCL_POINT_CLOUD_EDITOR: /usr/include/pcl-1.12  \n'}
+[2.829242] (wpr_simulation2) StdoutLine: {'line': b'-- Found PCL_OUTOFCORE: /usr/lib/x86_64-linux-gnu/libpcl_outofcore.so  \n'}
+[2.830177] (wpr_simulation2) StdoutLine: {'line': b'-- Found PCL_PEOPLE: /usr/lib/x86_64-linux-gnu/libpcl_people.so  \n'}
+[2.833328] (wpr_simulation2) StdoutLine: {'line': b'-- Found pcl_ros: 2.4.5 (/opt/ros/humble/share/pcl_ros/cmake)\n'}
+[2.845980] (wpr_simulation2) StdoutLine: {'line': b'-- Found visualization_msgs: 4.9.0 (/opt/ros/humble/share/visualization_msgs/cmake)\n'}
+[2.866179] (wpr_simulation2) StdoutLine: {'line': b'-- Found rosidl_default_generators: 1.2.0 (/opt/ros/humble/share/rosidl_default_generators/cmake)\n'}
+[2.903977] (-) TimerEvent: {}
+[3.004225] (-) TimerEvent: {}
+[3.104461] (-) TimerEvent: {}
+[3.110346] (wpr_simulation2) StdoutLine: {'line': b'-- Found ament_cmake_ros: 0.10.0 (/opt/ros/humble/share/ament_cmake_ros/cmake)\n'}
+[3.204554] (-) TimerEvent: {}
+[3.304831] (-) TimerEvent: {}
+[3.405063] (-) TimerEvent: {}
+[3.428510] (wpr_simulation2) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[3.505188] (-) TimerEvent: {}
+[3.555131] (wpr_simulation2) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[3.574868] (wpr_simulation2) StdoutLine: {'line': b'-- Found PythonInterp: /usr/bin/python3 (found suitable version "3.10.12", minimum required is "3.6") \n'}
+[3.576365] (wpr_simulation2) StdoutLine: {'line': b'-- Found python_cmake_module: 0.10.0 (/opt/ros/humble/share/python_cmake_module/cmake)\n'}
+[3.598816] (wpr_simulation2) StdoutLine: {'line': b'-- Found PythonLibs: /usr/lib/x86_64-linux-gnu/libpython3.10.so (found suitable version "3.10.12", minimum required is "3.5") \n'}
+[3.598972] (wpr_simulation2) StdoutLine: {'line': b'-- Using PYTHON_EXECUTABLE: /usr/bin/python3\n'}
+[3.599030] (wpr_simulation2) StdoutLine: {'line': b'-- Using PYTHON_INCLUDE_DIRS: /usr/include/python3.10\n'}
+[3.599080] (wpr_simulation2) StdoutLine: {'line': b'-- Using PYTHON_LIBRARIES: /usr/lib/x86_64-linux-gnu/libpython3.10.so\n'}
+[3.605333] (-) TimerEvent: {}
+[3.619003] (wpr_simulation2) StdoutLine: {'line': b'-- Found PythonExtra: .so  \n'}
+[3.705468] (-) TimerEvent: {}
+[3.715988] (wpr_simulation2) StdoutLine: {'line': b'-- Found ament_lint_auto: 0.12.14 (/opt/ros/humble/share/ament_lint_auto/cmake)\n'}
+[3.742998] (wpr_simulation2) StdoutLine: {'line': b"-- Added test 'cppcheck' to perform static code analysis on C / C++ code\n"}
+[3.745436] (wpr_simulation2) StdoutLine: {'line': b'-- Configured cppcheck include dirs: /home/blizzard/ros2_ws/src/wpr_simulation2/include\n'}
+[3.745546] (wpr_simulation2) StdoutLine: {'line': b'-- Configured cppcheck exclude dirs and/or files: \n'}
+[3.747386] (wpr_simulation2) StdoutLine: {'line': b"-- Added test 'flake8' to check Python code syntax and style conventions\n"}
+[3.750188] (wpr_simulation2) StdoutLine: {'line': b"-- Added test 'lint_cmake' to check CMake code style\n"}
+[3.751849] (wpr_simulation2) StdoutLine: {'line': b"-- Added test 'pep257' to check Python code against some of the docstring style conventions in PEP 257\n"}
+[3.762479] (wpr_simulation2) StdoutLine: {'line': b"-- Added test 'uncrustify' to check C / C++ code style\n"}
+[3.762608] (wpr_simulation2) StdoutLine: {'line': b'-- Configured uncrustify additional arguments: \n'}
+[3.764122] (wpr_simulation2) StdoutLine: {'line': b"-- Added test 'xmllint' to check XML markup files\n"}
+[3.766512] (wpr_simulation2) StdoutLine: {'line': b'-- Configuring done\n'}
+[3.805605] (-) TimerEvent: {}
+[3.905892] (-) TimerEvent: {}
+[3.965418] (wpr_simulation2) StdoutLine: {'line': b'-- Generating done\n'}
+[4.005986] (-) TimerEvent: {}
+[4.032519] (wpr_simulation2) StdoutLine: {'line': b'-- Build files have been written to: /home/blizzard/ros2_ws/build/wpr_simulation2\n'}
+[4.056140] (wpr_simulation2) CommandEnded: {'returncode': 0}
+[4.056895] (wpr_simulation2) JobProgress: {'identifier': 'wpr_simulation2', 'progress': 'build'}
+[4.057755] (wpr_simulation2) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/blizzard/ros2_ws/build/wpr_simulation2', '--', '-j8', '-l8'], 'cwd': '/home/blizzard/ros2_ws/build/wpr_simulation2', 'env': OrderedDict([('GJS_DEBUG_TOPICS', 'JS ERROR;JS LOG'), ('LESSOPEN', '| /usr/bin/lesspipe %s'), ('HTTPS_PROXY', 'http://127.0.0.1:7890/'), ('no_proxy', 'localhost,127.0.0.0/8,::1'), ('USER', 'blizzard'), ('LC_TIME', 'zh_CN.UTF-8'), ('FONTCONFIG_PATH', '/etc/fonts'), ('all_proxy', 'socks://127.0.0.1:7890/'), ('GIO_MODULE_DIR', '/home/blizzard/snap/code/common/.cache/gio-modules'), ('XDG_SESSION_TYPE', 'x11'), ('GIT_ASKPASS', '/snap/code/202/usr/share/code/resources/app/extensions/git/dist/askpass.sh'), ('GTK_EXE_PREFIX_VSCODE_SNAP_ORIG', ''), ('GDK_BACKEND_VSCODE_SNAP_ORIG', ''), ('SHLVL', '2'), ('LD_LIBRARY_PATH', '/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins::/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:'), ('HOME', '/home/blizzard'), ('CHROME_DESKTOP', 'code.desktop'), ('LOCPATH_VSCODE_SNAP_ORIG', ''), ('OLDPWD', '/home/blizzard/ros2_ws'), ('TERM_PROGRAM_VERSION', '1.102.3'), ('DESKTOP_SESSION', 'ubuntu'), ('GTK_PATH', '/snap/code/202/usr/lib/x86_64-linux-gnu/gtk-3.0'), ('NO_PROXY', 'localhost,127.0.0.0/8,::1'), ('XDG_DATA_HOME_VSCODE_SNAP_ORIG', ''), ('GTK_IM_MODULE_FILE', '/home/blizzard/snap/code/common/.cache/immodules/immodules.cache'), ('GIO_LAUNCHED_DESKTOP_FILE', '/var/lib/snapd/desktop/applications/code_code.desktop'), ('GAZEBO_MASTER_URI', 'http://localhost:11345'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('GSETTINGS_SCHEMA_DIR_VSCODE_SNAP_ORIG', ''), ('VSCODE_GIT_ASKPASS_MAIN', '/snap/code/202/usr/share/code/resources/app/extensions/git/dist/askpass-main.js'), ('LC_MONETARY', 'zh_CN.UTF-8'), ('VSCODE_GIT_ASKPASS_NODE', '/snap/code/202/usr/share/code/code'), ('MANAGERPID', '1571'), ('PYDEVD_DISABLE_FILE_VALIDATION', '1'), ('DBUS_STARTER_BUS_TYPE', 'session'), ('SYSTEMD_EXEC_PID', '1798'), ('BUNDLED_DEBUGPY_PATH', '/home/blizzard/.vscode/extensions/ms-python.debugpy-2025.10.0-linux-x64/bundled/libs/debugpy'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus,guid=bb025825ba579d3fbe8726aa689588e1'), ('COLORTERM', 'truecolor'), ('GIO_LAUNCHED_DESKTOP_FILE_PID', '9633'), ('https_proxy', 'http://127.0.0.1:7890'), ('COLCON_PREFIX_PATH', '/home/blizzard/ros2_ws/install'), ('ROS_DISTRO', 'humble'), ('GTK_IM_MODULE', 'ibus'), ('LOGNAME', 'blizzard'), ('ALL_PROXY', 'socks://127.0.0.1:7890/'), ('http_proxy', 'http://127.0.0.1:7890'), ('JOURNAL_STREAM', '8:12070'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_CONFIG_DIRS_VSCODE_SNAP_ORIG', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('XDG_SESSION_CLASS', 'user'), ('XDG_DATA_DIRS_VSCODE_SNAP_ORIG', '/usr/share/ubuntu:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('USERNAME', 'blizzard'), ('TERM', 'xterm-256color'), ('GAZEBO_MODEL_PATH', '/usr/share/gazebo-11/models:/usr/share/gazebo-11/models:'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('WINDOWPATH', '2'), ('OGRE_RESOURCE_PATH', '/usr/lib/x86_64-linux-gnu/OGRE-1.9.0'), ('PATH', '/opt/ros/humble/bin:/home/blizzard/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin:/home/blizzard/.vscode/extensions/ms-python.debugpy-2025.10.0-linux-x64/bundled/scripts/noConfigScripts:/home/blizzard/.config/Code/User/globalStorage/github.copilot-chat/debugCommand'), ('SESSION_MANAGER', 'local/blizzard-Legion-Y7000-2019-PG0:@/tmp/.ICE-unix/1798,unix/blizzard-Legion-Y7000-2019-PG0:/tmp/.ICE-unix/1798'), ('GTK_EXE_PREFIX', '/snap/code/202/usr'), ('INVOCATION_ID', '92824f3183364ea5bee189379d912596'), ('XDG_MENU_PREFIX', 'gnome-'), ('LC_ADDRESS', 'zh_CN.UTF-8'), ('BAMF_DESKTOP_FILE_HINT', '/var/lib/snapd/desktop/applications/code_code.desktop'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/fcb3fe10_a825_441d_bdbe_e7d94a3e187b'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('GDK_BACKEND', 'x11'), ('DISPLAY', ':1'), ('LOCPATH', '/snap/code/202/usr/lib/locale'), ('VSCODE_DEBUGPY_ADAPTER_ENDPOINTS', '/home/blizzard/.vscode/extensions/ms-python.debugpy-2025.10.0-linux-x64/.noConfigDebugAdapterEndpoints/endpoint-f27f754a5ac667b0.txt'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'Unity'), ('LC_TELEPHONE', 'zh_CN.UTF-8'), ('GIO_MODULE_DIR_VSCODE_SNAP_ORIG', ''), ('XDG_DATA_HOME', '/home/blizzard/snap/code/202/.local/share'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/gdm/Xauthority'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('VSCODE_GIT_IPC_HANDLE', '/run/user/1000/vscode-git-c4995358de.sock'), ('GNOME_TERMINAL_SERVICE', ':1.94'), ('TERM_PROGRAM', 'vscode'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('GSETTINGS_SCHEMA_DIR', '/home/blizzard/snap/code/202/.local/share/glib-2.0/schemas'), ('AMENT_PREFIX_PATH', '/home/blizzard/ros2_ws/install/ssr_pkg:/home/blizzard/ros2_ws/install/atr_pkg:/opt/ros/humble'), ('ORIGINAL_XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('SHELL', '/bin/bash'), ('LC_NAME', 'zh_CN.UTF-8'), ('QT_ACCESSIBILITY', '1'), ('NO_AT_BRIDGE', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('GTK_PATH_VSCODE_SNAP_ORIG', ''), ('FONTCONFIG_FILE', '/etc/fonts/fonts.conf'), ('GTK_IM_MODULE_FILE_VSCODE_SNAP_ORIG', ''), ('LC_MEASUREMENT', 'zh_CN.UTF-8'), ('GPG_AGENT_INFO', '/run/user/1000/gnupg/S.gpg-agent:0:1'), ('GAZEBO_RESOURCE_PATH', '/usr/share/gazebo-11:/usr/share/gazebo-11:'), ('GJS_DEBUG_OUTPUT', 'stderr'), ('LC_IDENTIFICATION', 'zh_CN.UTF-8'), ('GAZEBO_MODEL_DATABASE_URI', 'http://models.gazebosim.org'), ('VSCODE_GIT_ASKPASS_EXTRA_ARGS', ''), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/blizzard/ros2_ws/build/wpr_simulation2'), ('LC_ALL', 'en_US.UTF-8'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('GAZEBO_PLUGIN_PATH', '/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:'), ('DBUS_STARTER_ADDRESS', 'unix:path=/run/user/1000/bus,guid=bb025825ba579d3fbe8726aa689588e1'), ('XDG_DATA_DIRS', '/home/blizzard/snap/code/202/.local/share:/home/blizzard/snap/code/202:/snap/code/202/usr/share:/usr/share/ubuntu:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('HTTP_PROXY', 'http://127.0.0.1:7890/'), ('LC_NUMERIC', 'zh_CN.UTF-8'), ('LC_PAPER', 'zh_CN.UTF-8'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/home/blizzard/ros2_ws/install/ssr_pkg:/home/blizzard/ros2_ws/install/atr_pkg:/opt/ros/humble')]), 'shell': False}
+[4.101660] (wpr_simulation2) StdoutLine: {'line': b'[  1%] \x1b[34m\x1b[1mGenerating C code for ROS interfaces\x1b[0m\n'}
+[4.108894] (-) TimerEvent: {}
+[4.113333] (wpr_simulation2) StdoutLine: {'line': b'[  2%] \x1b[32mBuilding CXX object CMakeFiles/3_my_node.dir/demo_cpp/3_my_node.cpp.o\x1b[0m\n'}
+[4.113627] (wpr_simulation2) StdoutLine: {'line': b'[  3%] \x1b[32mBuilding CXX object CMakeFiles/keyboard_vel_cmd.dir/src/keyboard_vel_cmd.cpp.o\x1b[0m\n'}
+[4.113781] (wpr_simulation2) StdoutLine: {'line': b'[  6%] \x1b[34m\x1b[1mGenerating C++ code for ROS interfaces\x1b[0m\n'}
+[4.114673] (wpr_simulation2) StdoutLine: {'line': b'[  7%] \x1b[32mBuilding CXX object CMakeFiles/wpb_home_mani_sim.dir/src/wpb_home_mani_sim.cpp.o\x1b[0m\n'}
+[4.115158] (wpr_simulation2) StdoutLine: {'line': b'[  6%] \x1b[32mBuilding CXX object CMakeFiles/ball_random_move.dir/src/ball_random_move.cpp.o\x1b[0m\n'}
+[4.122767] (wpr_simulation2) StdoutLine: {'line': b'[  8%] \x1b[32mBuilding CXX object CMakeFiles/3_publisher_node.dir/demo_cpp/3_publisher_node.cpp.o\x1b[0m\n'}
+[4.131275] (wpr_simulation2) StdoutLine: {'line': b'[  8%] Built target ament_cmake_python_copy_wpr_simulation2\n'}
+[4.191672] (wpr_simulation2) StdoutLine: {'line': b'[ 10%] \x1b[32mBuilding CXX object CMakeFiles/3_subscriber_node.dir/demo_cpp/3_subscriber_node.cpp.o\x1b[0m\n'}
+[4.212892] (-) TimerEvent: {}
+[4.313213] (-) TimerEvent: {}
+[4.413565] (-) TimerEvent: {}
+[4.513911] (-) TimerEvent: {}
+[4.614262] (-) TimerEvent: {}
+[4.651053] (wpr_simulation2) StdoutLine: {'line': b'[ 10%] Built target wpr_simulation2__cpp\n'}
+[4.687633] (wpr_simulation2) StdoutLine: {'line': b'[ 11%] \x1b[32mBuilding CXX object CMakeFiles/4_velocity_command.dir/demo_cpp/4_velocity_command.cpp.o\x1b[0m\n'}
+[4.705150] (wpr_simulation2) StdoutLine: {'line': b'[ 12%] \x1b[32mBuilding C object CMakeFiles/wpr_simulation2__rosidl_generator_c.dir/rosidl_generator_c/wpr_simulation2/msg/detail/object__functions.c.o\x1b[0m\n'}
+[4.714366] (-) TimerEvent: {}
+[4.787225] (wpr_simulation2) StdoutLine: {'line': b'[ 13%] \x1b[32m\x1b[1mLinking C shared library libwpr_simulation2__rosidl_generator_c.so\x1b[0m\n'}
+[4.814486] (-) TimerEvent: {}
+[4.846400] (wpr_simulation2) StdoutLine: {'line': b'[ 13%] Built target wpr_simulation2__rosidl_generator_c\n'}
+[4.881263] (wpr_simulation2) StdoutLine: {'line': b'[ 15%] \x1b[32mBuilding CXX object CMakeFiles/5_lidar_data.dir/demo_cpp/5_lidar_data.cpp.o\x1b[0m\n'}
+[4.915951] (-) TimerEvent: {}
+[5.016335] (-) TimerEvent: {}
+[5.116706] (-) TimerEvent: {}
+[5.217093] (-) TimerEvent: {}
+[5.317447] (-) TimerEvent: {}
+[5.418912] (-) TimerEvent: {}
+[5.522919] (-) TimerEvent: {}
+[5.623270] (-) TimerEvent: {}
+[5.725095] (-) TimerEvent: {}
+[5.825880] (-) TimerEvent: {}
+[5.926598] (-) TimerEvent: {}
+[6.027193] (-) TimerEvent: {}
+[6.131047] (-) TimerEvent: {}
+[6.231407] (-) TimerEvent: {}
+[6.333446] (-) TimerEvent: {}
+[6.433793] (-) TimerEvent: {}
+[6.534155] (-) TimerEvent: {}
+[6.634503] (-) TimerEvent: {}
+[6.734851] (-) TimerEvent: {}
+[6.835198] (-) TimerEvent: {}
+[6.935533] (-) TimerEvent: {}
+[7.035964] (-) TimerEvent: {}
+[7.137310] (-) TimerEvent: {}
+[7.239084] (-) TimerEvent: {}
+[7.339802] (-) TimerEvent: {}
+[7.443265] (-) TimerEvent: {}
+[7.543988] (-) TimerEvent: {}
+[7.644797] (-) TimerEvent: {}
+[7.745984] (-) TimerEvent: {}
+[7.846323] (-) TimerEvent: {}
+[7.947079] (-) TimerEvent: {}
+[8.047893] (-) TimerEvent: {}
+[8.148618] (-) TimerEvent: {}
+[8.252292] (-) TimerEvent: {}
+[8.353005] (-) TimerEvent: {}
+[8.453696] (-) TimerEvent: {}
+[8.554423] (-) TimerEvent: {}
+[8.655046] (-) TimerEvent: {}
+[8.755418] (-) TimerEvent: {}
+[8.855773] (-) TimerEvent: {}
+[8.956162] (-) TimerEvent: {}
+[9.056600] (-) TimerEvent: {}
+[9.160092] (-) TimerEvent: {}
+[9.260554] (-) TimerEvent: {}
+[9.360919] (-) TimerEvent: {}
+[9.461270] (-) TimerEvent: {}
+[9.525352] (wpr_simulation2) StdoutLine: {'line': b'[ 16%] \x1b[32m\x1b[1mLinking CXX executable 3_my_node\x1b[0m\n'}
+[9.561386] (-) TimerEvent: {}
+[9.661777] (-) TimerEvent: {}
+[9.742995] (wpr_simulation2) StdoutLine: {'line': b'[ 16%] Built target 3_my_node\n'}
+[9.761892] (-) TimerEvent: {}
+[9.774760] (wpr_simulation2) StdoutLine: {'line': b'[ 17%] \x1b[32mBuilding CXX object CMakeFiles/5_lidar_behavior.dir/demo_cpp/5_lidar_behavior.cpp.o\x1b[0m\n'}
+[9.862003] (-) TimerEvent: {}
+[9.962753] (-) TimerEvent: {}
+[10.063114] (-) TimerEvent: {}
+[10.163482] (-) TimerEvent: {}
+[10.265983] (-) TimerEvent: {}
+[10.366336] (-) TimerEvent: {}
+[10.466706] (-) TimerEvent: {}
+[10.570930] (-) TimerEvent: {}
+[10.671279] (-) TimerEvent: {}
+[10.771885] (-) TimerEvent: {}
+[10.872239] (-) TimerEvent: {}
+[10.972580] (-) TimerEvent: {}
+[11.072929] (-) TimerEvent: {}
+[11.173275] (-) TimerEvent: {}
+[11.273615] (-) TimerEvent: {}
+[11.442321] (-) TimerEvent: {}
+[11.542670] (-) TimerEvent: {}
+[11.643634] (-) TimerEvent: {}
+[11.744020] (-) TimerEvent: {}
+[11.847090] (-) TimerEvent: {}
+[11.947459] (-) TimerEvent: {}
+[12.047805] (-) TimerEvent: {}
+[12.148438] (-) TimerEvent: {}
+[12.236896] (wpr_simulation2) StdoutLine: {'line': b'[ 18%] \x1b[32m\x1b[1mLinking CXX executable keyboard_vel_cmd\x1b[0m\n'}
+[12.249615] (-) TimerEvent: {}
+[12.350189] (-) TimerEvent: {}
+[12.451908] (-) TimerEvent: {}
+[12.552290] (-) TimerEvent: {}
+[12.578415] (wpr_simulation2) StdoutLine: {'line': b'[ 18%] Built target keyboard_vel_cmd\n'}
+[12.586905] (wpr_simulation2) StdoutLine: {'line': b'[ 20%] \x1b[32m\x1b[1mLinking CXX executable ball_random_move\x1b[0m\n'}
+[12.610592] (wpr_simulation2) StdoutLine: {'line': b'[ 21%] \x1b[32mBuilding CXX object CMakeFiles/6_imu_data.dir/demo_cpp/6_imu_data.cpp.o\x1b[0m\n'}
+[12.652412] (-) TimerEvent: {}
+[12.664895] (wpr_simulation2) StdoutLine: {'line': b'[ 22%] \x1b[32m\x1b[1mLinking CXX executable 3_publisher_node\x1b[0m\n'}
+[12.752546] (-) TimerEvent: {}
+[12.854170] (-) TimerEvent: {}
+[12.942116] (wpr_simulation2) StdoutLine: {'line': b'[ 22%] Built target ball_random_move\n'}
+[12.954925] (-) TimerEvent: {}
+[12.977638] (wpr_simulation2) StdoutLine: {'line': b'[ 24%] \x1b[32mBuilding CXX object CMakeFiles/6_imu_behavior.dir/demo_cpp/6_imu_behavior.cpp.o\x1b[0m\n'}
+[12.999923] (wpr_simulation2) StdoutLine: {'line': b'[ 24%] Built target 3_publisher_node\n'}
+[13.031455] (wpr_simulation2) StdoutLine: {'line': b'[ 25%] \x1b[32mBuilding CXX object CMakeFiles/8_waypoint_navigation.dir/demo_cpp/8_waypoint_navigation.cpp.o\x1b[0m\n'}
+[13.055033] (-) TimerEvent: {}
+[13.067059] (wpr_simulation2) StdoutLine: {'line': b'[ 26%] \x1b[32m\x1b[1mLinking CXX executable 4_velocity_command\x1b[0m\n'}
+[13.155176] (-) TimerEvent: {}
+[13.256036] (-) TimerEvent: {}
+[13.356746] (-) TimerEvent: {}
+[13.393798] (wpr_simulation2) StdoutLine: {'line': b'[ 26%] Built target 4_velocity_command\n'}
+[13.427078] (wpr_simulation2) StdoutLine: {'line': b'[ 27%] \x1b[32mBuilding CXX object CMakeFiles/9_cv_image.dir/demo_cpp/9_cv_image.cpp.o\x1b[0m\n'}
+[13.456867] (-) TimerEvent: {}
+[13.560324] (-) TimerEvent: {}
+[13.661094] (-) TimerEvent: {}
+[13.761920] (-) TimerEvent: {}
+[13.862277] (-) TimerEvent: {}
+[13.962650] (-) TimerEvent: {}
+[14.063047] (-) TimerEvent: {}
+[14.164178] (-) TimerEvent: {}
+[14.264564] (-) TimerEvent: {}
+[14.371917] (-) TimerEvent: {}
+[14.480915] (-) TimerEvent: {}
+[14.591097] (-) TimerEvent: {}
+[14.691478] (-) TimerEvent: {}
+[14.791913] (-) TimerEvent: {}
+[14.892617] (-) TimerEvent: {}
+[14.993342] (-) TimerEvent: {}
+[15.094105] (-) TimerEvent: {}
+[15.194872] (-) TimerEvent: {}
+[15.296320] (-) TimerEvent: {}
+[15.396681] (-) TimerEvent: {}
+[15.497046] (-) TimerEvent: {}
+[15.597395] (-) TimerEvent: {}
+[15.697790] (-) TimerEvent: {}
+[15.798912] (-) TimerEvent: {}
+[15.899247] (-) TimerEvent: {}
+[16.000915] (-) TimerEvent: {}
+[16.101255] (-) TimerEvent: {}
+[16.201594] (-) TimerEvent: {}
+[16.301914] (-) TimerEvent: {}
+[16.402243] (-) TimerEvent: {}
+[16.505913] (-) TimerEvent: {}
+[16.606264] (-) TimerEvent: {}
+[16.706604] (-) TimerEvent: {}
+[16.806912] (-) TimerEvent: {}
+[16.907254] (-) TimerEvent: {}
+[17.007593] (-) TimerEvent: {}
+[17.111199] (-) TimerEvent: {}
+[17.211530] (-) TimerEvent: {}
+[17.312305] (-) TimerEvent: {}
+[17.413080] (-) TimerEvent: {}
+[17.514911] (-) TimerEvent: {}
+[17.615672] (-) TimerEvent: {}
+[17.716365] (-) TimerEvent: {}
+[17.817382] (-) TimerEvent: {}
+[17.921087] (-) TimerEvent: {}
+[18.021429] (-) TimerEvent: {}
+[18.121775] (-) TimerEvent: {}
+[18.222126] (-) TimerEvent: {}
+[18.322465] (-) TimerEvent: {}
+[18.422807] (-) TimerEvent: {}
+[18.523154] (-) TimerEvent: {}
+[18.623506] (-) TimerEvent: {}
+[18.723862] (-) TimerEvent: {}
+[18.824209] (-) TimerEvent: {}
+[18.924547] (-) TimerEvent: {}
+[19.025138] (-) TimerEvent: {}
+[19.127244] (-) TimerEvent: {}
+[19.227604] (-) TimerEvent: {}
+[19.327917] (-) TimerEvent: {}
+[19.428249] (-) TimerEvent: {}
+[19.528572] (-) TimerEvent: {}
+[19.628913] (-) TimerEvent: {}
+[19.730917] (-) TimerEvent: {}
+[19.831611] (-) TimerEvent: {}
+[19.932321] (-) TimerEvent: {}
+[20.033005] (-) TimerEvent: {}
+[20.127524] (wpr_simulation2) StdoutLine: {'line': b'[ 29%] \x1b[32m\x1b[1mLinking CXX executable 3_subscriber_node\x1b[0m\n'}
+[20.133127] (-) TimerEvent: {}
+[20.235323] (-) TimerEvent: {}
+[20.335709] (-) TimerEvent: {}
+[20.436102] (-) TimerEvent: {}
+[20.446581] (wpr_simulation2) StdoutLine: {'line': b'[ 30%] \x1b[32m\x1b[1mLinking CXX executable 5_lidar_data\x1b[0m\n'}
+[20.538913] (-) TimerEvent: {}
+[20.639272] (-) TimerEvent: {}
+[20.739685] (-) TimerEvent: {}
+[20.840085] (-) TimerEvent: {}
+[20.937440] (wpr_simulation2) StdoutLine: {'line': b'[ 30%] Built target 3_subscriber_node\n'}
+[20.940193] (-) TimerEvent: {}
+[20.971667] (wpr_simulation2) StdoutLine: {'line': b'[ 31%] \x1b[32mBuilding CXX object CMakeFiles/9_cv_hsv.dir/demo_cpp/9_cv_hsv.cpp.o\x1b[0m\n'}
+[21.040303] (-) TimerEvent: {}
+[21.140909] (-) TimerEvent: {}
+[21.242921] (-) TimerEvent: {}
+[21.292930] (wpr_simulation2) StdoutLine: {'line': b'[ 32%] \x1b[32m\x1b[1mLinking CXX executable wpb_home_mani_sim\x1b[0m\n'}
+[21.330932] (wpr_simulation2) StdoutLine: {'line': b'[ 32%] Built target 5_lidar_data\n'}
+[21.343034] (-) TimerEvent: {}
+[21.365824] (wpr_simulation2) StdoutLine: {'line': b'[ 34%] \x1b[32mBuilding CXX object CMakeFiles/9_cv_follow.dir/demo_cpp/9_cv_follow.cpp.o\x1b[0m\n'}
+[21.443172] (-) TimerEvent: {}
+[21.543580] (-) TimerEvent: {}
+[21.643931] (-) TimerEvent: {}
+[21.744313] (-) TimerEvent: {}
+[21.844995] (-) TimerEvent: {}
+[21.945672] (-) TimerEvent: {}
+[22.046394] (-) TimerEvent: {}
+[22.150914] (-) TimerEvent: {}
+[22.230790] (wpr_simulation2) StdoutLine: {'line': b'[ 34%] Built target wpb_home_mani_sim\n'}
+[22.251046] (-) TimerEvent: {}
+[22.268043] (wpr_simulation2) StdoutLine: {'line': b'[ 35%] \x1b[32mBuilding CXX object CMakeFiles/9_cv_face_detect.dir/demo_cpp/9_cv_face_detect.cpp.o\x1b[0m\n'}
+[22.351161] (-) TimerEvent: {}
+[22.451528] (-) TimerEvent: {}
+[22.551885] (-) TimerEvent: {}
+[22.652255] (-) TimerEvent: {}
+[22.753398] (-) TimerEvent: {}
+[22.853769] (-) TimerEvent: {}
+[22.954135] (-) TimerEvent: {}
+[23.054487] (-) TimerEvent: {}
+[23.154835] (-) TimerEvent: {}
+[23.255798] (-) TimerEvent: {}
+[23.356156] (-) TimerEvent: {}
+[23.457913] (-) TimerEvent: {}
+[23.558260] (-) TimerEvent: {}
+[23.658606] (-) TimerEvent: {}
+[23.759691] (-) TimerEvent: {}
+[23.860050] (-) TimerEvent: {}
+[23.962906] (-) TimerEvent: {}
+[24.063242] (-) TimerEvent: {}
+[24.163582] (-) TimerEvent: {}
+[24.264017] (-) TimerEvent: {}
+[24.364375] (-) TimerEvent: {}
+[24.464731] (-) TimerEvent: {}
+[24.565095] (-) TimerEvent: {}
+[24.665452] (-) TimerEvent: {}
+[24.768913] (-) TimerEvent: {}
+[24.869243] (-) TimerEvent: {}
+[24.969802] (-) TimerEvent: {}
+[25.070145] (-) TimerEvent: {}
+[25.170484] (-) TimerEvent: {}
+[25.274313] (-) TimerEvent: {}
+[25.374654] (-) TimerEvent: {}
+[25.475790] (-) TimerEvent: {}
+[25.576134] (-) TimerEvent: {}
+[25.677163] (-) TimerEvent: {}
+[25.780476] (-) TimerEvent: {}
+[25.881212] (-) TimerEvent: {}
+[25.981546] (-) TimerEvent: {}
+[26.081989] (-) TimerEvent: {}
+[26.182386] (-) TimerEvent: {}
+[26.283066] (-) TimerEvent: {}
+[26.385928] (-) TimerEvent: {}
+[26.462406] (wpr_simulation2) StdoutLine: {'line': b'[ 36%] \x1b[32m\x1b[1mLinking CXX executable 5_lidar_behavior\x1b[0m\n'}
+[26.486040] (-) TimerEvent: {}
+[26.586416] (-) TimerEvent: {}
+[26.687293] (-) TimerEvent: {}
+[26.797922] (-) TimerEvent: {}
+[26.898656] (-) TimerEvent: {}
+[26.999292] (-) TimerEvent: {}
+[27.171918] (-) TimerEvent: {}
+[27.272632] (-) TimerEvent: {}
+[27.341169] (wpr_simulation2) StdoutLine: {'line': b'[ 36%] Built target 5_lidar_behavior\n'}
+[27.373912] (-) TimerEvent: {}
+[27.377899] (wpr_simulation2) StdoutLine: {'line': b'[ 37%] \x1b[32mBuilding CXX object CMakeFiles/10_pc_data.dir/demo_cpp/10_pc_data.cpp.o\x1b[0m\n'}
+[27.474015] (-) TimerEvent: {}
+[27.574338] (-) TimerEvent: {}
+[27.677036] (-) TimerEvent: {}
+[27.779760] (-) TimerEvent: {}
+[27.880917] (-) TimerEvent: {}
+[27.981923] (-) TimerEvent: {}
+[28.082253] (-) TimerEvent: {}
+[28.191670] (-) TimerEvent: {}
+[28.292759] (-) TimerEvent: {}
+[28.393220] (-) TimerEvent: {}
+[28.494815] (-) TimerEvent: {}
+[28.595173] (-) TimerEvent: {}
+[28.698915] (-) TimerEvent: {}
+[28.800908] (-) TimerEvent: {}
+[28.901262] (-) TimerEvent: {}
+[29.001621] (-) TimerEvent: {}
+[29.102028] (-) TimerEvent: {}
+[29.202409] (-) TimerEvent: {}
+[29.303885] (-) TimerEvent: {}
+[29.310267] (wpr_simulation2) StdoutLine: {'line': b'[ 39%] \x1b[32m\x1b[1mLinking CXX executable 8_waypoint_navigation\x1b[0m\n'}
+[29.404933] (-) TimerEvent: {}
+[29.505315] (-) TimerEvent: {}
+[29.534822] (wpr_simulation2) StdoutLine: {'line': b'[ 40%] \x1b[32m\x1b[1mLinking CXX executable 6_imu_behavior\x1b[0m\n'}
+[29.605538] (-) TimerEvent: {}
+[29.705915] (-) TimerEvent: {}
+[29.809135] (-) TimerEvent: {}
+[29.910462] (-) TimerEvent: {}
+[30.011428] (-) TimerEvent: {}
+[30.092024] (wpr_simulation2) StdoutLine: {'line': b'[ 40%] Built target 8_waypoint_navigation\n'}
+[30.113926] (-) TimerEvent: {}
+[30.132968] (wpr_simulation2) StdoutLine: {'line': b'[ 41%] \x1b[32mBuilding CXX object CMakeFiles/10_pc_objects.dir/demo_cpp/10_pc_objects.cpp.o\x1b[0m\n'}
+[30.214034] (-) TimerEvent: {}
+[30.224068] (wpr_simulation2) StdoutLine: {'line': b'[ 43%] \x1b[32m\x1b[1mLinking CXX executable 9_cv_image\x1b[0m\n'}
+[30.314150] (-) TimerEvent: {}
+[30.367804] (wpr_simulation2) StdoutLine: {'line': b'[ 43%] Built target 6_imu_behavior\n'}
+[30.404135] (wpr_simulation2) StdoutLine: {'line': b'[ 44%] \x1b[32mBuilding CXX object CMakeFiles/11_mani_ctrl.dir/demo_cpp/11_mani_ctrl.cpp.o\x1b[0m\n'}
+[30.414283] (-) TimerEvent: {}
+[30.514881] (-) TimerEvent: {}
+[30.582562] (wpr_simulation2) StderrLine: {'line': b'/usr/bin/ld: warning: libopencv_core.so.4.5d, needed by /opt/ros/humble/lib/libcv_bridge.so, may conflict with libopencv_core.so.4.4\n'}
+[30.616915] (-) TimerEvent: {}
+[30.717648] (-) TimerEvent: {}
+[30.818346] (-) TimerEvent: {}
+[30.919100] (-) TimerEvent: {}
+[31.019806] (-) TimerEvent: {}
+[31.120173] (-) TimerEvent: {}
+[31.220916] (-) TimerEvent: {}
+[31.322048] (-) TimerEvent: {}
+[31.422553] (-) TimerEvent: {}
+[31.444805] (wpr_simulation2) StdoutLine: {'line': b'[ 44%] Built target 9_cv_image\n'}
+[31.474114] (wpr_simulation2) StdoutLine: {'line': b'[ 45%] \x1b[32mBuilding CXX object CMakeFiles/12_fetch.dir/demo_cpp/12_fetch.cpp.o\x1b[0m\n'}
+[31.523887] (-) TimerEvent: {}
+[31.538206] (wpr_simulation2) StdoutLine: {'line': b'[ 46%] \x1b[32m\x1b[1mLinking CXX executable 6_imu_data\x1b[0m\n'}
+[31.624924] (-) TimerEvent: {}
+[31.725329] (-) TimerEvent: {}
+[31.825751] (-) TimerEvent: {}
+[31.927786] (-) TimerEvent: {}
+[32.028167] (-) TimerEvent: {}
+[32.128525] (-) TimerEvent: {}
+[32.228893] (-) TimerEvent: {}
+[32.330922] (-) TimerEvent: {}
+[32.431279] (-) TimerEvent: {}
+[32.463743] (wpr_simulation2) StdoutLine: {'line': b'[ 46%] Built target 6_imu_data\n'}
+[32.504815] (wpr_simulation2) StdoutLine: {'line': b'[ 48%] \x1b[32mBuilding CXX object CMakeFiles/demo_nav2_client.dir/demo_cpp/demo_nav2_client.cpp.o\x1b[0m\n'}
+[32.531407] (-) TimerEvent: {}
+[32.631738] (-) TimerEvent: {}
+[32.733441] (-) TimerEvent: {}
+[32.834130] (-) TimerEvent: {}
+[32.935548] (-) TimerEvent: {}
+[33.039298] (-) TimerEvent: {}
+[33.140005] (-) TimerEvent: {}
+[33.240707] (-) TimerEvent: {}
+[33.341443] (-) TimerEvent: {}
+[33.441814] (-) TimerEvent: {}
+[33.542188] (-) TimerEvent: {}
+[33.642545] (-) TimerEvent: {}
+[33.742910] (-) TimerEvent: {}
+[33.843276] (-) TimerEvent: {}
+[33.943632] (-) TimerEvent: {}
+[34.052915] (-) TimerEvent: {}
+[34.153257] (-) TimerEvent: {}
+[34.253624] (-) TimerEvent: {}
+[34.354063] (-) TimerEvent: {}
+[34.454421] (-) TimerEvent: {}
+[34.554786] (-) TimerEvent: {}
+[34.657286] (-) TimerEvent: {}
+[34.758218] (-) TimerEvent: {}
+[34.860610] (-) TimerEvent: {}
+[34.960925] (-) TimerEvent: {}
+[35.061296] (-) TimerEvent: {}
+[35.161627] (-) TimerEvent: {}
+[35.261993] (-) TimerEvent: {}
+[35.362349] (-) TimerEvent: {}
+[35.463257] (-) TimerEvent: {}
+[35.564567] (-) TimerEvent: {}
+[35.665425] (-) TimerEvent: {}
+[35.765876] (-) TimerEvent: {}
+[35.868291] (-) TimerEvent: {}
+[35.969020] (-) TimerEvent: {}
+[36.070339] (-) TimerEvent: {}
+[36.171545] (-) TimerEvent: {}
+[36.273579] (-) TimerEvent: {}
+[36.374307] (-) TimerEvent: {}
+[36.476754] (-) TimerEvent: {}
+[36.577515] (-) TimerEvent: {}
+[36.677887] (-) TimerEvent: {}
+[36.778245] (-) TimerEvent: {}
+[36.878646] (-) TimerEvent: {}
+[36.981091] (-) TimerEvent: {}
+[37.081817] (-) TimerEvent: {}
+[37.182523] (-) TimerEvent: {}
+[37.283196] (-) TimerEvent: {}
+[37.383898] (-) TimerEvent: {}
+[37.484589] (-) TimerEvent: {}
+[37.584918] (-) TimerEvent: {}
+[37.688911] (-) TimerEvent: {}
+[37.789357] (-) TimerEvent: {}
+[37.830992] (wpr_simulation2) StdoutLine: {'line': b'[ 49%] \x1b[32m\x1b[1mLinking CXX executable 9_cv_hsv\x1b[0m\n'}
+[37.889483] (-) TimerEvent: {}
+[37.990164] (-) TimerEvent: {}
+[38.090859] (-) TimerEvent: {}
+[38.191604] (-) TimerEvent: {}
+[38.292390] (-) TimerEvent: {}
+[38.306025] (wpr_simulation2) StderrLine: {'line': b'/usr/bin/ld: warning: libopencv_imgproc.so.4.5d, needed by /opt/ros/humble/lib/libcv_bridge.so, may conflict with libopencv_imgproc.so.4.4\n'}
+[38.306312] (wpr_simulation2) StderrLine: {'line': b'/usr/bin/ld: warning: libopencv_core.so.4.5d, needed by /opt/ros/humble/lib/libcv_bridge.so, may conflict with libopencv_core.so.4.4\n'}
+[38.392500] (-) TimerEvent: {}
+[38.492849] (-) TimerEvent: {}
+[38.593176] (-) TimerEvent: {}
+[38.693517] (-) TimerEvent: {}
+[38.713567] (wpr_simulation2) StdoutLine: {'line': b'[ 50%] \x1b[32m\x1b[1mLinking CXX executable 9_cv_follow\x1b[0m\n'}
+[38.793657] (-) TimerEvent: {}
+[38.894438] (-) TimerEvent: {}
+[38.998578] (-) TimerEvent: {}
+[39.066112] (wpr_simulation2) StdoutLine: {'line': b'[ 51%] \x1b[32m\x1b[1mLinking CXX executable 11_mani_ctrl\x1b[0m\n'}
+[39.098712] (-) TimerEvent: {}
+[39.199571] (-) TimerEvent: {}
+[39.300401] (-) TimerEvent: {}
+[39.312855] (wpr_simulation2) StderrLine: {'line': b'/usr/bin/ld: warning: libopencv_imgproc.so.4.5d, needed by /opt/ros/humble/lib/libcv_bridge.so, may conflict with libopencv_imgproc.so.4.4\n'}
+[39.313082] (wpr_simulation2) StderrLine: {'line': b'/usr/bin/ld: warning: libopencv_core.so.4.5d, needed by /opt/ros/humble/lib/libcv_bridge.so, may conflict with libopencv_core.so.4.4\n'}
+[39.400508] (-) TimerEvent: {}
+[39.421825] (wpr_simulation2) StdoutLine: {'line': b'[ 51%] Built target 9_cv_hsv\n'}
+[39.438385] (wpr_simulation2) StdoutLine: {'line': b'[ 53%] \x1b[34m\x1b[1mGenerating C++ type support dispatch for ROS interfaces\x1b[0m\n'}
+[39.500614] (-) TimerEvent: {}
+[39.555981] (wpr_simulation2) StdoutLine: {'line': b'[ 53%] Built target 11_mani_ctrl\n'}
+[39.578587] (wpr_simulation2) StdoutLine: {'line': b'[ 54%] \x1b[34m\x1b[1mGenerating C type support for eProsima Fast-RTPS\x1b[0m\n'}
+[39.600757] (-) TimerEvent: {}
+[39.701116] (-) TimerEvent: {}
+[39.801442] (-) TimerEvent: {}
+[39.901764] (-) TimerEvent: {}
+[39.908206] (wpr_simulation2) StdoutLine: {'line': b'[ 55%] \x1b[32mBuilding CXX object CMakeFiles/wpr_simulation2__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/wpr_simulation2/msg/object__type_support.cpp.o\x1b[0m\n'}
+[40.001881] (-) TimerEvent: {}
+[40.102230] (-) TimerEvent: {}
+[40.157923] (wpr_simulation2) StdoutLine: {'line': b'[ 56%] \x1b[32mBuilding CXX object CMakeFiles/wpr_simulation2__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/wpr_simulation2/msg/detail/object__type_support_c.cpp.o\x1b[0m\n'}
+[40.204411] (-) TimerEvent: {}
+[40.304779] (-) TimerEvent: {}
+[40.402331] (wpr_simulation2) StdoutLine: {'line': b'[ 58%] \x1b[32m\x1b[1mLinking CXX shared library libwpr_simulation2__rosidl_typesupport_cpp.so\x1b[0m\n'}
+[40.404957] (-) TimerEvent: {}
+[40.418786] (wpr_simulation2) StdoutLine: {'line': b'[ 58%] Built target 9_cv_follow\n'}
+[40.440679] (wpr_simulation2) StdoutLine: {'line': b'[ 59%] \x1b[34m\x1b[1mGenerating C++ type support for eProsima Fast-RTPS\x1b[0m\n'}
+[40.502595] (wpr_simulation2) StdoutLine: {'line': b'[ 59%] Built target wpr_simulation2__rosidl_typesupport_cpp\n'}
+[40.505078] (-) TimerEvent: {}
+[40.540995] (wpr_simulation2) StdoutLine: {'line': b'[ 60%] \x1b[34m\x1b[1mGenerating C introspection for ROS interfaces\x1b[0m\n'}
+[40.606030] (-) TimerEvent: {}
+[40.708916] (-) TimerEvent: {}
+[40.802467] (wpr_simulation2) StdoutLine: {'line': b'[ 62%] \x1b[32m\x1b[1mLinking CXX executable demo_nav2_client\x1b[0m\n'}
+[40.809272] (-) TimerEvent: {}
+[40.883383] (wpr_simulation2) StdoutLine: {'line': b'[ 63%] \x1b[32m\x1b[1mLinking CXX shared library libwpr_simulation2__rosidl_typesupport_fastrtps_c.so\x1b[0m\n'}
+[40.912018] (-) TimerEvent: {}
+[41.015854] (-) TimerEvent: {}
+[41.041080] (wpr_simulation2) StdoutLine: {'line': b'[ 64%] \x1b[32mBuilding CXX object CMakeFiles/wpr_simulation2__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/wpr_simulation2/msg/detail/dds_fastrtps/object__type_support.cpp.o\x1b[0m\n'}
+[41.050419] (wpr_simulation2) StdoutLine: {'line': b'[ 64%] Built target wpr_simulation2__rosidl_typesupport_fastrtps_c\n'}
+[41.068408] (wpr_simulation2) StdoutLine: {'line': b'[ 65%] \x1b[34m\x1b[1mGenerating C type support dispatch for ROS interfaces\x1b[0m\n'}
+[41.115943] (-) TimerEvent: {}
+[41.216997] (wpr_simulation2) StdoutLine: {'line': b'[ 67%] \x1b[32mBuilding C object CMakeFiles/wpr_simulation2__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/wpr_simulation2/msg/detail/object__type_support.c.o\x1b[0m\n'}
+[41.217441] (-) TimerEvent: {}
+[41.254638] (wpr_simulation2) StdoutLine: {'line': b'[ 67%] Built target demo_nav2_client\n'}
+[41.279330] (wpr_simulation2) StdoutLine: {'line': b'[ 68%] \x1b[34m\x1b[1mGenerating C++ introspection for ROS interfaces\x1b[0m\n'}
+[41.315567] (wpr_simulation2) StdoutLine: {'line': b'[ 69%] \x1b[32m\x1b[1mLinking C shared library libwpr_simulation2__rosidl_typesupport_introspection_c.so\x1b[0m\n'}
+[41.319909] (-) TimerEvent: {}
+[41.369958] (wpr_simulation2) StdoutLine: {'line': b'[ 69%] Built target wpr_simulation2__rosidl_typesupport_introspection_c\n'}
+[41.420010] (-) TimerEvent: {}
+[41.520390] (-) TimerEvent: {}
+[41.587948] (wpr_simulation2) StdoutLine: {'line': b'[ 70%] \x1b[32mBuilding CXX object CMakeFiles/wpr_simulation2__rosidl_typesupport_c.dir/rosidl_typesupport_c/wpr_simulation2/msg/object__type_support.cpp.o\x1b[0m\n'}
+[41.620487] (-) TimerEvent: {}
+[41.652417] (wpr_simulation2) StdoutLine: {'line': b'[ 72%] \x1b[32m\x1b[1mLinking CXX shared library libwpr_simulation2__rosidl_typesupport_c.so\x1b[0m\n'}
+[41.720596] (-) TimerEvent: {}
+[41.736790] (wpr_simulation2) StdoutLine: {'line': b'[ 72%] Built target wpr_simulation2__rosidl_typesupport_c\n'}
+[41.820700] (-) TimerEvent: {}
+[41.827590] (wpr_simulation2) StdoutLine: {'line': b'[ 73%] \x1b[32mBuilding CXX object CMakeFiles/objects_publisher.dir/src/objects_publisher.cpp.o\x1b[0m\n'}
+[41.923921] (-) TimerEvent: {}
+[42.024306] (-) TimerEvent: {}
+[42.061955] (wpr_simulation2) StdoutLine: {'line': b'running egg_info\n'}
+[42.063488] (wpr_simulation2) StdoutLine: {'line': b'creating wpr_simulation2.egg-info\n'}
+[42.064552] (wpr_simulation2) StdoutLine: {'line': b'writing wpr_simulation2.egg-info/PKG-INFO\n'}
+[42.065984] (wpr_simulation2) StdoutLine: {'line': b'writing dependency_links to wpr_simulation2.egg-info/dependency_links.txt\n'}
+[42.066277] (wpr_simulation2) StdoutLine: {'line': b'[ 74%] \x1b[32mBuilding CXX object CMakeFiles/wpr_simulation2__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/wpr_simulation2/msg/detail/object__type_support.cpp.o\x1b[0m\n'}
+[42.066438] (wpr_simulation2) StdoutLine: {'line': b'writing top-level names to wpr_simulation2.egg-info/top_level.txt\n'}
+[42.066547] (wpr_simulation2) StdoutLine: {'line': b"writing manifest file 'wpr_simulation2.egg-info/SOURCES.txt'\n"}
+[42.080892] (wpr_simulation2) StdoutLine: {'line': b"reading manifest file 'wpr_simulation2.egg-info/SOURCES.txt'\n"}
+[42.081123] (wpr_simulation2) StdoutLine: {'line': b"writing manifest file 'wpr_simulation2.egg-info/SOURCES.txt'\n"}
+[42.124420] (-) TimerEvent: {}
+[42.201042] (wpr_simulation2) StdoutLine: {'line': b'[ 75%] \x1b[32m\x1b[1mLinking CXX shared library libwpr_simulation2__rosidl_typesupport_fastrtps_cpp.so\x1b[0m\n'}
+[42.209821] (wpr_simulation2) StdoutLine: {'line': b'[ 75%] Built target ament_cmake_python_build_wpr_simulation2_egg\n'}
+[42.229462] (-) TimerEvent: {}
+[42.262974] (wpr_simulation2) StdoutLine: {'line': b'[ 77%] \x1b[32mBuilding CXX object CMakeFiles/grab_object_sim.dir/src/grab_object_sim.cpp.o\x1b[0m\n'}
+[42.329579] (-) TimerEvent: {}
+[42.378319] (wpr_simulation2) StdoutLine: {'line': b'[ 77%] Built target wpr_simulation2__rosidl_typesupport_fastrtps_cpp\n'}
+[42.419420] (wpr_simulation2) StdoutLine: {'line': b'[ 78%] \x1b[32mBuilding CXX object CMakeFiles/11_grab_object.dir/demo_cpp/11_grab_object.cpp.o\x1b[0m\n'}
+[42.429698] (-) TimerEvent: {}
+[42.530447] (-) TimerEvent: {}
+[42.630885] (-) TimerEvent: {}
+[42.731228] (-) TimerEvent: {}
+[42.833934] (-) TimerEvent: {}
+[42.934617] (-) TimerEvent: {}
+[43.035291] (-) TimerEvent: {}
+[43.054940] (wpr_simulation2) StdoutLine: {'line': b'[ 79%] \x1b[32m\x1b[1mLinking CXX shared library libwpr_simulation2__rosidl_typesupport_introspection_cpp.so\x1b[0m\n'}
+[43.136944] (-) TimerEvent: {}
+[43.214227] (wpr_simulation2) StdoutLine: {'line': b'[ 79%] Built target wpr_simulation2__rosidl_typesupport_introspection_cpp\n'}
+[43.237050] (-) TimerEvent: {}
+[43.248219] (wpr_simulation2) StdoutLine: {'line': b'[ 79%] Built target wpr_simulation2\n'}
+[43.285740] (wpr_simulation2) StdoutLine: {'line': b'[ 81%] \x1b[34m\x1b[1mGenerating Python code for ROS interfaces\x1b[0m\n'}
+[43.337180] (-) TimerEvent: {}
+[43.439264] (-) TimerEvent: {}
+[43.539988] (-) TimerEvent: {}
+[43.640334] (-) TimerEvent: {}
+[43.741042] (-) TimerEvent: {}
+[43.845317] (-) TimerEvent: {}
+[43.946048] (-) TimerEvent: {}
+[44.046802] (-) TimerEvent: {}
+[44.135735] (wpr_simulation2) StdoutLine: {'line': b'[ 81%] Built target wpr_simulation2__py\n'}
+[44.146918] (-) TimerEvent: {}
+[44.177312] (wpr_simulation2) StdoutLine: {'line': b'[ 82%] \x1b[32mBuilding C object CMakeFiles/wpr_simulation2__rosidl_generator_py.dir/rosidl_generator_py/wpr_simulation2/msg/_object_s.c.o\x1b[0m\n'}
+[44.247043] (-) TimerEvent: {}
+[44.347717] (-) TimerEvent: {}
+[44.438985] (wpr_simulation2) StdoutLine: {'line': b'[ 83%] \x1b[32m\x1b[1mLinking C shared library rosidl_generator_py/wpr_simulation2/libwpr_simulation2__rosidl_generator_py.so\x1b[0m\n'}
+[44.447943] (-) TimerEvent: {}
+[44.525485] (wpr_simulation2) StdoutLine: {'line': b'[ 83%] Built target wpr_simulation2__rosidl_generator_py\n'}
+[44.548035] (-) TimerEvent: {}
+[44.561442] (wpr_simulation2) StdoutLine: {'line': b'[ 84%] \x1b[32mBuilding C object CMakeFiles/wpr_simulation2__rosidl_typesupport_fastrtps_c__pyext.dir/rosidl_generator_py/wpr_simulation2/_wpr_simulation2_s.ep.rosidl_typesupport_fastrtps_c.c.o\x1b[0m\n'}
+[44.649270] (-) TimerEvent: {}
+[44.739872] (wpr_simulation2) StdoutLine: {'line': b'[ 86%] \x1b[32m\x1b[1mLinking C shared library rosidl_generator_py/wpr_simulation2/wpr_simulation2_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so\x1b[0m\n'}
+[44.752019] (-) TimerEvent: {}
+[44.812365] (wpr_simulation2) StdoutLine: {'line': b'[ 86%] Built target wpr_simulation2__rosidl_typesupport_fastrtps_c__pyext\n'}
+[44.845377] (wpr_simulation2) StdoutLine: {'line': b'[ 87%] \x1b[32mBuilding C object CMakeFiles/wpr_simulation2__rosidl_typesupport_introspection_c__pyext.dir/rosidl_generator_py/wpr_simulation2/_wpr_simulation2_s.ep.rosidl_typesupport_introspection_c.c.o\x1b[0m\n'}
+[44.852280] (-) TimerEvent: {}
+[44.953918] (-) TimerEvent: {}
+[45.056056] (wpr_simulation2) StdoutLine: {'line': b'[ 88%] \x1b[32m\x1b[1mLinking C shared library rosidl_generator_py/wpr_simulation2/wpr_simulation2_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so\x1b[0m\n'}
+[45.056380] (-) TimerEvent: {}
+[45.137309] (wpr_simulation2) StdoutLine: {'line': b'[ 88%] Built target wpr_simulation2__rosidl_typesupport_introspection_c__pyext\n'}
+[45.156503] (-) TimerEvent: {}
+[45.186124] (wpr_simulation2) StdoutLine: {'line': b'[ 89%] \x1b[32mBuilding C object CMakeFiles/wpr_simulation2__rosidl_typesupport_c__pyext.dir/rosidl_generator_py/wpr_simulation2/_wpr_simulation2_s.ep.rosidl_typesupport_c.c.o\x1b[0m\n'}
+[45.256618] (-) TimerEvent: {}
+[45.356924] (-) TimerEvent: {}
+[45.380016] (wpr_simulation2) StdoutLine: {'line': b'[ 91%] \x1b[32m\x1b[1mLinking C shared library rosidl_generator_py/wpr_simulation2/wpr_simulation2_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so\x1b[0m\n'}
+[45.449165] (wpr_simulation2) StdoutLine: {'line': b'[ 91%] Built target wpr_simulation2__rosidl_typesupport_c__pyext\n'}
+[45.457033] (-) TimerEvent: {}
+[45.562804] (-) TimerEvent: {}
+[45.665001] (-) TimerEvent: {}
+[45.765341] (-) TimerEvent: {}
+[45.866928] (-) TimerEvent: {}
+[45.883408] (wpr_simulation2) StdoutLine: {'line': b'[ 92%] \x1b[32m\x1b[1mLinking CXX executable 9_cv_face_detect\x1b[0m\n'}
+[45.967760] (-) TimerEvent: {}
+[46.069272] (-) TimerEvent: {}
+[46.169669] (-) TimerEvent: {}
+[46.271234] (-) TimerEvent: {}
+[46.371656] (-) TimerEvent: {}
+[46.472118] (-) TimerEvent: {}
+[46.508729] (wpr_simulation2) StderrLine: {'line': b'/usr/bin/ld: warning: libopencv_imgproc.so.4.5d, needed by /opt/ros/humble/lib/libcv_bridge.so, may conflict with libopencv_imgproc.so.4.4\n'}
+[46.510234] (wpr_simulation2) StderrLine: {'line': b'/usr/bin/ld: warning: libopencv_core.so.4.5d, needed by /opt/ros/humble/lib/libcv_bridge.so, may conflict with libopencv_core.so.4.4\n'}
+[46.573958] (-) TimerEvent: {}
+[46.676120] (-) TimerEvent: {}
+[46.777080] (-) TimerEvent: {}
+[46.877540] (-) TimerEvent: {}
+[46.977922] (-) TimerEvent: {}
+[47.078298] (-) TimerEvent: {}
+[47.179659] (-) TimerEvent: {}
+[47.280385] (-) TimerEvent: {}
+[47.381694] (-) TimerEvent: {}
+[47.482391] (-) TimerEvent: {}
+[47.583443] (-) TimerEvent: {}
+[47.659024] (wpr_simulation2) StdoutLine: {'line': b'[ 92%] Built target 9_cv_face_detect\n'}
+[47.683557] (-) TimerEvent: {}
+[47.784254] (-) TimerEvent: {}
+[47.884878] (-) TimerEvent: {}
+[47.985867] (-) TimerEvent: {}
+[48.087224] (-) TimerEvent: {}
+[48.188202] (-) TimerEvent: {}
+[48.288607] (-) TimerEvent: {}
+[48.388948] (-) TimerEvent: {}
+[48.489298] (-) TimerEvent: {}
+[48.589742] (-) TimerEvent: {}
+[48.690225] (-) TimerEvent: {}
+[48.790571] (-) TimerEvent: {}
+[48.890925] (-) TimerEvent: {}
+[48.989944] (wpr_simulation2) StdoutLine: {'line': b'[ 93%] \x1b[32m\x1b[1mLinking CXX executable 12_fetch\x1b[0m\n'}
+[48.991016] (-) TimerEvent: {}
+[49.091350] (-) TimerEvent: {}
+[49.191738] (-) TimerEvent: {}
+[49.292438] (-) TimerEvent: {}
+[49.392835] (-) TimerEvent: {}
+[49.493343] (-) TimerEvent: {}
+[49.597477] (-) TimerEvent: {}
+[49.697913] (-) TimerEvent: {}
+[49.798954] (-) TimerEvent: {}
+[49.905997] (-) TimerEvent: {}
+[49.950732] (wpr_simulation2) StdoutLine: {'line': b'[ 93%] Built target 12_fetch\n'}
+[50.006134] (-) TimerEvent: {}
+[50.106474] (-) TimerEvent: {}
+[50.206804] (-) TimerEvent: {}
+[50.307135] (-) TimerEvent: {}
+[50.407446] (-) TimerEvent: {}
+[50.507788] (-) TimerEvent: {}
+[50.608106] (-) TimerEvent: {}
+[50.664732] (wpr_simulation2) StdoutLine: {'line': b'[ 94%] \x1b[32m\x1b[1mLinking CXX executable 10_pc_data\x1b[0m\n'}
+[50.708255] (-) TimerEvent: {}
+[50.808662] (-) TimerEvent: {}
+[50.909209] (-) TimerEvent: {}
+[51.009638] (-) TimerEvent: {}
+[51.110077] (-) TimerEvent: {}
+[51.210499] (-) TimerEvent: {}
+[51.311920] (-) TimerEvent: {}
+[51.412286] (-) TimerEvent: {}
+[51.512650] (-) TimerEvent: {}
+[51.613037] (-) TimerEvent: {}
+[51.713374] (-) TimerEvent: {}
+[51.813706] (-) TimerEvent: {}
+[51.914034] (-) TimerEvent: {}
+[52.014347] (-) TimerEvent: {}
+[52.066587] (wpr_simulation2) StdoutLine: {'line': b'[ 94%] Built target 10_pc_data\n'}
+[52.114473] (-) TimerEvent: {}
+[52.214800] (-) TimerEvent: {}
+[52.315295] (-) TimerEvent: {}
+[52.415632] (-) TimerEvent: {}
+[52.515920] (-) TimerEvent: {}
+[52.616249] (-) TimerEvent: {}
+[52.716564] (-) TimerEvent: {}
+[52.816897] (-) TimerEvent: {}
+[52.917215] (-) TimerEvent: {}
+[53.017542] (-) TimerEvent: {}
+[53.117850] (-) TimerEvent: {}
+[53.218261] (-) TimerEvent: {}
+[53.318633] (-) TimerEvent: {}
+[53.418927] (-) TimerEvent: {}
+[53.519261] (-) TimerEvent: {}
+[53.619576] (-) TimerEvent: {}
+[53.719898] (-) TimerEvent: {}
+[53.820207] (-) TimerEvent: {}
+[53.920520] (-) TimerEvent: {}
+[54.020827] (-) TimerEvent: {}
+[54.121614] (-) TimerEvent: {}
+[54.221943] (-) TimerEvent: {}
+[54.322337] (-) TimerEvent: {}
+[54.422664] (-) TimerEvent: {}
+[54.522994] (-) TimerEvent: {}
+[54.623353] (-) TimerEvent: {}
+[54.723661] (-) TimerEvent: {}
+[54.823978] (-) TimerEvent: {}
+[54.924376] (-) TimerEvent: {}
+[55.024876] (-) TimerEvent: {}
+[55.125288] (-) TimerEvent: {}
+[55.225724] (-) TimerEvent: {}
+[55.326243] (-) TimerEvent: {}
+[55.393059] (wpr_simulation2) StdoutLine: {'line': b'[ 96%] \x1b[32m\x1b[1mLinking CXX executable 10_pc_objects\x1b[0m\n'}
+[55.426378] (-) TimerEvent: {}
+[55.526857] (-) TimerEvent: {}
+[55.627287] (-) TimerEvent: {}
+[55.727697] (-) TimerEvent: {}
+[55.828076] (-) TimerEvent: {}
+[55.928448] (-) TimerEvent: {}
+[56.029661] (-) TimerEvent: {}
+[56.130207] (-) TimerEvent: {}
+[56.231630] (-) TimerEvent: {}
+[56.331937] (-) TimerEvent: {}
+[56.432274] (-) TimerEvent: {}
+[56.532726] (-) TimerEvent: {}
+[56.633173] (-) TimerEvent: {}
+[56.733496] (-) TimerEvent: {}
+[56.833877] (-) TimerEvent: {}
+[56.934165] (-) TimerEvent: {}
+[57.034543] (-) TimerEvent: {}
+[57.134922] (-) TimerEvent: {}
+[57.235316] (-) TimerEvent: {}
+[57.335637] (-) TimerEvent: {}
+[57.435977] (-) TimerEvent: {}
+[57.536308] (-) TimerEvent: {}
+[57.558664] (wpr_simulation2) StdoutLine: {'line': b'[ 97%] \x1b[32m\x1b[1mLinking CXX executable 11_grab_object\x1b[0m\n'}
+[57.636447] (-) TimerEvent: {}
+[57.706391] (wpr_simulation2) StdoutLine: {'line': b'[ 97%] Built target 10_pc_objects\n'}
+[57.736594] (-) TimerEvent: {}
+[57.836938] (-) TimerEvent: {}
+[57.937284] (-) TimerEvent: {}
+[58.037677] (-) TimerEvent: {}
+[58.137941] (-) TimerEvent: {}
+[58.238278] (-) TimerEvent: {}
+[58.338772] (-) TimerEvent: {}
+[58.439063] (-) TimerEvent: {}
+[58.539377] (-) TimerEvent: {}
+[58.639703] (-) TimerEvent: {}
+[58.690816] (wpr_simulation2) StdoutLine: {'line': b'[ 97%] Built target 11_grab_object\n'}
+[58.739813] (-) TimerEvent: {}
+[58.840098] (-) TimerEvent: {}
+[58.940476] (-) TimerEvent: {}
+[59.040760] (-) TimerEvent: {}
+[59.141008] (-) TimerEvent: {}
+[59.241315] (-) TimerEvent: {}
+[59.341728] (-) TimerEvent: {}
+[59.441948] (-) TimerEvent: {}
+[59.542184] (-) TimerEvent: {}
+[59.642471] (-) TimerEvent: {}
+[59.742796] (-) TimerEvent: {}
+[59.843060] (-) TimerEvent: {}
+[59.943296] (-) TimerEvent: {}
+[60.043588] (-) TimerEvent: {}
+[60.143892] (-) TimerEvent: {}
+[60.244128] (-) TimerEvent: {}
+[60.344391] (-) TimerEvent: {}
+[60.444741] (-) TimerEvent: {}
+[60.544985] (-) TimerEvent: {}
+[60.645283] (-) TimerEvent: {}
+[60.745579] (-) TimerEvent: {}
+[60.845868] (-) TimerEvent: {}
+[60.946103] (-) TimerEvent: {}
+[61.046332] (-) TimerEvent: {}
+[61.146563] (-) TimerEvent: {}
+[61.246853] (-) TimerEvent: {}
+[61.347128] (-) TimerEvent: {}
+[120.134197] (wpr_simulation2) StdoutLine: {'line': b'[ 98%] \x1b[32m\x1b[1mLinking CXX executable grab_object_sim\x1b[0m\n'}
+[120.134368] (-) TimerEvent: {}
+[120.237226] (-) TimerEvent: {}

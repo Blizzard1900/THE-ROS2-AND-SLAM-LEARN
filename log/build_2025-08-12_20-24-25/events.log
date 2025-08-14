@@ -1,0 +1,192 @@
+[0.000000] (-) TimerEvent: {}
+[0.000172] (-) JobUnselected: {'identifier': 'atr_pkg'}
+[0.000215] (-) JobUnselected: {'identifier': 'base_interfaces_demo'}
+[0.000243] (-) JobUnselected: {'identifier': 'cpp02_service'}
+[0.000269] (-) JobUnselected: {'identifier': 'cpp07_exercise'}
+[0.000292] (-) JobUnselected: {'identifier': 'map_pkg'}
+[0.000315] (-) JobUnselected: {'identifier': 'pkg01_helloworld'}
+[0.000337] (-) JobUnselected: {'identifier': 'pkg02_hello_py'}
+[0.000359] (-) JobUnselected: {'identifier': 'py01_topic'}
+[0.000381] (-) JobUnselected: {'identifier': 'py02_service'}
+[0.000403] (-) JobUnselected: {'identifier': 'radar_pkg'}
+[0.000425] (-) JobUnselected: {'identifier': 'ssr_pkg'}
+[0.000447] (-) JobUnselected: {'identifier': 'vel_pkg'}
+[0.000468] (-) JobUnselected: {'identifier': 'wpr_simulation2'}
+[0.000494] (cpp01_topic) JobQueued: {'identifier': 'cpp01_topic', 'dependencies': OrderedDict([('base_interfaces_demo', '/home/blizzard/ros2_ws/install/base_interfaces_demo')])}
+[0.000527] (cpp01_topic) JobStarted: {'identifier': 'cpp01_topic'}
+[0.015488] (cpp01_topic) JobProgress: {'identifier': 'cpp01_topic', 'progress': 'cmake'}
+[0.016293] (cpp01_topic) JobProgress: {'identifier': 'cpp01_topic', 'progress': 'build'}
+[0.017331] (cpp01_topic) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/blizzard/ros2_ws/build/cpp01_topic', '--', '-j8', '-l8'], 'cwd': '/home/blizzard/ros2_ws/build/cpp01_topic', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('HTTPS_PROXY', 'http://127.0.0.1:7890/'), ('no_proxy', 'localhost,127.0.0.0/8,::1'), ('USER', 'blizzard'), ('LC_TIME', 'zh_CN.UTF-8'), ('all_proxy', 'socks://127.0.0.1:7890/'), ('XDG_SESSION_TYPE', 'x11'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/home/blizzard/ros2_ws/install/base_interfaces_demo/lib:/home/blizzard/ros2_ws/install/wpr_simulation2/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins'), ('HOME', '/home/blizzard'), ('OLDPWD', '/home/blizzard/ros2_ws/src'), ('DESKTOP_SESSION', 'ubuntu'), ('NO_PROXY', 'localhost,127.0.0.0/8,::1'), ('GAZEBO_MASTER_URI', 'http://localhost:11345'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('LC_MONETARY', 'zh_CN.UTF-8'), ('SYSTEMD_EXEC_PID', '2008'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('https_proxy', 'http://127.0.0.1:7890'), ('COLCON_PREFIX_PATH', '/home/blizzard/ros2_ws/install'), ('ROS_DISTRO', 'humble'), ('GTK_IM_MODULE', 'ibus'), ('LOGNAME', 'blizzard'), ('ALL_PROXY', 'socks://127.0.0.1:7890/'), ('http_proxy', 'http://127.0.0.1:7890'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'blizzard'), ('TERM', 'xterm-256color'), ('GAZEBO_MODEL_PATH', '/usr/share/gazebo-11/models:'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('WINDOWPATH', '2'), ('OGRE_RESOURCE_PATH', '/usr/lib/x86_64-linux-gnu/OGRE-1.9.0'), ('PATH', '/opt/ros/humble/bin:/home/blizzard/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/blizzard-Legion-Y7000-2019-PG0:@/tmp/.ICE-unix/1762,unix/blizzard-Legion-Y7000-2019-PG0:/tmp/.ICE-unix/1762'), ('XDG_MENU_PREFIX', 'gnome-'), ('LC_ADDRESS', 'zh_CN.UTF-8'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/f7bee003_d2e1_4003_8c2e_46272f8d2636'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':1'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('LC_TELEPHONE', 'zh_CN.UTF-8'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/gdm/Xauthority'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('GNOME_TERMINAL_SERVICE', ':1.98'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/home/blizzard/ros2_ws/install/base_interfaces_demo:/home/blizzard/ros2_ws/install/cpp07_exercise:/home/blizzard/ros2_ws/install/pkg02_hello_py:/home/blizzard/ros2_ws/install/pkg01_helloworld:/home/blizzard/ros2_ws/install/wpr_simulation2:/home/blizzard/ros2_ws/install/vel_pkg:/home/blizzard/ros2_ws/install/ssr_pkg:/home/blizzard/ros2_ws/install/radar_pkg:/home/blizzard/ros2_ws/install/map_pkg:/home/blizzard/ros2_ws/install/atr_pkg:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LC_NAME', 'zh_CN.UTF-8'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('LC_MEASUREMENT', 'zh_CN.UTF-8'), ('GPG_AGENT_INFO', '/run/user/1000/gnupg/S.gpg-agent:0:1'), ('GAZEBO_RESOURCE_PATH', '/usr/share/gazebo-11:'), ('LC_IDENTIFICATION', 'zh_CN.UTF-8'), ('GAZEBO_MODEL_DATABASE_URI', 'http://models.gazebosim.org'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/blizzard/ros2_ws/build/cpp01_topic'), ('LC_ALL', 'en_US.UTF-8'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('GAZEBO_PLUGIN_PATH', '/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/blizzard/ros2_ws/install/base_interfaces_demo/local/lib/python3.10/dist-packages:/home/blizzard/ros2_ws/install/pkg02_hello_py/lib/python3.10/site-packages:/home/blizzard/ros2_ws/install/wpr_simulation2/local/lib/python3.10/dist-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('HTTP_PROXY', 'http://127.0.0.1:7890/'), ('LC_NUMERIC', 'zh_CN.UTF-8'), ('LC_PAPER', 'zh_CN.UTF-8'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/home/blizzard/ros2_ws/install/base_interfaces_demo:/home/blizzard/ros2_ws/install/cpp07_exercise:/home/blizzard/ros2_ws/install/pkg01_helloworld:/home/blizzard/ros2_ws/install/wpr_simulation2:/home/blizzard/ros2_ws/install/vel_pkg:/home/blizzard/ros2_ws/install/ssr_pkg:/home/blizzard/ros2_ws/install/radar_pkg:/home/blizzard/ros2_ws/install/map_pkg:/home/blizzard/ros2_ws/install/atr_pkg:/home/blizzard/ros2_ws/install/pkg02_hello_py:/opt/ros/humble')]), 'shell': False}
+[0.075835] (cpp01_topic) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target demo04_listener_stu\x1b[0m\n'}
+[0.080007] (cpp01_topic) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target demo01_talker_stu\x1b[0m\n'}
+[0.100323] (-) TimerEvent: {}
+[0.107616] (cpp01_topic) StdoutLine: {'line': b'[ 25%] \x1b[32mBuilding CXX object CMakeFiles/demo04_listener_stu.dir/src/demo04_listener_stu.cpp.o\x1b[0m\n'}
+[0.108404] (cpp01_topic) StdoutLine: {'line': b'[ 50%] \x1b[32mBuilding CXX object CMakeFiles/demo01_talker_stu.dir/src/demo01_talker_stu.cpp.o\x1b[0m\n'}
+[0.200428] (-) TimerEvent: {}
+[0.300758] (-) TimerEvent: {}
+[0.401081] (-) TimerEvent: {}
+[0.501477] (-) TimerEvent: {}
+[0.602243] (-) TimerEvent: {}
+[0.703169] (-) TimerEvent: {}
+[0.803503] (-) TimerEvent: {}
+[0.904037] (-) TimerEvent: {}
+[1.004473] (-) TimerEvent: {}
+[1.104922] (-) TimerEvent: {}
+[1.205350] (-) TimerEvent: {}
+[1.305753] (-) TimerEvent: {}
+[1.410239] (-) TimerEvent: {}
+[1.510653] (-) TimerEvent: {}
+[1.611062] (-) TimerEvent: {}
+[1.711464] (-) TimerEvent: {}
+[1.811877] (-) TimerEvent: {}
+[1.912283] (-) TimerEvent: {}
+[2.012710] (-) TimerEvent: {}
+[2.113138] (-) TimerEvent: {}
+[2.213522] (-) TimerEvent: {}
+[2.313960] (-) TimerEvent: {}
+[2.414400] (-) TimerEvent: {}
+[2.514732] (-) TimerEvent: {}
+[2.615147] (-) TimerEvent: {}
+[2.715560] (-) TimerEvent: {}
+[2.816269] (-) TimerEvent: {}
+[2.919080] (-) TimerEvent: {}
+[3.019503] (-) TimerEvent: {}
+[3.119918] (-) TimerEvent: {}
+[3.220994] (-) TimerEvent: {}
+[3.321922] (-) TimerEvent: {}
+[3.422617] (-) TimerEvent: {}
+[3.523590] (-) TimerEvent: {}
+[3.624881] (-) TimerEvent: {}
+[3.725740] (-) TimerEvent: {}
+[3.826434] (-) TimerEvent: {}
+[3.927120] (-) TimerEvent: {}
+[4.027730] (-) TimerEvent: {}
+[4.128390] (-) TimerEvent: {}
+[4.228798] (-) TimerEvent: {}
+[4.329200] (-) TimerEvent: {}
+[4.432267] (-) TimerEvent: {}
+[4.532702] (-) TimerEvent: {}
+[4.633007] (-) TimerEvent: {}
+[4.733371] (-) TimerEvent: {}
+[4.833825] (-) TimerEvent: {}
+[4.934336] (-) TimerEvent: {}
+[5.034882] (-) TimerEvent: {}
+[5.136052] (-) TimerEvent: {}
+[5.236759] (-) TimerEvent: {}
+[5.337182] (-) TimerEvent: {}
+[5.437751] (-) TimerEvent: {}
+[5.538185] (-) TimerEvent: {}
+[5.638634] (-) TimerEvent: {}
+[5.739031] (-) TimerEvent: {}
+[5.839352] (-) TimerEvent: {}
+[5.939702] (-) TimerEvent: {}
+[6.040088] (-) TimerEvent: {}
+[6.140493] (-) TimerEvent: {}
+[6.240854] (-) TimerEvent: {}
+[6.341181] (-) TimerEvent: {}
+[6.441546] (-) TimerEvent: {}
+[6.541891] (-) TimerEvent: {}
+[6.642258] (-) TimerEvent: {}
+[6.742597] (-) TimerEvent: {}
+[6.842913] (-) TimerEvent: {}
+[6.943233] (-) TimerEvent: {}
+[7.043571] (-) TimerEvent: {}
+[7.143903] (-) TimerEvent: {}
+[7.244243] (-) TimerEvent: {}
+[7.344594] (-) TimerEvent: {}
+[7.444927] (-) TimerEvent: {}
+[7.545276] (-) TimerEvent: {}
+[7.645626] (-) TimerEvent: {}
+[7.691639] (cpp01_topic) StdoutLine: {'line': b'[ 75%] \x1b[32m\x1b[1mLinking CXX executable demo01_talker_stu\x1b[0m\n'}
+[7.745762] (-) TimerEvent: {}
+[7.846103] (-) TimerEvent: {}
+[7.946454] (-) TimerEvent: {}
+[7.964136] (cpp01_topic) StdoutLine: {'line': b'[ 75%] Built target demo01_talker_stu\n'}
+[8.046601] (-) TimerEvent: {}
+[8.146984] (-) TimerEvent: {}
+[8.247364] (-) TimerEvent: {}
+[8.347717] (-) TimerEvent: {}
+[8.448101] (-) TimerEvent: {}
+[8.548491] (-) TimerEvent: {}
+[8.648855] (-) TimerEvent: {}
+[8.749223] (-) TimerEvent: {}
+[8.849614] (-) TimerEvent: {}
+[8.949961] (-) TimerEvent: {}
+[9.050324] (-) TimerEvent: {}
+[9.150874] (-) TimerEvent: {}
+[9.251347] (-) TimerEvent: {}
+[9.351734] (-) TimerEvent: {}
+[9.452090] (-) TimerEvent: {}
+[9.552407] (-) TimerEvent: {}
+[9.652765] (-) TimerEvent: {}
+[9.753089] (-) TimerEvent: {}
+[9.853427] (-) TimerEvent: {}
+[9.953756] (-) TimerEvent: {}
+[10.054094] (-) TimerEvent: {}
+[10.154429] (-) TimerEvent: {}
+[10.254750] (-) TimerEvent: {}
+[10.355042] (-) TimerEvent: {}
+[10.455374] (-) TimerEvent: {}
+[10.555714] (-) TimerEvent: {}
+[10.656041] (-) TimerEvent: {}
+[10.756376] (-) TimerEvent: {}
+[10.856709] (-) TimerEvent: {}
+[10.957032] (-) TimerEvent: {}
+[11.057365] (-) TimerEvent: {}
+[11.157707] (-) TimerEvent: {}
+[11.258000] (-) TimerEvent: {}
+[11.358297] (-) TimerEvent: {}
+[11.458630] (-) TimerEvent: {}
+[11.558943] (-) TimerEvent: {}
+[11.659285] (-) TimerEvent: {}
+[11.759630] (-) TimerEvent: {}
+[11.859941] (-) TimerEvent: {}
+[11.960275] (-) TimerEvent: {}
+[12.060602] (-) TimerEvent: {}
+[12.160910] (-) TimerEvent: {}
+[12.261236] (-) TimerEvent: {}
+[12.363727] (-) TimerEvent: {}
+[12.464150] (-) TimerEvent: {}
+[12.564543] (-) TimerEvent: {}
+[12.664865] (-) TimerEvent: {}
+[12.765194] (-) TimerEvent: {}
+[12.865580] (-) TimerEvent: {}
+[12.965969] (-) TimerEvent: {}
+[13.066381] (-) TimerEvent: {}
+[13.166827] (-) TimerEvent: {}
+[13.267249] (-) TimerEvent: {}
+[13.367652] (-) TimerEvent: {}
+[13.408120] (cpp01_topic) StdoutLine: {'line': b'[100%] \x1b[32m\x1b[1mLinking CXX executable demo04_listener_stu\x1b[0m\n'}
+[13.467732] (-) TimerEvent: {}
+[13.568114] (-) TimerEvent: {}
+[13.668486] (-) TimerEvent: {}
+[13.768863] (-) TimerEvent: {}
+[13.869229] (-) TimerEvent: {}
+[13.934088] (cpp01_topic) StdoutLine: {'line': b'[100%] Built target demo04_listener_stu\n'}
+[13.948319] (cpp01_topic) CommandEnded: {'returncode': 0}
+[13.949561] (cpp01_topic) JobProgress: {'identifier': 'cpp01_topic', 'progress': 'install'}
+[13.961621] (cpp01_topic) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/blizzard/ros2_ws/build/cpp01_topic'], 'cwd': '/home/blizzard/ros2_ws/build/cpp01_topic', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('HTTPS_PROXY', 'http://127.0.0.1:7890/'), ('no_proxy', 'localhost,127.0.0.0/8,::1'), ('USER', 'blizzard'), ('LC_TIME', 'zh_CN.UTF-8'), ('all_proxy', 'socks://127.0.0.1:7890/'), ('XDG_SESSION_TYPE', 'x11'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/home/blizzard/ros2_ws/install/base_interfaces_demo/lib:/home/blizzard/ros2_ws/install/wpr_simulation2/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins'), ('HOME', '/home/blizzard'), ('OLDPWD', '/home/blizzard/ros2_ws/src'), ('DESKTOP_SESSION', 'ubuntu'), ('NO_PROXY', 'localhost,127.0.0.0/8,::1'), ('GAZEBO_MASTER_URI', 'http://localhost:11345'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('LC_MONETARY', 'zh_CN.UTF-8'), ('SYSTEMD_EXEC_PID', '2008'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('https_proxy', 'http://127.0.0.1:7890'), ('COLCON_PREFIX_PATH', '/home/blizzard/ros2_ws/install'), ('ROS_DISTRO', 'humble'), ('GTK_IM_MODULE', 'ibus'), ('LOGNAME', 'blizzard'), ('ALL_PROXY', 'socks://127.0.0.1:7890/'), ('http_proxy', 'http://127.0.0.1:7890'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'blizzard'), ('TERM', 'xterm-256color'), ('GAZEBO_MODEL_PATH', '/usr/share/gazebo-11/models:'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('WINDOWPATH', '2'), ('OGRE_RESOURCE_PATH', '/usr/lib/x86_64-linux-gnu/OGRE-1.9.0'), ('PATH', '/opt/ros/humble/bin:/home/blizzard/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/blizzard-Legion-Y7000-2019-PG0:@/tmp/.ICE-unix/1762,unix/blizzard-Legion-Y7000-2019-PG0:/tmp/.ICE-unix/1762'), ('XDG_MENU_PREFIX', 'gnome-'), ('LC_ADDRESS', 'zh_CN.UTF-8'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/f7bee003_d2e1_4003_8c2e_46272f8d2636'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':1'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('LC_TELEPHONE', 'zh_CN.UTF-8'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/gdm/Xauthority'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('GNOME_TERMINAL_SERVICE', ':1.98'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/home/blizzard/ros2_ws/install/base_interfaces_demo:/home/blizzard/ros2_ws/install/cpp07_exercise:/home/blizzard/ros2_ws/install/pkg02_hello_py:/home/blizzard/ros2_ws/install/pkg01_helloworld:/home/blizzard/ros2_ws/install/wpr_simulation2:/home/blizzard/ros2_ws/install/vel_pkg:/home/blizzard/ros2_ws/install/ssr_pkg:/home/blizzard/ros2_ws/install/radar_pkg:/home/blizzard/ros2_ws/install/map_pkg:/home/blizzard/ros2_ws/install/atr_pkg:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LC_NAME', 'zh_CN.UTF-8'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('LC_MEASUREMENT', 'zh_CN.UTF-8'), ('GPG_AGENT_INFO', '/run/user/1000/gnupg/S.gpg-agent:0:1'), ('GAZEBO_RESOURCE_PATH', '/usr/share/gazebo-11:'), ('LC_IDENTIFICATION', 'zh_CN.UTF-8'), ('GAZEBO_MODEL_DATABASE_URI', 'http://models.gazebosim.org'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/blizzard/ros2_ws/build/cpp01_topic'), ('LC_ALL', 'en_US.UTF-8'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('GAZEBO_PLUGIN_PATH', '/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/blizzard/ros2_ws/install/base_interfaces_demo/local/lib/python3.10/dist-packages:/home/blizzard/ros2_ws/install/pkg02_hello_py/lib/python3.10/site-packages:/home/blizzard/ros2_ws/install/wpr_simulation2/local/lib/python3.10/dist-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('HTTP_PROXY', 'http://127.0.0.1:7890/'), ('LC_NUMERIC', 'zh_CN.UTF-8'), ('LC_PAPER', 'zh_CN.UTF-8'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/home/blizzard/ros2_ws/install/base_interfaces_demo:/home/blizzard/ros2_ws/install/cpp07_exercise:/home/blizzard/ros2_ws/install/pkg01_helloworld:/home/blizzard/ros2_ws/install/wpr_simulation2:/home/blizzard/ros2_ws/install/vel_pkg:/home/blizzard/ros2_ws/install/ssr_pkg:/home/blizzard/ros2_ws/install/radar_pkg:/home/blizzard/ros2_ws/install/map_pkg:/home/blizzard/ros2_ws/install/atr_pkg:/home/blizzard/ros2_ws/install/pkg02_hello_py:/opt/ros/humble')]), 'shell': False}
+[13.969367] (-) TimerEvent: {}
+[13.971496] (cpp01_topic) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[13.971750] (cpp01_topic) StdoutLine: {'line': b'-- Installing: /home/blizzard/ros2_ws/install/cpp01_topic/lib/cpp01_topic/demo01_talker_stu\n'}
+[13.973105] (cpp01_topic) StdoutLine: {'line': b'-- Set runtime path of "/home/blizzard/ros2_ws/install/cpp01_topic/lib/cpp01_topic/demo01_talker_stu" to ""\n'}
+[13.973348] (cpp01_topic) StdoutLine: {'line': b'-- Installing: /home/blizzard/ros2_ws/install/cpp01_topic/lib/cpp01_topic/demo04_listener_stu\n'}
+[13.976802] (cpp01_topic) StdoutLine: {'line': b'-- Set runtime path of "/home/blizzard/ros2_ws/install/cpp01_topic/lib/cpp01_topic/demo04_listener_stu" to ""\n'}
+[13.977080] (cpp01_topic) StdoutLine: {'line': b'-- Installing: /home/blizzard/ros2_ws/install/cpp01_topic/share/ament_index/resource_index/package_run_dependencies/cpp01_topic\n'}
+[13.977288] (cpp01_topic) StdoutLine: {'line': b'-- Installing: /home/blizzard/ros2_ws/install/cpp01_topic/share/ament_index/resource_index/parent_prefix_path/cpp01_topic\n'}
+[13.977443] (cpp01_topic) StdoutLine: {'line': b'-- Installing: /home/blizzard/ros2_ws/install/cpp01_topic/share/cpp01_topic/environment/ament_prefix_path.sh\n'}
+[13.977601] (cpp01_topic) StdoutLine: {'line': b'-- Installing: /home/blizzard/ros2_ws/install/cpp01_topic/share/cpp01_topic/environment/ament_prefix_path.dsv\n'}
+[13.977746] (cpp01_topic) StdoutLine: {'line': b'-- Installing: /home/blizzard/ros2_ws/install/cpp01_topic/share/cpp01_topic/environment/path.sh\n'}
+[13.977845] (cpp01_topic) StdoutLine: {'line': b'-- Installing: /home/blizzard/ros2_ws/install/cpp01_topic/share/cpp01_topic/environment/path.dsv\n'}
+[13.977984] (cpp01_topic) StdoutLine: {'line': b'-- Installing: /home/blizzard/ros2_ws/install/cpp01_topic/share/cpp01_topic/local_setup.bash\n'}
+[13.978137] (cpp01_topic) StdoutLine: {'line': b'-- Installing: /home/blizzard/ros2_ws/install/cpp01_topic/share/cpp01_topic/local_setup.sh\n'}
+[13.978230] (cpp01_topic) StdoutLine: {'line': b'-- Installing: /home/blizzard/ros2_ws/install/cpp01_topic/share/cpp01_topic/local_setup.zsh\n'}
+[13.978353] (cpp01_topic) StdoutLine: {'line': b'-- Installing: /home/blizzard/ros2_ws/install/cpp01_topic/share/cpp01_topic/local_setup.dsv\n'}
+[13.978463] (cpp01_topic) StdoutLine: {'line': b'-- Installing: /home/blizzard/ros2_ws/install/cpp01_topic/share/cpp01_topic/package.dsv\n'}
+[13.978656] (cpp01_topic) StdoutLine: {'line': b'-- Installing: /home/blizzard/ros2_ws/install/cpp01_topic/share/ament_index/resource_index/packages/cpp01_topic\n'}
+[13.978955] (cpp01_topic) StdoutLine: {'line': b'-- Installing: /home/blizzard/ros2_ws/install/cpp01_topic/share/cpp01_topic/cmake/cpp01_topicConfig.cmake\n'}
+[13.979088] (cpp01_topic) StdoutLine: {'line': b'-- Installing: /home/blizzard/ros2_ws/install/cpp01_topic/share/cpp01_topic/cmake/cpp01_topicConfig-version.cmake\n'}
+[13.979229] (cpp01_topic) StdoutLine: {'line': b'-- Installing: /home/blizzard/ros2_ws/install/cpp01_topic/share/cpp01_topic/package.xml\n'}
+[13.981676] (cpp01_topic) CommandEnded: {'returncode': 0}
+[14.005785] (cpp01_topic) JobEnded: {'identifier': 'cpp01_topic', 'rc': 0}
+[14.006659] (-) EventReactorShutdown: {}

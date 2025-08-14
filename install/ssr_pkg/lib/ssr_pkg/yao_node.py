@@ -1,0 +1,1 @@
+/home/blizzard/ros2_ws/src/ssr_pkg/scripts/yao_node.py

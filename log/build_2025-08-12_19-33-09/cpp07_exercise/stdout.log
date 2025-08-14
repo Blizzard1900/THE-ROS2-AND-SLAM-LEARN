@@ -1,0 +1,24 @@
+[35m[1mConsolidate compiler generated dependencies of target exer01_pub_sub[0m
+[ 50%] [32mBuilding CXX object CMakeFiles/exer01_pub_sub.dir/src/exer01_pub_sub.cpp.o[0m
+[100%] [32m[1mLinking CXX executable exer01_pub_sub[0m
+[100%] Built target exer01_pub_sub
+-- Install configuration: ""
+-- Installing: /home/blizzard/ros2_ws/install/cpp07_exercise/lib/cpp07_exercise/exer01_pub_sub
+-- Set runtime path of "/home/blizzard/ros2_ws/install/cpp07_exercise/lib/cpp07_exercise/exer01_pub_sub" to ""
+-- Installing: /home/blizzard/ros2_ws/install/cpp07_exercise/share/&{PROJECT_NAME}/launch
+-- Installing: /home/blizzard/ros2_ws/install/cpp07_exercise/share/&{PROJECT_NAME}/launch/exer01_pub_sub_launch.py
+-- Installing: /home/blizzard/ros2_ws/install/cpp07_exercise/share/ament_index/resource_index/package_run_dependencies/cpp07_exercise
+-- Installing: /home/blizzard/ros2_ws/install/cpp07_exercise/share/ament_index/resource_index/parent_prefix_path/cpp07_exercise
+-- Installing: /home/blizzard/ros2_ws/install/cpp07_exercise/share/cpp07_exercise/environment/ament_prefix_path.sh
+-- Installing: /home/blizzard/ros2_ws/install/cpp07_exercise/share/cpp07_exercise/environment/ament_prefix_path.dsv
+-- Installing: /home/blizzard/ros2_ws/install/cpp07_exercise/share/cpp07_exercise/environment/path.sh
+-- Installing: /home/blizzard/ros2_ws/install/cpp07_exercise/share/cpp07_exercise/environment/path.dsv
+-- Installing: /home/blizzard/ros2_ws/install/cpp07_exercise/share/cpp07_exercise/local_setup.bash
+-- Installing: /home/blizzard/ros2_ws/install/cpp07_exercise/share/cpp07_exercise/local_setup.sh
+-- Installing: /home/blizzard/ros2_ws/install/cpp07_exercise/share/cpp07_exercise/local_setup.zsh
+-- Installing: /home/blizzard/ros2_ws/install/cpp07_exercise/share/cpp07_exercise/local_setup.dsv
+-- Installing: /home/blizzard/ros2_ws/install/cpp07_exercise/share/cpp07_exercise/package.dsv
+-- Installing: /home/blizzard/ros2_ws/install/cpp07_exercise/share/ament_index/resource_index/packages/cpp07_exercise
+-- Installing: /home/blizzard/ros2_ws/install/cpp07_exercise/share/cpp07_exercise/cmake/cpp07_exerciseConfig.cmake
+-- Installing: /home/blizzard/ros2_ws/install/cpp07_exercise/share/cpp07_exercise/cmake/cpp07_exerciseConfig-version.cmake
+-- Installing: /home/blizzard/ros2_ws/install/cpp07_exercise/share/cpp07_exercise/package.xml

@@ -1,0 +1,23 @@
+[100%] Built target yao_node
+[100%] Built target chao_node
+-- Install configuration: ""
+-- Execute custom install script
+-- Up-to-date symlink: /home/blizzard/ros2_ws/install/ssr_pkg/lib/ssr_pkg/chao_node
+-- Up-to-date symlink: /home/blizzard/ros2_ws/install/ssr_pkg/lib/ssr_pkg/yao_node
+-- Up-to-date symlink: /home/blizzard/ros2_ws/install/ssr_pkg/lib/ssr_pkg/chao_node.py
+-- Up-to-date symlink: /home/blizzard/ros2_ws/install/ssr_pkg/lib/ssr_pkg/yao_node.py
+-- Up-to-date symlink: /home/blizzard/ros2_ws/install/ssr_pkg/share/ament_index/resource_index/package_run_dependencies/ssr_pkg
+-- Up-to-date symlink: /home/blizzard/ros2_ws/install/ssr_pkg/share/ament_index/resource_index/parent_prefix_path/ssr_pkg
+-- Up-to-date symlink: /home/blizzard/ros2_ws/install/ssr_pkg/share/ssr_pkg/environment/ament_prefix_path.sh
+-- Up-to-date symlink: /home/blizzard/ros2_ws/install/ssr_pkg/share/ssr_pkg/environment/ament_prefix_path.dsv
+-- Up-to-date symlink: /home/blizzard/ros2_ws/install/ssr_pkg/share/ssr_pkg/environment/path.sh
+-- Up-to-date symlink: /home/blizzard/ros2_ws/install/ssr_pkg/share/ssr_pkg/environment/path.dsv
+-- Up-to-date symlink: /home/blizzard/ros2_ws/install/ssr_pkg/share/ssr_pkg/local_setup.bash
+-- Up-to-date symlink: /home/blizzard/ros2_ws/install/ssr_pkg/share/ssr_pkg/local_setup.sh
+-- Up-to-date symlink: /home/blizzard/ros2_ws/install/ssr_pkg/share/ssr_pkg/local_setup.zsh
+-- Up-to-date symlink: /home/blizzard/ros2_ws/install/ssr_pkg/share/ssr_pkg/local_setup.dsv
+-- Symlinking: /home/blizzard/ros2_ws/install/ssr_pkg/share/ssr_pkg/package.dsv
+-- Up-to-date symlink: /home/blizzard/ros2_ws/install/ssr_pkg/share/ament_index/resource_index/packages/ssr_pkg
+-- Up-to-date symlink: /home/blizzard/ros2_ws/install/ssr_pkg/share/ssr_pkg/cmake/ssr_pkgConfig.cmake
+-- Up-to-date symlink: /home/blizzard/ros2_ws/install/ssr_pkg/share/ssr_pkg/cmake/ssr_pkgConfig-version.cmake
+-- Up-to-date symlink: /home/blizzard/ros2_ws/install/ssr_pkg/share/ssr_pkg/package.xml

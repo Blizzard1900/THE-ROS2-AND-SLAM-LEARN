@@ -1,0 +1,5 @@
+[0.053s] Invoking command in '/home/blizzard/ros2_ws/build/map_pkg': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/blizzard/ros2_ws/build/map_pkg -- -j8 -l8
+[0.144s] [35m[1mConsolidate compiler generated dependencies of target map_pub_node[0m
+[0.197s] [ 50%] [32mBuilding CXX object CMakeFiles/map_pub_node.dir/src/map_pub_node.cpp.o[0m
+[7.813s] [100%] [32m[1mLinking CXX executable map_pub_node[0m
+[8.190s] [100%] Built target map_pub_node

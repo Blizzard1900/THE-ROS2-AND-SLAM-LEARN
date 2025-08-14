@@ -1,0 +1,42 @@
+[01m[K/home/blizzard/ros2_ws/src/cpp01_topic/src/demo01_talker_stu.cpp:[m[K In member function ‘[01m[Kvoid MinimalPublisher::timer_callback()[m[K’:
+[01m[K/home/blizzard/ros2_ws/src/cpp01_topic/src/demo01_talker_stu.cpp:31:11:[m[K [01;31m[Kerror: [m[K‘[01m[Kstruct base_interfaces_demo::msg::Student_<std::allocator<void> >[m[K’ has no member named ‘[01m[Kheight[m[K’; did you mean ‘[01m[Kheigh[m[K’?
+   31 |       stu.[01;31m[Kheight[m[K = 1.65;
+      |           [01;31m[K^~~~~~[m[K
+      |           [32m[Kheigh[m[K
+In file included from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/logging.hpp:24[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/client.hpp:40[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/callback_group.hpp:24[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/any_executable.hpp:20[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategy.hpp:25[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategies.hpp:18[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executor_options.hpp:20[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executor.hpp:37[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors/multi_threaded_executor.hpp:25[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:21[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp:155[m[K,
+                 from [01m[K/home/blizzard/ros2_ws/src/cpp01_topic/src/demo01_talker_stu.cpp:6[m[K:
+[01m[K/home/blizzard/ros2_ws/src/cpp01_topic/src/demo01_talker_stu.cpp:32:107:[m[K [01;31m[Kerror: [m[K‘[01m[Kstruct base_interfaces_demo::msg::Student_<std::allocator<void> >[m[K’ has no member named ‘[01m[Kheight[m[K’; did you mean ‘[01m[Kheigh[m[K’?
+   32 |       RCLCPP_INFO(this->get_logger(), "学生信息:name=%s,age=%d,height=%.2f", stu.name.c_str(),stu.age,stu.[01;31m[Kheight[m[K);
+      |                                                                                                           [01;31m[K^~~~~~[m[K
+In file included from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/logging.hpp:24[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/client.hpp:40[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/callback_group.hpp:24[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/any_executable.hpp:20[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategy.hpp:25[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategies.hpp:18[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executor_options.hpp:20[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executor.hpp:37[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors/multi_threaded_executor.hpp:25[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:21[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp:155[m[K,
+                 from [01m[K/home/blizzard/ros2_ws/src/cpp01_topic/src/demo04_listener_stu.cpp:6[m[K:
+[01m[K/home/blizzard/ros2_ws/src/cpp01_topic/src/demo04_listener_stu.cpp:[m[K In member function ‘[01m[Kvoid MinimalSubscriber::topic_callback(const Student&) const[m[K’:
+[01m[K/home/blizzard/ros2_ws/src/cpp01_topic/src/demo04_listener_stu.cpp:26:115:[m[K [01;31m[Kerror: [m[K‘[01m[Kconst Student[m[K’ {aka ‘[01m[Kconst struct base_interfaces_demo::msg::Student_<std::allocator<void> >[m[K’} has no member named ‘[01m[Kheight[m[K’; did you mean ‘[01m[Kheigh[m[K’?
+   26 |       RCLCPP_INFO(this->get_logger(), "订阅的学生消息：name=%s,age=%d,height=%.2f", msg.name.c_str(),msg.age, msg.[01;31m[Kheight[m[K);
+      |                                                                                                                   [01;31m[K^~~~~~[m[K
+gmake[2]: *** [CMakeFiles/demo01_talker_stu.dir/build.make:76: CMakeFiles/demo01_talker_stu.dir/src/demo01_talker_stu.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:139: CMakeFiles/demo01_talker_stu.dir/all] Error 2
+gmake[1]: *** Waiting for unfinished jobs....
+gmake[2]: *** [CMakeFiles/demo04_listener_stu.dir/build.make:76: CMakeFiles/demo04_listener_stu.dir/src/demo04_listener_stu.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:165: CMakeFiles/demo04_listener_stu.dir/all] Error 2
+gmake: *** [Makefile:146: all] Error 2

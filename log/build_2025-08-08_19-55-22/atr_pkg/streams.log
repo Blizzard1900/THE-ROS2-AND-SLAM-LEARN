@@ -1,0 +1,52 @@
+[0.017s] Invoking command in '/home/blizzard/ros2_ws/build/atr_pkg': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake /home/blizzard/ros2_ws/src/atr_pkg -DCMAKE_INSTALL_PREFIX=/home/blizzard/ros2_ws/install/atr_pkg
+[0.028s] -- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.150s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[0.157s] -- Found rclcpp: 16.0.14 (/opt/ros/humble/share/rclcpp/cmake)
+[0.184s] -- Found rosidl_generator_c: 3.1.7 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[0.187s] -- Found rosidl_adapter: 3.1.7 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[0.192s] -- Found rosidl_generator_cpp: 3.1.7 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[0.201s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.213s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.244s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[0.246s] -- Found rmw_fastrtps_cpp: 6.2.8 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+[0.345s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[0.394s] -- Found rclpy: 3.3.17 (/opt/ros/humble/share/rclpy/cmake)
+[0.396s] -- Found ament_lint_auto: 0.12.14 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[0.469s] -- Added test 'cppcheck' to perform static code analysis on C / C++ code
+[0.469s] -- Configured cppcheck include dirs: 
+[0.469s] -- Configured cppcheck exclude dirs and/or files: 
+[0.469s] -- Added test 'flake8' to check Python code syntax and style conventions
+[0.469s] -- Added test 'lint_cmake' to check CMake code style
+[0.469s] -- Added test 'pep257' to check Python code against some of the docstring style conventions in PEP 257
+[0.470s] -- Added test 'uncrustify' to check C / C++ code style
+[0.470s] -- Configured uncrustify additional arguments: 
+[0.470s] -- Added test 'xmllint' to check XML markup files
+[0.472s] -- Configuring done
+[0.482s] -- Generating done
+[0.485s] -- Build files have been written to: /home/blizzard/ros2_ws/build/atr_pkg
+[0.493s] Invoked command in '/home/blizzard/ros2_ws/build/atr_pkg' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake /home/blizzard/ros2_ws/src/atr_pkg -DCMAKE_INSTALL_PREFIX=/home/blizzard/ros2_ws/install/atr_pkg
+[0.494s] Invoking command in '/home/blizzard/ros2_ws/build/atr_pkg': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/blizzard/ros2_ws/build/atr_pkg -- -j8 -l8
+[0.532s] [35m[1mConsolidate compiler generated dependencies of target ma_node[0m
+[0.550s] [100%] Built target ma_node
+[0.560s] Invoked command in '/home/blizzard/ros2_ws/build/atr_pkg' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/blizzard/ros2_ws/build/atr_pkg -- -j8 -l8
+[0.570s] Invoking command in '/home/blizzard/ros2_ws/build/atr_pkg': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/blizzard/ros2_ws/build/atr_pkg
+[0.577s] -- Install configuration: ""
+[0.577s] -- Execute custom install script
+[0.577s] -- Up-to-date symlink: /home/blizzard/ros2_ws/install/atr_pkg/lib/atr_pkg/ma_node
+[0.578s] -- Up-to-date symlink: /home/blizzard/ros2_ws/install/atr_pkg/lib/atr_pkg/ma_node.py
+[0.578s] -- Up-to-date symlink: /home/blizzard/ros2_ws/install/atr_pkg/share/ament_index/resource_index/package_run_dependencies/atr_pkg
+[0.578s] -- Up-to-date symlink: /home/blizzard/ros2_ws/install/atr_pkg/share/ament_index/resource_index/parent_prefix_path/atr_pkg
+[0.579s] -- Up-to-date symlink: /home/blizzard/ros2_ws/install/atr_pkg/share/atr_pkg/environment/ament_prefix_path.sh
+[0.579s] -- Up-to-date symlink: /home/blizzard/ros2_ws/install/atr_pkg/share/atr_pkg/environment/ament_prefix_path.dsv
+[0.579s] -- Up-to-date symlink: /home/blizzard/ros2_ws/install/atr_pkg/share/atr_pkg/environment/path.sh
+[0.579s] -- Up-to-date symlink: /home/blizzard/ros2_ws/install/atr_pkg/share/atr_pkg/environment/path.dsv
+[0.579s] -- Up-to-date symlink: /home/blizzard/ros2_ws/install/atr_pkg/share/atr_pkg/local_setup.bash
+[0.579s] -- Up-to-date symlink: /home/blizzard/ros2_ws/install/atr_pkg/share/atr_pkg/local_setup.sh
+[0.579s] -- Up-to-date symlink: /home/blizzard/ros2_ws/install/atr_pkg/share/atr_pkg/local_setup.zsh
+[0.579s] -- Up-to-date symlink: /home/blizzard/ros2_ws/install/atr_pkg/share/atr_pkg/local_setup.dsv
+[0.579s] -- Symlinking: /home/blizzard/ros2_ws/install/atr_pkg/share/atr_pkg/package.dsv
+[0.588s] -- Up-to-date symlink: /home/blizzard/ros2_ws/install/atr_pkg/share/ament_index/resource_index/packages/atr_pkg
+[0.588s] -- Up-to-date symlink: /home/blizzard/ros2_ws/install/atr_pkg/share/atr_pkg/cmake/atr_pkgConfig.cmake
+[0.588s] -- Up-to-date symlink: /home/blizzard/ros2_ws/install/atr_pkg/share/atr_pkg/cmake/atr_pkgConfig-version.cmake
+[0.588s] -- Up-to-date symlink: /home/blizzard/ros2_ws/install/atr_pkg/share/atr_pkg/package.xml
+[0.590s] Invoked command in '/home/blizzard/ros2_ws/build/atr_pkg' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/blizzard/ros2_ws/build/atr_pkg

@@ -1,0 +1,724 @@
+[0.000000] (-) TimerEvent: {}
+[0.000121] (atr_pkg) JobQueued: {'identifier': 'atr_pkg', 'dependencies': OrderedDict()}
+[0.000152] (ssr_pkg) JobQueued: {'identifier': 'ssr_pkg', 'dependencies': OrderedDict()}
+[0.000170] (wpr_simulation2) JobQueued: {'identifier': 'wpr_simulation2', 'dependencies': OrderedDict()}
+[0.000184] (atr_pkg) JobStarted: {'identifier': 'atr_pkg'}
+[0.005978] (ssr_pkg) JobStarted: {'identifier': 'ssr_pkg'}
+[0.010623] (wpr_simulation2) JobStarted: {'identifier': 'wpr_simulation2'}
+[0.014546] (atr_pkg) JobProgress: {'identifier': 'atr_pkg', 'progress': 'cmake'}
+[0.015539] (atr_pkg) Command: {'cmd': ['/usr/bin/cmake', '/home/blizzard/ros2_ws/src/atr_pkg', '-DCMAKE_INSTALL_PREFIX=/home/blizzard/ros2_ws/install/atr_pkg'], 'cwd': '/home/blizzard/ros2_ws/build/atr_pkg', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('HTTPS_PROXY', 'http://127.0.0.1:7890/'), ('no_proxy', 'localhost,127.0.0.0/8,::1'), ('USER', 'blizzard'), ('LC_TIME', 'zh_CN.UTF-8'), ('all_proxy', 'socks://127.0.0.1:7890/'), ('XDG_SESSION_TYPE', 'x11'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:'), ('HOME', '/home/blizzard'), ('OLDPWD', '/home/blizzard'), ('DESKTOP_SESSION', 'ubuntu'), ('NO_PROXY', 'localhost,127.0.0.0/8,::1'), ('GAZEBO_MASTER_URI', 'http://localhost:11345'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('LC_MONETARY', 'zh_CN.UTF-8'), ('SYSTEMD_EXEC_PID', '2054'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('https_proxy', 'http://127.0.0.1:7890'), ('COLCON_PREFIX_PATH', '/home/blizzard/ros2_ws/install'), ('ROS_DISTRO', 'humble'), ('GTK_IM_MODULE', 'ibus'), ('LOGNAME', 'blizzard'), ('ALL_PROXY', 'socks://127.0.0.1:7890/'), ('http_proxy', 'http://127.0.0.1:7890'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'blizzard'), ('TERM', 'xterm-256color'), ('GAZEBO_MODEL_PATH', '/usr/share/gazebo-11/models:'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('WINDOWPATH', '2'), ('OGRE_RESOURCE_PATH', '/usr/lib/x86_64-linux-gnu/OGRE-1.9.0'), ('PATH', '/opt/ros/humble/bin:/home/blizzard/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/blizzard-Legion-Y7000-2019-PG0:@/tmp/.ICE-unix/1798,unix/blizzard-Legion-Y7000-2019-PG0:/tmp/.ICE-unix/1798'), ('XDG_MENU_PREFIX', 'gnome-'), ('LC_ADDRESS', 'zh_CN.UTF-8'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/fd0062b2_823c_4199_9647_227f13de6bff'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':1'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('LC_TELEPHONE', 'zh_CN.UTF-8'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/gdm/Xauthority'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('GNOME_TERMINAL_SERVICE', ':1.94'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/home/blizzard/ros2_ws/install/ssr_pkg:/home/blizzard/ros2_ws/install/atr_pkg:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LC_NAME', 'zh_CN.UTF-8'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('LC_MEASUREMENT', 'zh_CN.UTF-8'), ('GPG_AGENT_INFO', '/run/user/1000/gnupg/S.gpg-agent:0:1'), ('GAZEBO_RESOURCE_PATH', '/usr/share/gazebo-11:'), ('LC_IDENTIFICATION', 'zh_CN.UTF-8'), ('GAZEBO_MODEL_DATABASE_URI', 'http://models.gazebosim.org'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/blizzard/ros2_ws/build/atr_pkg'), ('LC_ALL', 'en_US.UTF-8'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('GAZEBO_PLUGIN_PATH', '/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('HTTP_PROXY', 'http://127.0.0.1:7890/'), ('LC_NUMERIC', 'zh_CN.UTF-8'), ('LC_PAPER', 'zh_CN.UTF-8'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/home/blizzard/ros2_ws/install/ssr_pkg:/home/blizzard/ros2_ws/install/atr_pkg:/opt/ros/humble')]), 'shell': False}
+[0.017623] (ssr_pkg) JobProgress: {'identifier': 'ssr_pkg', 'progress': 'cmake'}
+[0.018370] (ssr_pkg) Command: {'cmd': ['/usr/bin/cmake', '/home/blizzard/ros2_ws/src/ssr_pkg', '-DCMAKE_INSTALL_PREFIX=/home/blizzard/ros2_ws/install/ssr_pkg'], 'cwd': '/home/blizzard/ros2_ws/build/ssr_pkg', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('HTTPS_PROXY', 'http://127.0.0.1:7890/'), ('no_proxy', 'localhost,127.0.0.0/8,::1'), ('USER', 'blizzard'), ('LC_TIME', 'zh_CN.UTF-8'), ('all_proxy', 'socks://127.0.0.1:7890/'), ('XDG_SESSION_TYPE', 'x11'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:'), ('HOME', '/home/blizzard'), ('OLDPWD', '/home/blizzard'), ('DESKTOP_SESSION', 'ubuntu'), ('NO_PROXY', 'localhost,127.0.0.0/8,::1'), ('GAZEBO_MASTER_URI', 'http://localhost:11345'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('LC_MONETARY', 'zh_CN.UTF-8'), ('SYSTEMD_EXEC_PID', '2054'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('https_proxy', 'http://127.0.0.1:7890'), ('COLCON_PREFIX_PATH', '/home/blizzard/ros2_ws/install'), ('ROS_DISTRO', 'humble'), ('GTK_IM_MODULE', 'ibus'), ('LOGNAME', 'blizzard'), ('ALL_PROXY', 'socks://127.0.0.1:7890/'), ('http_proxy', 'http://127.0.0.1:7890'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'blizzard'), ('TERM', 'xterm-256color'), ('GAZEBO_MODEL_PATH', '/usr/share/gazebo-11/models:'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('WINDOWPATH', '2'), ('OGRE_RESOURCE_PATH', '/usr/lib/x86_64-linux-gnu/OGRE-1.9.0'), ('PATH', '/opt/ros/humble/bin:/home/blizzard/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/blizzard-Legion-Y7000-2019-PG0:@/tmp/.ICE-unix/1798,unix/blizzard-Legion-Y7000-2019-PG0:/tmp/.ICE-unix/1798'), ('XDG_MENU_PREFIX', 'gnome-'), ('LC_ADDRESS', 'zh_CN.UTF-8'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/fd0062b2_823c_4199_9647_227f13de6bff'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':1'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('LC_TELEPHONE', 'zh_CN.UTF-8'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/gdm/Xauthority'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('GNOME_TERMINAL_SERVICE', ':1.94'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/home/blizzard/ros2_ws/install/ssr_pkg:/home/blizzard/ros2_ws/install/atr_pkg:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LC_NAME', 'zh_CN.UTF-8'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('LC_MEASUREMENT', 'zh_CN.UTF-8'), ('GPG_AGENT_INFO', '/run/user/1000/gnupg/S.gpg-agent:0:1'), ('GAZEBO_RESOURCE_PATH', '/usr/share/gazebo-11:'), ('LC_IDENTIFICATION', 'zh_CN.UTF-8'), ('GAZEBO_MODEL_DATABASE_URI', 'http://models.gazebosim.org'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/blizzard/ros2_ws/build/ssr_pkg'), ('LC_ALL', 'en_US.UTF-8'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('GAZEBO_PLUGIN_PATH', '/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('HTTP_PROXY', 'http://127.0.0.1:7890/'), ('LC_NUMERIC', 'zh_CN.UTF-8'), ('LC_PAPER', 'zh_CN.UTF-8'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/home/blizzard/ros2_ws/install/ssr_pkg:/home/blizzard/ros2_ws/install/atr_pkg:/opt/ros/humble')]), 'shell': False}
+[0.021296] (wpr_simulation2) JobProgress: {'identifier': 'wpr_simulation2', 'progress': 'cmake'}
+[0.022136] (wpr_simulation2) JobProgress: {'identifier': 'wpr_simulation2', 'progress': 'build'}
+[0.022893] (wpr_simulation2) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/blizzard/ros2_ws/build/wpr_simulation2', '--', '-j8', '-l8'], 'cwd': '/home/blizzard/ros2_ws/build/wpr_simulation2', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('HTTPS_PROXY', 'http://127.0.0.1:7890/'), ('no_proxy', 'localhost,127.0.0.0/8,::1'), ('USER', 'blizzard'), ('LC_TIME', 'zh_CN.UTF-8'), ('all_proxy', 'socks://127.0.0.1:7890/'), ('XDG_SESSION_TYPE', 'x11'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:'), ('HOME', '/home/blizzard'), ('OLDPWD', '/home/blizzard'), ('DESKTOP_SESSION', 'ubuntu'), ('NO_PROXY', 'localhost,127.0.0.0/8,::1'), ('GAZEBO_MASTER_URI', 'http://localhost:11345'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('LC_MONETARY', 'zh_CN.UTF-8'), ('SYSTEMD_EXEC_PID', '2054'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('https_proxy', 'http://127.0.0.1:7890'), ('COLCON_PREFIX_PATH', '/home/blizzard/ros2_ws/install'), ('ROS_DISTRO', 'humble'), ('GTK_IM_MODULE', 'ibus'), ('LOGNAME', 'blizzard'), ('ALL_PROXY', 'socks://127.0.0.1:7890/'), ('http_proxy', 'http://127.0.0.1:7890'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'blizzard'), ('TERM', 'xterm-256color'), ('GAZEBO_MODEL_PATH', '/usr/share/gazebo-11/models:'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('WINDOWPATH', '2'), ('OGRE_RESOURCE_PATH', '/usr/lib/x86_64-linux-gnu/OGRE-1.9.0'), ('PATH', '/opt/ros/humble/bin:/home/blizzard/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/blizzard-Legion-Y7000-2019-PG0:@/tmp/.ICE-unix/1798,unix/blizzard-Legion-Y7000-2019-PG0:/tmp/.ICE-unix/1798'), ('XDG_MENU_PREFIX', 'gnome-'), ('LC_ADDRESS', 'zh_CN.UTF-8'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/fd0062b2_823c_4199_9647_227f13de6bff'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':1'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('LC_TELEPHONE', 'zh_CN.UTF-8'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/gdm/Xauthority'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('GNOME_TERMINAL_SERVICE', ':1.94'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/home/blizzard/ros2_ws/install/ssr_pkg:/home/blizzard/ros2_ws/install/atr_pkg:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LC_NAME', 'zh_CN.UTF-8'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('LC_MEASUREMENT', 'zh_CN.UTF-8'), ('GPG_AGENT_INFO', '/run/user/1000/gnupg/S.gpg-agent:0:1'), ('GAZEBO_RESOURCE_PATH', '/usr/share/gazebo-11:'), ('LC_IDENTIFICATION', 'zh_CN.UTF-8'), ('GAZEBO_MODEL_DATABASE_URI', 'http://models.gazebosim.org'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/blizzard/ros2_ws/build/wpr_simulation2'), ('LC_ALL', 'en_US.UTF-8'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('GAZEBO_PLUGIN_PATH', '/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('HTTP_PROXY', 'http://127.0.0.1:7890/'), ('LC_NUMERIC', 'zh_CN.UTF-8'), ('LC_PAPER', 'zh_CN.UTF-8'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/home/blizzard/ros2_ws/install/ssr_pkg:/home/blizzard/ros2_ws/install/atr_pkg:/opt/ros/humble')]), 'shell': False}
+[0.027890] (atr_pkg) StdoutLine: {'line': b'-- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)\n'}
+[0.028751] (ssr_pkg) StdoutLine: {'line': b'-- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)\n'}
+[0.077497] (wpr_simulation2) StdoutLine: {'line': b'[  1%] Built target wpr_simulation2__cpp\n'}
+[0.087803] (wpr_simulation2) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target 3_publisher_node\x1b[0m\n'}
+[0.099079] (-) TimerEvent: {}
+[0.100988] (wpr_simulation2) StdoutLine: {'line': b'[  3%] Built target 3_publisher_node\n'}
+[0.111615] (wpr_simulation2) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target 3_subscriber_node\x1b[0m\n'}
+[0.126059] (wpr_simulation2) StdoutLine: {'line': b'[  6%] Built target 3_subscriber_node\n'}
+[0.135838] (wpr_simulation2) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target 4_velocity_command\x1b[0m\n'}
+[0.149564] (atr_pkg) StdoutLine: {'line': b'-- Override CMake install command with custom implementation using symlinks instead of copying resources\n'}
+[0.149742] (ssr_pkg) StdoutLine: {'line': b'-- Override CMake install command with custom implementation using symlinks instead of copying resources\n'}
+[0.153491] (wpr_simulation2) StdoutLine: {'line': b'[  8%] Built target 4_velocity_command\n'}
+[0.155681] (ssr_pkg) StdoutLine: {'line': b'-- Found rclpy: 3.3.17 (/opt/ros/humble/share/rclpy/cmake)\n'}
+[0.155842] (ssr_pkg) StdoutLine: {'line': b'-- Found rclcpp: 16.0.14 (/opt/ros/humble/share/rclcpp/cmake)\n'}
+[0.156982] (atr_pkg) StdoutLine: {'line': b'-- Found rclcpp: 16.0.14 (/opt/ros/humble/share/rclcpp/cmake)\n'}
+[0.162514] (wpr_simulation2) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target 5_lidar_data\x1b[0m\n'}
+[0.177324] (wpr_simulation2) StdoutLine: {'line': b'[ 11%] Built target 5_lidar_data\n'}
+[0.183174] (ssr_pkg) StdoutLine: {'line': b'-- Found rosidl_generator_c: 3.1.7 (/opt/ros/humble/share/rosidl_generator_c/cmake)\n'}
+[0.184475] (atr_pkg) StdoutLine: {'line': b'-- Found rosidl_generator_c: 3.1.7 (/opt/ros/humble/share/rosidl_generator_c/cmake)\n'}
+[0.185481] (ssr_pkg) StdoutLine: {'line': b'-- Found rosidl_adapter: 3.1.7 (/opt/ros/humble/share/rosidl_adapter/cmake)\n'}
+[0.186678] (atr_pkg) StdoutLine: {'line': b'-- Found rosidl_adapter: 3.1.7 (/opt/ros/humble/share/rosidl_adapter/cmake)\n'}
+[0.187246] (wpr_simulation2) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target 5_lidar_behavior\x1b[0m\n'}
+[0.190513] (ssr_pkg) StdoutLine: {'line': b'-- Found rosidl_generator_cpp: 3.1.7 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)\n'}
+[0.191959] (atr_pkg) StdoutLine: {'line': b'-- Found rosidl_generator_cpp: 3.1.7 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)\n'}
+[0.199234] (-) TimerEvent: {}
+[0.199524] (ssr_pkg) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[0.200779] (atr_pkg) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[0.201236] (wpr_simulation2) StdoutLine: {'line': b'[ 13%] Built target 5_lidar_behavior\n'}
+[0.211695] (wpr_simulation2) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target 6_imu_data\x1b[0m\n'}
+[0.211940] (ssr_pkg) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[0.213268] (atr_pkg) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[0.225466] (wpr_simulation2) StdoutLine: {'line': b'[ 16%] Built target 6_imu_data\n'}
+[0.236444] (wpr_simulation2) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target 6_imu_behavior\x1b[0m\n'}
+[0.243674] (ssr_pkg) StdoutLine: {'line': b'-- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)\n'}
+[0.244425] (atr_pkg) StdoutLine: {'line': b'-- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)\n'}
+[0.244930] (ssr_pkg) StdoutLine: {'line': b'-- Found rmw_fastrtps_cpp: 6.2.8 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)\n'}
+[0.245790] (atr_pkg) StdoutLine: {'line': b'-- Found rmw_fastrtps_cpp: 6.2.8 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)\n'}
+[0.250285] (wpr_simulation2) StdoutLine: {'line': b'[ 18%] Built target 6_imu_behavior\n'}
+[0.259772] (wpr_simulation2) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target 8_waypoint_navigation\x1b[0m\n'}
+[0.274375] (wpr_simulation2) StdoutLine: {'line': b'[ 21%] Built target 8_waypoint_navigation\n'}
+[0.283928] (wpr_simulation2) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target 9_cv_image\x1b[0m\n'}
+[0.297766] (wpr_simulation2) StdoutLine: {'line': b'[ 24%] Built target 9_cv_image\n'}
+[0.299431] (-) TimerEvent: {}
+[0.311291] (wpr_simulation2) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target 9_cv_hsv\x1b[0m\n'}
+[0.326690] (wpr_simulation2) StdoutLine: {'line': b'[ 26%] Built target 9_cv_hsv\n'}
+[0.335820] (wpr_simulation2) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target 9_cv_follow\x1b[0m\n'}
+[0.344724] (atr_pkg) StdoutLine: {'line': b"-- Using RMW implementation 'rmw_fastrtps_cpp' as default\n"}
+[0.347841] (ssr_pkg) StdoutLine: {'line': b"-- Using RMW implementation 'rmw_fastrtps_cpp' as default\n"}
+[0.351076] (wpr_simulation2) StdoutLine: {'line': b'[ 29%] Built target 9_cv_follow\n'}
+[0.360265] (wpr_simulation2) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target 9_cv_face_detect\x1b[0m\n'}
+[0.376051] (wpr_simulation2) StdoutLine: {'line': b'[ 31%] Built target 9_cv_face_detect\n'}
+[0.387353] (wpr_simulation2) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target 10_pc_data\x1b[0m\n'}
+[0.394329] (atr_pkg) StdoutLine: {'line': b'-- Found rclpy: 3.3.17 (/opt/ros/humble/share/rclpy/cmake)\n'}
+[0.395705] (atr_pkg) StdoutLine: {'line': b'-- Found ament_lint_auto: 0.12.14 (/opt/ros/humble/share/ament_lint_auto/cmake)\n'}
+[0.399510] (-) TimerEvent: {}
+[0.400081] (ssr_pkg) StdoutLine: {'line': b'-- Found ament_lint_auto: 0.12.14 (/opt/ros/humble/share/ament_lint_auto/cmake)\n'}
+[0.408583] (wpr_simulation2) StdoutLine: {'line': b'[ 34%] Built target 10_pc_data\n'}
+[0.419179] (wpr_simulation2) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target 10_pc_objects\x1b[0m\n'}
+[0.443899] (wpr_simulation2) StdoutLine: {'line': b'[ 36%] Built target 10_pc_objects\n'}
+[0.455065] (wpr_simulation2) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target 11_mani_ctrl\x1b[0m\n'}
+[0.468706] (atr_pkg) StdoutLine: {'line': b"-- Added test 'cppcheck' to perform static code analysis on C / C++ code\n"}
+[0.468928] (atr_pkg) StdoutLine: {'line': b'-- Configured cppcheck include dirs: \n'}
+[0.468987] (atr_pkg) StdoutLine: {'line': b'-- Configured cppcheck exclude dirs and/or files: \n'}
+[0.469118] (atr_pkg) StdoutLine: {'line': b"-- Added test 'flake8' to check Python code syntax and style conventions\n"}
+[0.469367] (atr_pkg) StdoutLine: {'line': b"-- Added test 'lint_cmake' to check CMake code style\n"}
+[0.469585] (atr_pkg) StdoutLine: {'line': b"-- Added test 'pep257' to check Python code against some of the docstring style conventions in PEP 257\n"}
+[0.469954] (ssr_pkg) StdoutLine: {'line': b"-- Added test 'cppcheck' to perform static code analysis on C / C++ code\n"}
+[0.470075] (ssr_pkg) StdoutLine: {'line': b'-- Configured cppcheck include dirs: \n'}
+[0.470135] (ssr_pkg) StdoutLine: {'line': b'-- Configured cppcheck exclude dirs and/or files: \n'}
+[0.470246] (atr_pkg) StdoutLine: {'line': b"-- Added test 'uncrustify' to check C / C++ code style\n"}
+[0.470303] (atr_pkg) StdoutLine: {'line': b'-- Configured uncrustify additional arguments: \n'}
+[0.470385] (ssr_pkg) StdoutLine: {'line': b"-- Added test 'flake8' to check Python code syntax and style conventions\n"}
+[0.470471] (atr_pkg) StdoutLine: {'line': b"-- Added test 'xmllint' to check XML markup files\n"}
+[0.470578] (wpr_simulation2) StdoutLine: {'line': b'[ 39%] Built target 11_mani_ctrl\n'}
+[0.470761] (ssr_pkg) StdoutLine: {'line': b"-- Added test 'lint_cmake' to check CMake code style\n"}
+[0.471004] (ssr_pkg) StdoutLine: {'line': b"-- Added test 'pep257' to check Python code against some of the docstring style conventions in PEP 257\n"}
+[0.472068] (atr_pkg) StdoutLine: {'line': b'-- Configuring done\n'}
+[0.472469] (ssr_pkg) StdoutLine: {'line': b"-- Added test 'uncrustify' to check C / C++ code style\n"}
+[0.472613] (ssr_pkg) StdoutLine: {'line': b'-- Configured uncrustify additional arguments: \n'}
+[0.472769] (ssr_pkg) StdoutLine: {'line': b"-- Added test 'xmllint' to check XML markup files\n"}
+[0.473692] (ssr_pkg) StdoutLine: {'line': b'-- Configuring done\n'}
+[0.481798] (wpr_simulation2) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target 12_fetch\x1b[0m\n'}
+[0.482054] (atr_pkg) StdoutLine: {'line': b'-- Generating done\n'}
+[0.484266] (ssr_pkg) StdoutLine: {'line': b'-- Generating done\n'}
+[0.485384] (atr_pkg) StdoutLine: {'line': b'-- Build files have been written to: /home/blizzard/ros2_ws/build/atr_pkg\n'}
+[0.488771] (ssr_pkg) StdoutLine: {'line': b'-- Build files have been written to: /home/blizzard/ros2_ws/build/ssr_pkg\n'}
+[0.492803] (atr_pkg) CommandEnded: {'returncode': 0}
+[0.493498] (atr_pkg) JobProgress: {'identifier': 'atr_pkg', 'progress': 'build'}
+[0.493744] (atr_pkg) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/blizzard/ros2_ws/build/atr_pkg', '--', '-j8', '-l8'], 'cwd': '/home/blizzard/ros2_ws/build/atr_pkg', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('HTTPS_PROXY', 'http://127.0.0.1:7890/'), ('no_proxy', 'localhost,127.0.0.0/8,::1'), ('USER', 'blizzard'), ('LC_TIME', 'zh_CN.UTF-8'), ('all_proxy', 'socks://127.0.0.1:7890/'), ('XDG_SESSION_TYPE', 'x11'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:'), ('HOME', '/home/blizzard'), ('OLDPWD', '/home/blizzard'), ('DESKTOP_SESSION', 'ubuntu'), ('NO_PROXY', 'localhost,127.0.0.0/8,::1'), ('GAZEBO_MASTER_URI', 'http://localhost:11345'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('LC_MONETARY', 'zh_CN.UTF-8'), ('SYSTEMD_EXEC_PID', '2054'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('https_proxy', 'http://127.0.0.1:7890'), ('COLCON_PREFIX_PATH', '/home/blizzard/ros2_ws/install'), ('ROS_DISTRO', 'humble'), ('GTK_IM_MODULE', 'ibus'), ('LOGNAME', 'blizzard'), ('ALL_PROXY', 'socks://127.0.0.1:7890/'), ('http_proxy', 'http://127.0.0.1:7890'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'blizzard'), ('TERM', 'xterm-256color'), ('GAZEBO_MODEL_PATH', '/usr/share/gazebo-11/models:'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('WINDOWPATH', '2'), ('OGRE_RESOURCE_PATH', '/usr/lib/x86_64-linux-gnu/OGRE-1.9.0'), ('PATH', '/opt/ros/humble/bin:/home/blizzard/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/blizzard-Legion-Y7000-2019-PG0:@/tmp/.ICE-unix/1798,unix/blizzard-Legion-Y7000-2019-PG0:/tmp/.ICE-unix/1798'), ('XDG_MENU_PREFIX', 'gnome-'), ('LC_ADDRESS', 'zh_CN.UTF-8'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/fd0062b2_823c_4199_9647_227f13de6bff'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':1'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('LC_TELEPHONE', 'zh_CN.UTF-8'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/gdm/Xauthority'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('GNOME_TERMINAL_SERVICE', ':1.94'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/home/blizzard/ros2_ws/install/ssr_pkg:/home/blizzard/ros2_ws/install/atr_pkg:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LC_NAME', 'zh_CN.UTF-8'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('LC_MEASUREMENT', 'zh_CN.UTF-8'), ('GPG_AGENT_INFO', '/run/user/1000/gnupg/S.gpg-agent:0:1'), ('GAZEBO_RESOURCE_PATH', '/usr/share/gazebo-11:'), ('LC_IDENTIFICATION', 'zh_CN.UTF-8'), ('GAZEBO_MODEL_DATABASE_URI', 'http://models.gazebosim.org'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/blizzard/ros2_ws/build/atr_pkg'), ('LC_ALL', 'en_US.UTF-8'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('GAZEBO_PLUGIN_PATH', '/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('HTTP_PROXY', 'http://127.0.0.1:7890/'), ('LC_NUMERIC', 'zh_CN.UTF-8'), ('LC_PAPER', 'zh_CN.UTF-8'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/home/blizzard/ros2_ws/install/ssr_pkg:/home/blizzard/ros2_ws/install/atr_pkg:/opt/ros/humble')]), 'shell': False}
+[0.496022] (wpr_simulation2) StdoutLine: {'line': b'[ 41%] Built target 12_fetch\n'}
+[0.496428] (ssr_pkg) CommandEnded: {'returncode': 0}
+[0.497020] (ssr_pkg) JobProgress: {'identifier': 'ssr_pkg', 'progress': 'build'}
+[0.497371] (ssr_pkg) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/blizzard/ros2_ws/build/ssr_pkg', '--', '-j8', '-l8'], 'cwd': '/home/blizzard/ros2_ws/build/ssr_pkg', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('HTTPS_PROXY', 'http://127.0.0.1:7890/'), ('no_proxy', 'localhost,127.0.0.0/8,::1'), ('USER', 'blizzard'), ('LC_TIME', 'zh_CN.UTF-8'), ('all_proxy', 'socks://127.0.0.1:7890/'), ('XDG_SESSION_TYPE', 'x11'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:'), ('HOME', '/home/blizzard'), ('OLDPWD', '/home/blizzard'), ('DESKTOP_SESSION', 'ubuntu'), ('NO_PROXY', 'localhost,127.0.0.0/8,::1'), ('GAZEBO_MASTER_URI', 'http://localhost:11345'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('LC_MONETARY', 'zh_CN.UTF-8'), ('SYSTEMD_EXEC_PID', '2054'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('https_proxy', 'http://127.0.0.1:7890'), ('COLCON_PREFIX_PATH', '/home/blizzard/ros2_ws/install'), ('ROS_DISTRO', 'humble'), ('GTK_IM_MODULE', 'ibus'), ('LOGNAME', 'blizzard'), ('ALL_PROXY', 'socks://127.0.0.1:7890/'), ('http_proxy', 'http://127.0.0.1:7890'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'blizzard'), ('TERM', 'xterm-256color'), ('GAZEBO_MODEL_PATH', '/usr/share/gazebo-11/models:'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('WINDOWPATH', '2'), ('OGRE_RESOURCE_PATH', '/usr/lib/x86_64-linux-gnu/OGRE-1.9.0'), ('PATH', '/opt/ros/humble/bin:/home/blizzard/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/blizzard-Legion-Y7000-2019-PG0:@/tmp/.ICE-unix/1798,unix/blizzard-Legion-Y7000-2019-PG0:/tmp/.ICE-unix/1798'), ('XDG_MENU_PREFIX', 'gnome-'), ('LC_ADDRESS', 'zh_CN.UTF-8'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/fd0062b2_823c_4199_9647_227f13de6bff'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':1'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('LC_TELEPHONE', 'zh_CN.UTF-8'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/gdm/Xauthority'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('GNOME_TERMINAL_SERVICE', ':1.94'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/home/blizzard/ros2_ws/install/ssr_pkg:/home/blizzard/ros2_ws/install/atr_pkg:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LC_NAME', 'zh_CN.UTF-8'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('LC_MEASUREMENT', 'zh_CN.UTF-8'), ('GPG_AGENT_INFO', '/run/user/1000/gnupg/S.gpg-agent:0:1'), ('GAZEBO_RESOURCE_PATH', '/usr/share/gazebo-11:'), ('LC_IDENTIFICATION', 'zh_CN.UTF-8'), ('GAZEBO_MODEL_DATABASE_URI', 'http://models.gazebosim.org'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/blizzard/ros2_ws/build/ssr_pkg'), ('LC_ALL', 'en_US.UTF-8'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('GAZEBO_PLUGIN_PATH', '/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('HTTP_PROXY', 'http://127.0.0.1:7890/'), ('LC_NUMERIC', 'zh_CN.UTF-8'), ('LC_PAPER', 'zh_CN.UTF-8'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/home/blizzard/ros2_ws/install/ssr_pkg:/home/blizzard/ros2_ws/install/atr_pkg:/opt/ros/humble')]), 'shell': False}
+[0.499701] (-) TimerEvent: {}
+[0.506968] (wpr_simulation2) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target demo_nav2_client\x1b[0m\n'}
+[0.522929] (wpr_simulation2) StdoutLine: {'line': b'[ 44%] Built target demo_nav2_client\n'}
+[0.532118] (wpr_simulation2) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target wpr_simulation2__rosidl_typesupport_cpp\x1b[0m\n'}
+[0.532462] (atr_pkg) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target ma_node\x1b[0m\n'}
+[0.532662] (ssr_pkg) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target chao_node\x1b[0m\n'}
+[0.547362] (wpr_simulation2) StdoutLine: {'line': b'[ 48%] Built target wpr_simulation2__rosidl_typesupport_cpp\n'}
+[0.549871] (atr_pkg) StdoutLine: {'line': b'[100%] Built target ma_node\n'}
+[0.550123] (ssr_pkg) StdoutLine: {'line': b'[ 50%] Built target chao_node\n'}
+[0.556745] (wpr_simulation2) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target wpr_simulation2__rosidl_typesupport_fastrtps_cpp\x1b[0m\n'}
+[0.559670] (atr_pkg) CommandEnded: {'returncode': 0}
+[0.560282] (ssr_pkg) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target yao_node\x1b[0m\n'}
+[0.560828] (atr_pkg) JobProgress: {'identifier': 'atr_pkg', 'progress': 'install'}
+[0.567325] (wpr_simulation2) StdoutLine: {'line': b'[ 51%] Built target wpr_simulation2__rosidl_typesupport_fastrtps_cpp\n'}
+[0.569172] (atr_pkg) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/blizzard/ros2_ws/build/atr_pkg'], 'cwd': '/home/blizzard/ros2_ws/build/atr_pkg', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('HTTPS_PROXY', 'http://127.0.0.1:7890/'), ('no_proxy', 'localhost,127.0.0.0/8,::1'), ('USER', 'blizzard'), ('LC_TIME', 'zh_CN.UTF-8'), ('all_proxy', 'socks://127.0.0.1:7890/'), ('XDG_SESSION_TYPE', 'x11'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:'), ('HOME', '/home/blizzard'), ('OLDPWD', '/home/blizzard'), ('DESKTOP_SESSION', 'ubuntu'), ('NO_PROXY', 'localhost,127.0.0.0/8,::1'), ('GAZEBO_MASTER_URI', 'http://localhost:11345'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('LC_MONETARY', 'zh_CN.UTF-8'), ('SYSTEMD_EXEC_PID', '2054'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('https_proxy', 'http://127.0.0.1:7890'), ('COLCON_PREFIX_PATH', '/home/blizzard/ros2_ws/install'), ('ROS_DISTRO', 'humble'), ('GTK_IM_MODULE', 'ibus'), ('LOGNAME', 'blizzard'), ('ALL_PROXY', 'socks://127.0.0.1:7890/'), ('http_proxy', 'http://127.0.0.1:7890'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'blizzard'), ('TERM', 'xterm-256color'), ('GAZEBO_MODEL_PATH', '/usr/share/gazebo-11/models:'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('WINDOWPATH', '2'), ('OGRE_RESOURCE_PATH', '/usr/lib/x86_64-linux-gnu/OGRE-1.9.0'), ('PATH', '/opt/ros/humble/bin:/home/blizzard/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/blizzard-Legion-Y7000-2019-PG0:@/tmp/.ICE-unix/1798,unix/blizzard-Legion-Y7000-2019-PG0:/tmp/.ICE-unix/1798'), ('XDG_MENU_PREFIX', 'gnome-'), ('LC_ADDRESS', 'zh_CN.UTF-8'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/fd0062b2_823c_4199_9647_227f13de6bff'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':1'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('LC_TELEPHONE', 'zh_CN.UTF-8'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/gdm/Xauthority'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('GNOME_TERMINAL_SERVICE', ':1.94'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/home/blizzard/ros2_ws/install/ssr_pkg:/home/blizzard/ros2_ws/install/atr_pkg:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LC_NAME', 'zh_CN.UTF-8'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('LC_MEASUREMENT', 'zh_CN.UTF-8'), ('GPG_AGENT_INFO', '/run/user/1000/gnupg/S.gpg-agent:0:1'), ('GAZEBO_RESOURCE_PATH', '/usr/share/gazebo-11:'), ('LC_IDENTIFICATION', 'zh_CN.UTF-8'), ('GAZEBO_MODEL_DATABASE_URI', 'http://models.gazebosim.org'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/blizzard/ros2_ws/build/atr_pkg'), ('LC_ALL', 'en_US.UTF-8'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('GAZEBO_PLUGIN_PATH', '/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('HTTP_PROXY', 'http://127.0.0.1:7890/'), ('LC_NUMERIC', 'zh_CN.UTF-8'), ('LC_PAPER', 'zh_CN.UTF-8'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/home/blizzard/ros2_ws/install/ssr_pkg:/home/blizzard/ros2_ws/install/atr_pkg:/opt/ros/humble')]), 'shell': False}
+[0.574229] (ssr_pkg) StdoutLine: {'line': b'[100%] Built target yao_node\n'}
+[0.576942] (atr_pkg) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[0.577165] (wpr_simulation2) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target wpr_simulation2__rosidl_typesupport_introspection_cpp\x1b[0m\n'}
+[0.577355] (atr_pkg) StdoutLine: {'line': b'-- Execute custom install script\n'}
+[0.577500] (atr_pkg) StdoutLine: {'line': b'-- Up-to-date symlink: /home/blizzard/ros2_ws/install/atr_pkg/lib/atr_pkg/ma_node\n'}
+[0.577667] (atr_pkg) StdoutLine: {'line': b'-- Up-to-date symlink: /home/blizzard/ros2_ws/install/atr_pkg/lib/atr_pkg/ma_node.py\n'}
+[0.577895] (atr_pkg) StdoutLine: {'line': b'-- Up-to-date symlink: /home/blizzard/ros2_ws/install/atr_pkg/share/ament_index/resource_index/package_run_dependencies/atr_pkg\n'}
+[0.578045] (atr_pkg) StdoutLine: {'line': b'-- Up-to-date symlink: /home/blizzard/ros2_ws/install/atr_pkg/share/ament_index/resource_index/parent_prefix_path/atr_pkg\n'}
+[0.578593] (atr_pkg) StdoutLine: {'line': b'-- Up-to-date symlink: /home/blizzard/ros2_ws/install/atr_pkg/share/atr_pkg/environment/ament_prefix_path.sh\n'}
+[0.578745] (atr_pkg) StdoutLine: {'line': b'-- Up-to-date symlink: /home/blizzard/ros2_ws/install/atr_pkg/share/atr_pkg/environment/ament_prefix_path.dsv\n'}
+[0.578836] (atr_pkg) StdoutLine: {'line': b'-- Up-to-date symlink: /home/blizzard/ros2_ws/install/atr_pkg/share/atr_pkg/environment/path.sh\n'}
+[0.578959] (atr_pkg) StdoutLine: {'line': b'-- Up-to-date symlink: /home/blizzard/ros2_ws/install/atr_pkg/share/atr_pkg/environment/path.dsv\n'}
+[0.579107] (atr_pkg) StdoutLine: {'line': b'-- Up-to-date symlink: /home/blizzard/ros2_ws/install/atr_pkg/share/atr_pkg/local_setup.bash\n'}
+[0.579225] (atr_pkg) StdoutLine: {'line': b'-- Up-to-date symlink: /home/blizzard/ros2_ws/install/atr_pkg/share/atr_pkg/local_setup.sh\n'}
+[0.579340] (atr_pkg) StdoutLine: {'line': b'-- Up-to-date symlink: /home/blizzard/ros2_ws/install/atr_pkg/share/atr_pkg/local_setup.zsh\n'}
+[0.579450] (atr_pkg) StdoutLine: {'line': b'-- Up-to-date symlink: /home/blizzard/ros2_ws/install/atr_pkg/share/atr_pkg/local_setup.dsv\n'}
+[0.579556] (atr_pkg) StdoutLine: {'line': b'-- Symlinking: /home/blizzard/ros2_ws/install/atr_pkg/share/atr_pkg/package.dsv\n'}
+[0.584881] (ssr_pkg) CommandEnded: {'returncode': 0}
+[0.585466] (ssr_pkg) JobProgress: {'identifier': 'ssr_pkg', 'progress': 'install'}
+[0.585658] (ssr_pkg) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/blizzard/ros2_ws/build/ssr_pkg'], 'cwd': '/home/blizzard/ros2_ws/build/ssr_pkg', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('HTTPS_PROXY', 'http://127.0.0.1:7890/'), ('no_proxy', 'localhost,127.0.0.0/8,::1'), ('USER', 'blizzard'), ('LC_TIME', 'zh_CN.UTF-8'), ('all_proxy', 'socks://127.0.0.1:7890/'), ('XDG_SESSION_TYPE', 'x11'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:'), ('HOME', '/home/blizzard'), ('OLDPWD', '/home/blizzard'), ('DESKTOP_SESSION', 'ubuntu'), ('NO_PROXY', 'localhost,127.0.0.0/8,::1'), ('GAZEBO_MASTER_URI', 'http://localhost:11345'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('LC_MONETARY', 'zh_CN.UTF-8'), ('SYSTEMD_EXEC_PID', '2054'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('https_proxy', 'http://127.0.0.1:7890'), ('COLCON_PREFIX_PATH', '/home/blizzard/ros2_ws/install'), ('ROS_DISTRO', 'humble'), ('GTK_IM_MODULE', 'ibus'), ('LOGNAME', 'blizzard'), ('ALL_PROXY', 'socks://127.0.0.1:7890/'), ('http_proxy', 'http://127.0.0.1:7890'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'blizzard'), ('TERM', 'xterm-256color'), ('GAZEBO_MODEL_PATH', '/usr/share/gazebo-11/models:'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('WINDOWPATH', '2'), ('OGRE_RESOURCE_PATH', '/usr/lib/x86_64-linux-gnu/OGRE-1.9.0'), ('PATH', '/opt/ros/humble/bin:/home/blizzard/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/blizzard-Legion-Y7000-2019-PG0:@/tmp/.ICE-unix/1798,unix/blizzard-Legion-Y7000-2019-PG0:/tmp/.ICE-unix/1798'), ('XDG_MENU_PREFIX', 'gnome-'), ('LC_ADDRESS', 'zh_CN.UTF-8'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/fd0062b2_823c_4199_9647_227f13de6bff'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':1'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('LC_TELEPHONE', 'zh_CN.UTF-8'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/gdm/Xauthority'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('GNOME_TERMINAL_SERVICE', ':1.94'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/home/blizzard/ros2_ws/install/ssr_pkg:/home/blizzard/ros2_ws/install/atr_pkg:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LC_NAME', 'zh_CN.UTF-8'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('LC_MEASUREMENT', 'zh_CN.UTF-8'), ('GPG_AGENT_INFO', '/run/user/1000/gnupg/S.gpg-agent:0:1'), ('GAZEBO_RESOURCE_PATH', '/usr/share/gazebo-11:'), ('LC_IDENTIFICATION', 'zh_CN.UTF-8'), ('GAZEBO_MODEL_DATABASE_URI', 'http://models.gazebosim.org'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/blizzard/ros2_ws/build/ssr_pkg'), ('LC_ALL', 'en_US.UTF-8'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('GAZEBO_PLUGIN_PATH', '/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('HTTP_PROXY', 'http://127.0.0.1:7890/'), ('LC_NUMERIC', 'zh_CN.UTF-8'), ('LC_PAPER', 'zh_CN.UTF-8'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/home/blizzard/ros2_ws/install/ssr_pkg:/home/blizzard/ros2_ws/install/atr_pkg:/opt/ros/humble')]), 'shell': False}
+[0.587270] (wpr_simulation2) StdoutLine: {'line': b'[ 55%] Built target wpr_simulation2__rosidl_typesupport_introspection_cpp\n'}
+[0.588050] (atr_pkg) StdoutLine: {'line': b'-- Up-to-date symlink: /home/blizzard/ros2_ws/install/atr_pkg/share/ament_index/resource_index/packages/atr_pkg\n'}
+[0.588237] (atr_pkg) StdoutLine: {'line': b'-- Up-to-date symlink: /home/blizzard/ros2_ws/install/atr_pkg/share/atr_pkg/cmake/atr_pkgConfig.cmake\n'}
+[0.588371] (atr_pkg) StdoutLine: {'line': b'-- Up-to-date symlink: /home/blizzard/ros2_ws/install/atr_pkg/share/atr_pkg/cmake/atr_pkgConfig-version.cmake\n'}
+[0.588578] (atr_pkg) StdoutLine: {'line': b'-- Up-to-date symlink: /home/blizzard/ros2_ws/install/atr_pkg/share/atr_pkg/package.xml\n'}
+[0.590304] (atr_pkg) CommandEnded: {'returncode': 0}
+[0.593338] (ssr_pkg) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[0.593502] (ssr_pkg) StdoutLine: {'line': b'-- Execute custom install script\n'}
+[0.593588] (ssr_pkg) StdoutLine: {'line': b'-- Up-to-date symlink: /home/blizzard/ros2_ws/install/ssr_pkg/lib/ssr_pkg/chao_node\n'}
+[0.593690] (ssr_pkg) StdoutLine: {'line': b'-- Up-to-date symlink: /home/blizzard/ros2_ws/install/ssr_pkg/lib/ssr_pkg/yao_node\n'}
+[0.593875] (ssr_pkg) StdoutLine: {'line': b'-- Up-to-date symlink: /home/blizzard/ros2_ws/install/ssr_pkg/lib/ssr_pkg/chao_node.py\n'}
+[0.594038] (ssr_pkg) StdoutLine: {'line': b'-- Up-to-date symlink: /home/blizzard/ros2_ws/install/ssr_pkg/lib/ssr_pkg/yao_node.py\n'}
+[0.594257] (ssr_pkg) StdoutLine: {'line': b'-- Up-to-date symlink: /home/blizzard/ros2_ws/install/ssr_pkg/share/ament_index/resource_index/package_run_dependencies/ssr_pkg\n'}
+[0.594432] (ssr_pkg) StdoutLine: {'line': b'-- Up-to-date symlink: /home/blizzard/ros2_ws/install/ssr_pkg/share/ament_index/resource_index/parent_prefix_path/ssr_pkg\n'}
+[0.594601] (ssr_pkg) StdoutLine: {'line': b'-- Up-to-date symlink: /home/blizzard/ros2_ws/install/ssr_pkg/share/ssr_pkg/environment/ament_prefix_path.sh\n'}
+[0.594865] (ssr_pkg) StdoutLine: {'line': b'-- Up-to-date symlink: /home/blizzard/ros2_ws/install/ssr_pkg/share/ssr_pkg/environment/ament_prefix_path.dsv\n'}
+[0.595449] (ssr_pkg) StdoutLine: {'line': b'-- Up-to-date symlink: /home/blizzard/ros2_ws/install/ssr_pkg/share/ssr_pkg/environment/path.sh\n'}
+[0.595532] (ssr_pkg) StdoutLine: {'line': b'-- Up-to-date symlink: /home/blizzard/ros2_ws/install/ssr_pkg/share/ssr_pkg/environment/path.dsv\n'}
+[0.595716] (ssr_pkg) StdoutLine: {'line': b'-- Up-to-date symlink: /home/blizzard/ros2_ws/install/ssr_pkg/share/ssr_pkg/local_setup.bash\n'}
+[0.595827] (ssr_pkg) StdoutLine: {'line': b'-- Up-to-date symlink: /home/blizzard/ros2_ws/install/ssr_pkg/share/ssr_pkg/local_setup.sh\n'}
+[0.595880] (ssr_pkg) StdoutLine: {'line': b'-- Up-to-date symlink: /home/blizzard/ros2_ws/install/ssr_pkg/share/ssr_pkg/local_setup.zsh\n'}
+[0.596379] (ssr_pkg) StdoutLine: {'line': b'-- Up-to-date symlink: /home/blizzard/ros2_ws/install/ssr_pkg/share/ssr_pkg/local_setup.dsv\n'}
+[0.596540] (ssr_pkg) StdoutLine: {'line': b'-- Symlinking: /home/blizzard/ros2_ws/install/ssr_pkg/share/ssr_pkg/package.dsv\n'}
+[0.599863] (-) TimerEvent: {}
+[0.604481] (ssr_pkg) StdoutLine: {'line': b'-- Up-to-date symlink: /home/blizzard/ros2_ws/install/ssr_pkg/share/ament_index/resource_index/packages/ssr_pkg\n'}
+[0.604696] (ssr_pkg) StdoutLine: {'line': b'-- Up-to-date symlink: /home/blizzard/ros2_ws/install/ssr_pkg/share/ssr_pkg/cmake/ssr_pkgConfig.cmake\n'}
+[0.604817] (ssr_pkg) StdoutLine: {'line': b'-- Up-to-date symlink: /home/blizzard/ros2_ws/install/ssr_pkg/share/ssr_pkg/cmake/ssr_pkgConfig-version.cmake\n'}
+[0.605032] (ssr_pkg) StdoutLine: {'line': b'-- Up-to-date symlink: /home/blizzard/ros2_ws/install/ssr_pkg/share/ssr_pkg/package.xml\n'}
+[0.606392] (wpr_simulation2) StdoutLine: {'line': b'[ 56%] \x1b[32mBuilding CXX object CMakeFiles/objects_publisher.dir/src/objects_publisher.cpp.o\x1b[0m\n'}
+[0.611383] (atr_pkg) JobEnded: {'identifier': 'atr_pkg', 'rc': 0}
+[0.612431] (ssr_pkg) CommandEnded: {'returncode': 0}
+[0.623829] (ssr_pkg) JobEnded: {'identifier': 'ssr_pkg', 'rc': 0}
+[0.699992] (-) TimerEvent: {}
+[0.800349] (-) TimerEvent: {}
+[0.900756] (-) TimerEvent: {}
+[1.001249] (-) TimerEvent: {}
+[1.101776] (-) TimerEvent: {}
+[1.202191] (-) TimerEvent: {}
+[1.302478] (-) TimerEvent: {}
+[1.402785] (-) TimerEvent: {}
+[1.503075] (-) TimerEvent: {}
+[1.603365] (-) TimerEvent: {}
+[1.703648] (-) TimerEvent: {}
+[1.803902] (-) TimerEvent: {}
+[1.904178] (-) TimerEvent: {}
+[2.004466] (-) TimerEvent: {}
+[2.104792] (-) TimerEvent: {}
+[2.205430] (-) TimerEvent: {}
+[2.305799] (-) TimerEvent: {}
+[2.406207] (-) TimerEvent: {}
+[2.506709] (-) TimerEvent: {}
+[2.607070] (-) TimerEvent: {}
+[2.707636] (-) TimerEvent: {}
+[2.808329] (-) TimerEvent: {}
+[2.908781] (-) TimerEvent: {}
+[3.009082] (-) TimerEvent: {}
+[3.109335] (-) TimerEvent: {}
+[3.209698] (-) TimerEvent: {}
+[3.310129] (-) TimerEvent: {}
+[3.410415] (-) TimerEvent: {}
+[3.510709] (-) TimerEvent: {}
+[3.610949] (-) TimerEvent: {}
+[3.711230] (-) TimerEvent: {}
+[3.811466] (-) TimerEvent: {}
+[3.911751] (-) TimerEvent: {}
+[4.012027] (-) TimerEvent: {}
+[4.112342] (-) TimerEvent: {}
+[4.212914] (-) TimerEvent: {}
+[4.313573] (-) TimerEvent: {}
+[4.414166] (-) TimerEvent: {}
+[4.514873] (-) TimerEvent: {}
+[4.615329] (-) TimerEvent: {}
+[4.715569] (-) TimerEvent: {}
+[4.815859] (-) TimerEvent: {}
+[4.916101] (-) TimerEvent: {}
+[5.016359] (-) TimerEvent: {}
+[5.116625] (-) TimerEvent: {}
+[5.216892] (-) TimerEvent: {}
+[5.317125] (-) TimerEvent: {}
+[5.417404] (-) TimerEvent: {}
+[5.518005] (-) TimerEvent: {}
+[5.618625] (-) TimerEvent: {}
+[5.719265] (-) TimerEvent: {}
+[5.819807] (-) TimerEvent: {}
+[5.920139] (-) TimerEvent: {}
+[6.020449] (-) TimerEvent: {}
+[6.120721] (-) TimerEvent: {}
+[6.221016] (-) TimerEvent: {}
+[6.321352] (-) TimerEvent: {}
+[6.421645] (-) TimerEvent: {}
+[6.521893] (-) TimerEvent: {}
+[6.622171] (-) TimerEvent: {}
+[6.722454] (-) TimerEvent: {}
+[6.822700] (-) TimerEvent: {}
+[6.922939] (-) TimerEvent: {}
+[7.023209] (-) TimerEvent: {}
+[7.123520] (-) TimerEvent: {}
+[7.223752] (-) TimerEvent: {}
+[7.323990] (-) TimerEvent: {}
+[7.424248] (-) TimerEvent: {}
+[7.524540] (-) TimerEvent: {}
+[7.624819] (-) TimerEvent: {}
+[7.725112] (-) TimerEvent: {}
+[7.825405] (-) TimerEvent: {}
+[7.925697] (-) TimerEvent: {}
+[8.025939] (-) TimerEvent: {}
+[8.126240] (-) TimerEvent: {}
+[8.226539] (-) TimerEvent: {}
+[8.326799] (-) TimerEvent: {}
+[8.427105] (-) TimerEvent: {}
+[8.527396] (-) TimerEvent: {}
+[8.627687] (-) TimerEvent: {}
+[8.727947] (-) TimerEvent: {}
+[8.828226] (-) TimerEvent: {}
+[8.928487] (-) TimerEvent: {}
+[9.028782] (-) TimerEvent: {}
+[9.129058] (-) TimerEvent: {}
+[9.229331] (-) TimerEvent: {}
+[9.329609] (-) TimerEvent: {}
+[9.429946] (-) TimerEvent: {}
+[9.530274] (-) TimerEvent: {}
+[9.630590] (-) TimerEvent: {}
+[9.730935] (-) TimerEvent: {}
+[9.831286] (-) TimerEvent: {}
+[9.931583] (-) TimerEvent: {}
+[10.031841] (-) TimerEvent: {}
+[10.132114] (-) TimerEvent: {}
+[10.232395] (-) TimerEvent: {}
+[10.332697] (-) TimerEvent: {}
+[10.432941] (-) TimerEvent: {}
+[10.533218] (-) TimerEvent: {}
+[10.633512] (-) TimerEvent: {}
+[10.733811] (-) TimerEvent: {}
+[10.834361] (-) TimerEvent: {}
+[10.934695] (-) TimerEvent: {}
+[11.035517] (-) TimerEvent: {}
+[11.136088] (-) TimerEvent: {}
+[11.236871] (-) TimerEvent: {}
+[11.337753] (-) TimerEvent: {}
+[11.438468] (-) TimerEvent: {}
+[11.538791] (-) TimerEvent: {}
+[11.639070] (-) TimerEvent: {}
+[11.739374] (-) TimerEvent: {}
+[11.839686] (-) TimerEvent: {}
+[11.939943] (-) TimerEvent: {}
+[12.040218] (-) TimerEvent: {}
+[12.140499] (-) TimerEvent: {}
+[12.240779] (-) TimerEvent: {}
+[12.341017] (-) TimerEvent: {}
+[12.441255] (-) TimerEvent: {}
+[12.541542] (-) TimerEvent: {}
+[12.641791] (-) TimerEvent: {}
+[12.742049] (-) TimerEvent: {}
+[12.842449] (-) TimerEvent: {}
+[12.942719] (-) TimerEvent: {}
+[13.042971] (-) TimerEvent: {}
+[13.143391] (-) TimerEvent: {}
+[13.243729] (-) TimerEvent: {}
+[13.344112] (-) TimerEvent: {}
+[13.444573] (-) TimerEvent: {}
+[13.544895] (-) TimerEvent: {}
+[13.645297] (-) TimerEvent: {}
+[13.745573] (-) TimerEvent: {}
+[13.845997] (-) TimerEvent: {}
+[13.946281] (-) TimerEvent: {}
+[14.046570] (-) TimerEvent: {}
+[14.146818] (-) TimerEvent: {}
+[14.247066] (-) TimerEvent: {}
+[14.347343] (-) TimerEvent: {}
+[14.447573] (-) TimerEvent: {}
+[14.547780] (-) TimerEvent: {}
+[14.619852] (wpr_simulation2) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target grab_object_sim\x1b[0m\n'}
+[14.635085] (wpr_simulation2) StdoutLine: {'line': b'[ 58%] \x1b[32m\x1b[1mLinking CXX executable grab_object_sim\x1b[0m\n'}
+[14.647886] (-) TimerEvent: {}
+[14.748449] (-) TimerEvent: {}
+[14.848943] (-) TimerEvent: {}
+[14.949310] (-) TimerEvent: {}
+[15.049687] (-) TimerEvent: {}
+[15.150115] (-) TimerEvent: {}
+[15.250600] (-) TimerEvent: {}
+[15.350926] (-) TimerEvent: {}
+[15.451205] (-) TimerEvent: {}
+[15.551555] (-) TimerEvent: {}
+[15.634406] (wpr_simulation2) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target 3_my_node\x1b[0m\n'}
+[15.651700] (-) TimerEvent: {}
+[15.654253] (wpr_simulation2) StdoutLine: {'line': b'[ 60%] Built target 3_my_node\n'}
+[15.656416] (wpr_simulation2) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target ball_random_move\x1b[0m\n'}
+[15.666492] (wpr_simulation2) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target keyboard_vel_cmd\x1b[0m\n'}
+[15.675352] (wpr_simulation2) StdoutLine: {'line': b'[ 63%] Built target ball_random_move\n'}
+[15.681910] (wpr_simulation2) StdoutLine: {'line': b'[ 65%] Built target keyboard_vel_cmd\n'}
+[15.687936] (wpr_simulation2) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target 11_grab_object\x1b[0m\n'}
+[15.693156] (wpr_simulation2) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target wpb_home_mani_sim\x1b[0m\n'}
+[15.709796] (wpr_simulation2) StdoutLine: {'line': b'[ 68%] Built target 11_grab_object\n'}
+[15.712758] (wpr_simulation2) StdoutLine: {'line': b'[ 70%] Built target wpb_home_mani_sim\n'}
+[15.723016] (wpr_simulation2) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target wpr_simulation2__rosidl_generator_c\x1b[0m\n'}
+[15.736157] (wpr_simulation2) StdoutLine: {'line': b'[ 74%] Built target wpr_simulation2__rosidl_generator_c\n'}
+[15.741068] (wpr_simulation2) StdoutLine: {'line': b'[ 74%] Built target ament_cmake_python_copy_wpr_simulation2\n'}
+[15.748071] (wpr_simulation2) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target wpr_simulation2__rosidl_typesupport_fastrtps_c\x1b[0m\n'}
+[15.751790] (-) TimerEvent: {}
+[15.752589] (wpr_simulation2) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target wpr_simulation2__rosidl_typesupport_c\x1b[0m\n'}
+[15.759461] (wpr_simulation2) StdoutLine: {'line': b'[ 78%] Built target wpr_simulation2__rosidl_typesupport_fastrtps_c\n'}
+[15.764420] (wpr_simulation2) StdoutLine: {'line': b'[ 82%] Built target wpr_simulation2__rosidl_typesupport_c\n'}
+[15.775389] (wpr_simulation2) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target wpr_simulation2__rosidl_typesupport_introspection_c\x1b[0m\n'}
+[15.786147] (wpr_simulation2) StdoutLine: {'line': b'[ 86%] Built target wpr_simulation2__rosidl_typesupport_introspection_c\n'}
+[15.806317] (wpr_simulation2) StdoutLine: {'line': b'[ 86%] Built target wpr_simulation2\n'}
+[15.826938] (wpr_simulation2) StdoutLine: {'line': b'[ 87%] Built target wpr_simulation2__py\n'}
+[15.837356] (wpr_simulation2) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target wpr_simulation2__rosidl_generator_py\x1b[0m\n'}
+[15.850083] (wpr_simulation2) StdoutLine: {'line': b'[ 89%] Built target wpr_simulation2__rosidl_generator_py\n'}
+[15.851887] (-) TimerEvent: {}
+[15.860259] (wpr_simulation2) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target wpr_simulation2__rosidl_typesupport_fastrtps_c__pyext\x1b[0m\n'}
+[15.872043] (wpr_simulation2) StdoutLine: {'line': b'[ 92%] Built target wpr_simulation2__rosidl_typesupport_fastrtps_c__pyext\n'}
+[15.884317] (wpr_simulation2) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target wpr_simulation2__rosidl_typesupport_c__pyext\x1b[0m\n'}
+[15.897048] (wpr_simulation2) StdoutLine: {'line': b'[ 94%] Built target wpr_simulation2__rosidl_typesupport_c__pyext\n'}
+[15.913154] (wpr_simulation2) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target wpr_simulation2__rosidl_typesupport_introspection_c__pyext\x1b[0m\n'}
+[15.926853] (wpr_simulation2) StdoutLine: {'line': b'[ 97%] Built target wpr_simulation2__rosidl_typesupport_introspection_c__pyext\n'}
+[15.951981] (-) TimerEvent: {}
+[16.049761] (wpr_simulation2) StdoutLine: {'line': b'running egg_info\n'}
+[16.050954] (wpr_simulation2) StdoutLine: {'line': b'writing wpr_simulation2.egg-info/PKG-INFO\n'}
+[16.051155] (wpr_simulation2) StdoutLine: {'line': b'writing dependency_links to wpr_simulation2.egg-info/dependency_links.txt\n'}
+[16.051275] (wpr_simulation2) StdoutLine: {'line': b'writing top-level names to wpr_simulation2.egg-info/top_level.txt\n'}
+[16.052037] (-) TimerEvent: {}
+[16.054403] (wpr_simulation2) StdoutLine: {'line': b"reading manifest file 'wpr_simulation2.egg-info/SOURCES.txt'\n"}
+[16.054919] (wpr_simulation2) StdoutLine: {'line': b"writing manifest file 'wpr_simulation2.egg-info/SOURCES.txt'\n"}
+[16.089702] (wpr_simulation2) StdoutLine: {'line': b'[ 97%] Built target ament_cmake_python_build_wpr_simulation2_egg\n'}
+[16.154221] (-) TimerEvent: {}
+[16.217486] (wpr_simulation2) StdoutLine: {'line': b'[ 98%] Built target grab_object_sim\n'}
+[16.254346] (-) TimerEvent: {}
+[16.354626] (-) TimerEvent: {}
+[16.454873] (-) TimerEvent: {}
+[16.555116] (-) TimerEvent: {}
+[16.655393] (-) TimerEvent: {}
+[16.755698] (-) TimerEvent: {}
+[16.855942] (-) TimerEvent: {}
+[16.956226] (-) TimerEvent: {}
+[17.056514] (-) TimerEvent: {}
+[17.156708] (-) TimerEvent: {}
+[17.256948] (-) TimerEvent: {}
+[17.357198] (-) TimerEvent: {}
+[17.457477] (-) TimerEvent: {}
+[17.557767] (-) TimerEvent: {}
+[17.634019] (wpr_simulation2) StdoutLine: {'line': b'[100%] \x1b[32m\x1b[1mLinking CXX executable objects_publisher\x1b[0m\n'}
+[17.657891] (-) TimerEvent: {}
+[17.758227] (-) TimerEvent: {}
+[17.858724] (-) TimerEvent: {}
+[17.959174] (-) TimerEvent: {}
+[18.059679] (-) TimerEvent: {}
+[18.160120] (-) TimerEvent: {}
+[18.260411] (-) TimerEvent: {}
+[18.360706] (-) TimerEvent: {}
+[18.461007] (-) TimerEvent: {}
+[18.561394] (-) TimerEvent: {}
+[18.661869] (-) TimerEvent: {}
+[18.762215] (-) TimerEvent: {}
+[18.862513] (-) TimerEvent: {}
+[18.962775] (-) TimerEvent: {}
+[19.063058] (-) TimerEvent: {}
+[19.163349] (-) TimerEvent: {}
+[19.263665] (-) TimerEvent: {}
+[19.363911] (-) TimerEvent: {}
+[19.464207] (-) TimerEvent: {}
+[19.564513] (-) TimerEvent: {}
+[19.574356] (wpr_simulation2) StdoutLine: {'line': b'[100%] Built target objects_publisher\n'}
+[19.585220] (wpr_simulation2) CommandEnded: {'returncode': 0}
+[19.585881] (wpr_simulation2) JobProgress: {'identifier': 'wpr_simulation2', 'progress': 'install'}
+[19.586312] (wpr_simulation2) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/blizzard/ros2_ws/build/wpr_simulation2'], 'cwd': '/home/blizzard/ros2_ws/build/wpr_simulation2', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('HTTPS_PROXY', 'http://127.0.0.1:7890/'), ('no_proxy', 'localhost,127.0.0.0/8,::1'), ('USER', 'blizzard'), ('LC_TIME', 'zh_CN.UTF-8'), ('all_proxy', 'socks://127.0.0.1:7890/'), ('XDG_SESSION_TYPE', 'x11'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:'), ('HOME', '/home/blizzard'), ('OLDPWD', '/home/blizzard'), ('DESKTOP_SESSION', 'ubuntu'), ('NO_PROXY', 'localhost,127.0.0.0/8,::1'), ('GAZEBO_MASTER_URI', 'http://localhost:11345'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('LC_MONETARY', 'zh_CN.UTF-8'), ('SYSTEMD_EXEC_PID', '2054'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('https_proxy', 'http://127.0.0.1:7890'), ('COLCON_PREFIX_PATH', '/home/blizzard/ros2_ws/install'), ('ROS_DISTRO', 'humble'), ('GTK_IM_MODULE', 'ibus'), ('LOGNAME', 'blizzard'), ('ALL_PROXY', 'socks://127.0.0.1:7890/'), ('http_proxy', 'http://127.0.0.1:7890'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'blizzard'), ('TERM', 'xterm-256color'), ('GAZEBO_MODEL_PATH', '/usr/share/gazebo-11/models:'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('WINDOWPATH', '2'), ('OGRE_RESOURCE_PATH', '/usr/lib/x86_64-linux-gnu/OGRE-1.9.0'), ('PATH', '/opt/ros/humble/bin:/home/blizzard/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/blizzard-Legion-Y7000-2019-PG0:@/tmp/.ICE-unix/1798,unix/blizzard-Legion-Y7000-2019-PG0:/tmp/.ICE-unix/1798'), ('XDG_MENU_PREFIX', 'gnome-'), ('LC_ADDRESS', 'zh_CN.UTF-8'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/fd0062b2_823c_4199_9647_227f13de6bff'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':1'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('LC_TELEPHONE', 'zh_CN.UTF-8'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/gdm/Xauthority'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('GNOME_TERMINAL_SERVICE', ':1.94'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/home/blizzard/ros2_ws/install/ssr_pkg:/home/blizzard/ros2_ws/install/atr_pkg:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LC_NAME', 'zh_CN.UTF-8'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('LC_MEASUREMENT', 'zh_CN.UTF-8'), ('GPG_AGENT_INFO', '/run/user/1000/gnupg/S.gpg-agent:0:1'), ('GAZEBO_RESOURCE_PATH', '/usr/share/gazebo-11:'), ('LC_IDENTIFICATION', 'zh_CN.UTF-8'), ('GAZEBO_MODEL_DATABASE_URI', 'http://models.gazebosim.org'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/blizzard/ros2_ws/build/wpr_simulation2'), ('LC_ALL', 'en_US.UTF-8'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('GAZEBO_PLUGIN_PATH', '/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('HTTP_PROXY', 'http://127.0.0.1:7890/'), ('LC_NUMERIC', 'zh_CN.UTF-8'), ('LC_PAPER', 'zh_CN.UTF-8'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/home/blizzard/ros2_ws/install/ssr_pkg:/home/blizzard/ros2_ws/install/atr_pkg:/opt/ros/humble')]), 'shell': False}
+[19.593614] (wpr_simulation2) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[19.593824] (wpr_simulation2) StdoutLine: {'line': b'-- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/share/ament_index/resource_index/rosidl_interfaces/wpr_simulation2\n'}
+[19.593933] (wpr_simulation2) StdoutLine: {'line': b'-- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/include/wpr_simulation2/wpr_simulation2\n'}
+[19.594027] (wpr_simulation2) StdoutLine: {'line': b'-- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/include/wpr_simulation2/wpr_simulation2/msg\n'}
+[19.594096] (wpr_simulation2) StdoutLine: {'line': b'-- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/include/wpr_simulation2/wpr_simulation2/msg/detail\n'}
+[19.594206] (wpr_simulation2) StdoutLine: {'line': b'-- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/include/wpr_simulation2/wpr_simulation2/msg/detail/object__functions.c\n'}
+[19.594268] (wpr_simulation2) StdoutLine: {'line': b'-- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/include/wpr_simulation2/wpr_simulation2/msg/detail/object__functions.h\n'}
+[19.594334] (wpr_simulation2) StdoutLine: {'line': b'-- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/include/wpr_simulation2/wpr_simulation2/msg/detail/object__type_support.h\n'}
+[19.594422] (wpr_simulation2) StdoutLine: {'line': b'-- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/include/wpr_simulation2/wpr_simulation2/msg/detail/object__struct.h\n'}
+[19.594528] (wpr_simulation2) StdoutLine: {'line': b'-- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/include/wpr_simulation2/wpr_simulation2/msg/rosidl_generator_c__visibility_control.h\n'}
+[19.594582] (wpr_simulation2) StdoutLine: {'line': b'-- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/include/wpr_simulation2/wpr_simulation2/msg/object.h\n'}
+[19.594698] (wpr_simulation2) StdoutLine: {'line': b'-- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/share/wpr_simulation2/environment/library_path.sh\n'}
+[19.594777] (wpr_simulation2) StdoutLine: {'line': b'-- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/share/wpr_simulation2/environment/library_path.dsv\n'}
+[19.594920] (wpr_simulation2) StdoutLine: {'line': b'-- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/lib/libwpr_simulation2__rosidl_generator_c.so\n'}
+[19.595025] (wpr_simulation2) StdoutLine: {'line': b'-- Set runtime path of "/home/blizzard/ros2_ws/install/wpr_simulation2/lib/libwpr_simulation2__rosidl_generator_c.so" to ""\n'}
+[19.595198] (wpr_simulation2) StdoutLine: {'line': b'-- Up-to-date: /home/blizzard/ros2_ws/install/wpr_simulation2/include/wpr_simulation2/wpr_simulation2\n'}
+[19.595285] (wpr_simulation2) StdoutLine: {'line': b'-- Up-to-date: /home/blizzard/ros2_ws/install/wpr_simulation2/include/wpr_simulation2/wpr_simulation2/msg\n'}
+[19.595341] (wpr_simulation2) StdoutLine: {'line': b'-- Up-to-date: /home/blizzard/ros2_ws/install/wpr_simulation2/include/wpr_simulation2/wpr_simulation2/msg/detail\n'}
+[19.595392] (wpr_simulation2) StdoutLine: {'line': b'-- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/include/wpr_simulation2/wpr_simulation2/msg/detail/object__rosidl_typesupport_fastrtps_c.h\n'}
+[19.595444] (wpr_simulation2) StdoutLine: {'line': b'-- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/include/wpr_simulation2/wpr_simulation2/msg/rosidl_typesupport_fastrtps_c__visibility_control.h\n'}
+[19.595495] (wpr_simulation2) StdoutLine: {'line': b'-- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/lib/libwpr_simulation2__rosidl_typesupport_fastrtps_c.so\n'}
+[19.595574] (wpr_simulation2) StdoutLine: {'line': b'-- Set runtime path of "/home/blizzard/ros2_ws/install/wpr_simulation2/lib/libwpr_simulation2__rosidl_typesupport_fastrtps_c.so" to ""\n'}
+[19.595630] (wpr_simulation2) StdoutLine: {'line': b'-- Up-to-date: /home/blizzard/ros2_ws/install/wpr_simulation2/include/wpr_simulation2/wpr_simulation2\n'}
+[19.595707] (wpr_simulation2) StdoutLine: {'line': b'-- Up-to-date: /home/blizzard/ros2_ws/install/wpr_simulation2/include/wpr_simulation2/wpr_simulation2/msg\n'}
+[19.595779] (wpr_simulation2) StdoutLine: {'line': b'-- Up-to-date: /home/blizzard/ros2_ws/install/wpr_simulation2/include/wpr_simulation2/wpr_simulation2/msg/detail\n'}
+[19.595828] (wpr_simulation2) StdoutLine: {'line': b'-- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/include/wpr_simulation2/wpr_simulation2/msg/detail/object__traits.hpp\n'}
+[19.595878] (wpr_simulation2) StdoutLine: {'line': b'-- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/include/wpr_simulation2/wpr_simulation2/msg/detail/object__builder.hpp\n'}
+[19.595943] (wpr_simulation2) StdoutLine: {'line': b'-- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/include/wpr_simulation2/wpr_simulation2/msg/detail/object__type_support.hpp\n'}
+[19.595993] (wpr_simulation2) StdoutLine: {'line': b'-- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/include/wpr_simulation2/wpr_simulation2/msg/detail/object__struct.hpp\n'}
+[19.596044] (wpr_simulation2) StdoutLine: {'line': b'-- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/include/wpr_simulation2/wpr_simulation2/msg/object.hpp\n'}
+[19.596128] (wpr_simulation2) StdoutLine: {'line': b'-- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/include/wpr_simulation2/wpr_simulation2/msg/rosidl_generator_cpp__visibility_control.hpp\n'}
+[19.596217] (wpr_simulation2) StdoutLine: {'line': b'-- Up-to-date: /home/blizzard/ros2_ws/install/wpr_simulation2/include/wpr_simulation2/wpr_simulation2\n'}
+[19.596271] (wpr_simulation2) StdoutLine: {'line': b'-- Up-to-date: /home/blizzard/ros2_ws/install/wpr_simulation2/include/wpr_simulation2/wpr_simulation2/msg\n'}
+[19.596321] (wpr_simulation2) StdoutLine: {'line': b'-- Up-to-date: /home/blizzard/ros2_ws/install/wpr_simulation2/include/wpr_simulation2/wpr_simulation2/msg/detail\n'}
+[19.596371] (wpr_simulation2) StdoutLine: {'line': b'-- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/include/wpr_simulation2/wpr_simulation2/msg/detail/object__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[19.596452] (wpr_simulation2) StdoutLine: {'line': b'-- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/include/wpr_simulation2/wpr_simulation2/msg/detail/dds_fastrtps\n'}
+[19.596504] (wpr_simulation2) StdoutLine: {'line': b'-- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/include/wpr_simulation2/wpr_simulation2/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h\n'}
+[19.596601] (wpr_simulation2) StdoutLine: {'line': b'-- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/lib/libwpr_simulation2__rosidl_typesupport_fastrtps_cpp.so\n'}
+[19.596653] (wpr_simulation2) StdoutLine: {'line': b'-- Set runtime path of "/home/blizzard/ros2_ws/install/wpr_simulation2/lib/libwpr_simulation2__rosidl_typesupport_fastrtps_cpp.so" to ""\n'}
+[19.596717] (wpr_simulation2) StdoutLine: {'line': b'-- Up-to-date: /home/blizzard/ros2_ws/install/wpr_simulation2/include/wpr_simulation2/wpr_simulation2\n'}
+[19.596789] (wpr_simulation2) StdoutLine: {'line': b'-- Up-to-date: /home/blizzard/ros2_ws/install/wpr_simulation2/include/wpr_simulation2/wpr_simulation2/msg\n'}
+[19.596879] (wpr_simulation2) StdoutLine: {'line': b'-- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/include/wpr_simulation2/wpr_simulation2/msg/rosidl_typesupport_introspection_c__visibility_control.h\n'}
+[19.596936] (wpr_simulation2) StdoutLine: {'line': b'-- Up-to-date: /home/blizzard/ros2_ws/install/wpr_simulation2/include/wpr_simulation2/wpr_simulation2/msg/detail\n'}
+[19.597005] (wpr_simulation2) StdoutLine: {'line': b'-- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/include/wpr_simulation2/wpr_simulation2/msg/detail/object__rosidl_typesupport_introspection_c.h\n'}
+[19.597053] (wpr_simulation2) StdoutLine: {'line': b'-- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/include/wpr_simulation2/wpr_simulation2/msg/detail/object__type_support.c\n'}
+[19.597101] (wpr_simulation2) StdoutLine: {'line': b'-- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/lib/libwpr_simulation2__rosidl_typesupport_introspection_c.so\n'}
+[19.597201] (wpr_simulation2) StdoutLine: {'line': b'-- Set runtime path of "/home/blizzard/ros2_ws/install/wpr_simulation2/lib/libwpr_simulation2__rosidl_typesupport_introspection_c.so" to ""\n'}
+[19.597271] (wpr_simulation2) StdoutLine: {'line': b'-- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/lib/libwpr_simulation2__rosidl_typesupport_c.so\n'}
+[19.597429] (wpr_simulation2) StdoutLine: {'line': b'-- Set runtime path of "/home/blizzard/ros2_ws/install/wpr_simulation2/lib/libwpr_simulation2__rosidl_typesupport_c.so" to ""\n'}
+[19.597521] (wpr_simulation2) StdoutLine: {'line': b'-- Up-to-date: /home/blizzard/ros2_ws/install/wpr_simulation2/include/wpr_simulation2/wpr_simulation2\n'}
+[19.597669] (wpr_simulation2) StdoutLine: {'line': b'-- Up-to-date: /home/blizzard/ros2_ws/install/wpr_simulation2/include/wpr_simulation2/wpr_simulation2/msg\n'}
+[19.597825] (wpr_simulation2) StdoutLine: {'line': b'-- Up-to-date: /home/blizzard/ros2_ws/install/wpr_simulation2/include/wpr_simulation2/wpr_simulation2/msg/detail\n'}
+[19.597933] (wpr_simulation2) StdoutLine: {'line': b'-- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/include/wpr_simulation2/wpr_simulation2/msg/detail/object__type_support.cpp\n'}
+[19.598031] (wpr_simulation2) StdoutLine: {'line': b'-- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/include/wpr_simulation2/wpr_simulation2/msg/detail/object__rosidl_typesupport_introspection_cpp.hpp\n'}
+[19.598160] (wpr_simulation2) StdoutLine: {'line': b'-- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/lib/libwpr_simulation2__rosidl_typesupport_introspection_cpp.so\n'}
+[19.598270] (wpr_simulation2) StdoutLine: {'line': b'-- Set runtime path of "/home/blizzard/ros2_ws/install/wpr_simulation2/lib/libwpr_simulation2__rosidl_typesupport_introspection_cpp.so" to ""\n'}
+[19.598390] (wpr_simulation2) StdoutLine: {'line': b'-- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/lib/libwpr_simulation2__rosidl_typesupport_cpp.so\n'}
+[19.598602] (wpr_simulation2) StdoutLine: {'line': b'-- Set runtime path of "/home/blizzard/ros2_ws/install/wpr_simulation2/lib/libwpr_simulation2__rosidl_typesupport_cpp.so" to ""\n'}
+[19.598719] (wpr_simulation2) StdoutLine: {'line': b'-- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/share/wpr_simulation2/environment/pythonpath.sh\n'}
+[19.598910] (wpr_simulation2) StdoutLine: {'line': b'-- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/share/wpr_simulation2/environment/pythonpath.dsv\n'}
+[19.599048] (wpr_simulation2) StdoutLine: {'line': b'-- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/local/lib/python3.10/dist-packages/wpr_simulation2-1.0.0-py3.10.egg-info\n'}
+[19.599213] (wpr_simulation2) StdoutLine: {'line': b'-- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/local/lib/python3.10/dist-packages/wpr_simulation2-1.0.0-py3.10.egg-info/SOURCES.txt\n'}
+[19.599355] (wpr_simulation2) StdoutLine: {'line': b'-- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/local/lib/python3.10/dist-packages/wpr_simulation2-1.0.0-py3.10.egg-info/top_level.txt\n'}
+[19.599477] (wpr_simulation2) StdoutLine: {'line': b'-- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/local/lib/python3.10/dist-packages/wpr_simulation2-1.0.0-py3.10.egg-info/dependency_links.txt\n'}
+[19.599659] (wpr_simulation2) StdoutLine: {'line': b'-- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/local/lib/python3.10/dist-packages/wpr_simulation2-1.0.0-py3.10.egg-info/PKG-INFO\n'}
+[19.599782] (wpr_simulation2) StdoutLine: {'line': b'-- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/local/lib/python3.10/dist-packages/wpr_simulation2\n'}
+[19.599878] (wpr_simulation2) StdoutLine: {'line': b'-- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/local/lib/python3.10/dist-packages/wpr_simulation2/msg\n'}
+[19.599992] (wpr_simulation2) StdoutLine: {'line': b'-- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/local/lib/python3.10/dist-packages/wpr_simulation2/msg/_object_s.c\n'}
+[19.600081] (wpr_simulation2) StdoutLine: {'line': b'-- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/local/lib/python3.10/dist-packages/wpr_simulation2/msg/_object.py\n'}
+[19.600198] (wpr_simulation2) StdoutLine: {'line': b'-- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/local/lib/python3.10/dist-packages/wpr_simulation2/msg/__init__.py\n'}
+[19.600289] (wpr_simulation2) StdoutLine: {'line': b'-- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/local/lib/python3.10/dist-packages/wpr_simulation2/wpr_simulation2_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so\n'}
+[19.600399] (wpr_simulation2) StdoutLine: {'line': b'-- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/local/lib/python3.10/dist-packages/wpr_simulation2/libwpr_simulation2__rosidl_generator_py.so\n'}
+[19.600509] (wpr_simulation2) StdoutLine: {'line': b'-- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/local/lib/python3.10/dist-packages/wpr_simulation2/wpr_simulation2_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so\n'}
+[19.600622] (wpr_simulation2) StdoutLine: {'line': b'-- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/local/lib/python3.10/dist-packages/wpr_simulation2/_wpr_simulation2_s.ep.rosidl_typesupport_introspection_c.c\n'}
+[19.600735] (wpr_simulation2) StdoutLine: {'line': b'-- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/local/lib/python3.10/dist-packages/wpr_simulation2/__init__.py\n'}
+[19.600847] (wpr_simulation2) StdoutLine: {'line': b'-- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/local/lib/python3.10/dist-packages/wpr_simulation2/wpr_simulation2_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so\n'}
+[19.600971] (wpr_simulation2) StdoutLine: {'line': b'-- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/local/lib/python3.10/dist-packages/wpr_simulation2/_wpr_simulation2_s.ep.rosidl_typesupport_c.c\n'}
+[19.601103] (wpr_simulation2) StdoutLine: {'line': b'-- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/local/lib/python3.10/dist-packages/wpr_simulation2/_wpr_simulation2_s.ep.rosidl_typesupport_fastrtps_c.c\n'}
+[19.631919] (wpr_simulation2) StdoutLine: {'line': b"Listing '/home/blizzard/ros2_ws/install/wpr_simulation2/local/lib/python3.10/dist-packages/wpr_simulation2'...\n"}
+[19.632060] (wpr_simulation2) StdoutLine: {'line': b"Compiling '/home/blizzard/ros2_ws/install/wpr_simulation2/local/lib/python3.10/dist-packages/wpr_simulation2/__init__.py'...\n"}
+[19.632118] (wpr_simulation2) StdoutLine: {'line': b"Listing '/home/blizzard/ros2_ws/install/wpr_simulation2/local/lib/python3.10/dist-packages/wpr_simulation2/msg'...\n"}
+[19.632169] (wpr_simulation2) StdoutLine: {'line': b"Compiling '/home/blizzard/ros2_ws/install/wpr_simulation2/local/lib/python3.10/dist-packages/wpr_simulation2/msg/__init__.py'...\n"}
+[19.632218] (wpr_simulation2) StdoutLine: {'line': b"Compiling '/home/blizzard/ros2_ws/install/wpr_simulation2/local/lib/python3.10/dist-packages/wpr_simulation2/msg/_object.py'...\n"}
+[19.636191] (wpr_simulation2) StdoutLine: {'line': b'-- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/local/lib/python3.10/dist-packages/wpr_simulation2/wpr_simulation2_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so\n'}
+[19.636412] (wpr_simulation2) StdoutLine: {'line': b'-- Set runtime path of "/home/blizzard/ros2_ws/install/wpr_simulation2/local/lib/python3.10/dist-packages/wpr_simulation2/wpr_simulation2_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so" to ""\n'}
+[19.636602] (wpr_simulation2) StdoutLine: {'line': b'-- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/local/lib/python3.10/dist-packages/wpr_simulation2/wpr_simulation2_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so\n'}
+[19.636881] (wpr_simulation2) StdoutLine: {'line': b'-- Set runtime path of "/home/blizzard/ros2_ws/install/wpr_simulation2/local/lib/python3.10/dist-packages/wpr_simulation2/wpr_simulation2_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so" to ""\n'}
+[19.637035] (wpr_simulation2) StdoutLine: {'line': b'-- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/local/lib/python3.10/dist-packages/wpr_simulation2/wpr_simulation2_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so\n'}
+[19.637313] (wpr_simulation2) StdoutLine: {'line': b'-- Set runtime path of "/home/blizzard/ros2_ws/install/wpr_simulation2/local/lib/python3.10/dist-packages/wpr_simulation2/wpr_simulation2_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so" to ""\n'}
+[19.637456] (wpr_simulation2) StdoutLine: {'line': b'-- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/lib/libwpr_simulation2__rosidl_generator_py.so\n'}
+[19.637687] (wpr_simulation2) StdoutLine: {'line': b'-- Set runtime path of "/home/blizzard/ros2_ws/install/wpr_simulation2/lib/libwpr_simulation2__rosidl_generator_py.so" to ""\n'}
+[19.637800] (wpr_simulation2) StdoutLine: {'line': b'-- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/share/wpr_simulation2/msg/Object.idl\n'}
+[19.638465] (wpr_simulation2) StdoutLine: {'line': b'-- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/share/wpr_simulation2/msg/Object.msg\n'}
+[19.638849] (wpr_simulation2) StdoutLine: {'line': b'-- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/share/wpr_simulation2/config\n'}
+[19.638973] (wpr_simulation2) StdoutLine: {'line': b'-- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/share/wpr_simulation2/config/wpb_home_controller.yaml\n'}
+[19.639076] (wpr_simulation2) StdoutLine: {'line': b'-- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/share/wpr_simulation2/config/nav2_params.yaml\n'}
+[19.639178] (wpr_simulation2) StdoutLine: {'line': b'-- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/share/wpr_simulation2/launch\n'}
+[19.639279] (wpr_simulation2) StdoutLine: {'line': b'-- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/share/wpr_simulation2/launch/navigation.launch.py\n'}
+[19.639558] (wpr_simulation2) StdoutLine: {'line': b'-- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/share/wpr_simulation2/launch/wpb_objects.launch.py\n'}
+[19.639971] (wpr_simulation2) StdoutLine: {'line': b'-- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/share/wpr_simulation2/launch/wpb_table.launch.py\n'}
+[19.640100] (wpr_simulation2) StdoutLine: {'line': b'-- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/share/wpr_simulation2/launch/wpb_mani.launch.py\n'}
+[19.640186] (wpr_simulation2) StdoutLine: {'line': b'-- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/share/wpr_simulation2/launch/spawn_wpb_head_up.launch.py\n'}
+[19.640257] (wpr_simulation2) StdoutLine: {'line': b'-- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/share/wpr_simulation2/launch/robocup_home.launch.py\n'}
+[19.640333] (wpr_simulation2) StdoutLine: {'line': b'-- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/share/wpr_simulation2/launch/demo_mani_ctrl.launch.py\n'}
+[19.640401] (wpr_simulation2) StdoutLine: {'line': b'-- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/share/wpr_simulation2/launch/spawn_objects.launch.py\n'}
+[19.640466] (wpr_simulation2) StdoutLine: {'line': b'-- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/share/wpr_simulation2/launch/robocup_home_mani.launch.py\n'}
+[19.640533] (wpr_simulation2) StdoutLine: {'line': b'-- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/share/wpr_simulation2/launch/wpb_scene_1.launch.py\n'}
+[19.640596] (wpr_simulation2) StdoutLine: {'line': b'-- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/share/wpr_simulation2/launch/world.launch.py\n'}
+[19.640665] (wpr_simulation2) StdoutLine: {'line': b'-- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/share/wpr_simulation2/launch/spawn_persons.launch.py\n'}
+[19.640792] (wpr_simulation2) StdoutLine: {'line': b'-- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/share/wpr_simulation2/launch/spawn_wpb_mani.launch.py\n'}
+[19.640858] (wpr_simulation2) StdoutLine: {'line': b'-- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/share/wpr_simulation2/launch/wpb_balls.launch.py\n'}
+[19.640922] (wpr_simulation2) StdoutLine: {'line': b'-- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/share/wpr_simulation2/launch/spawn_wpb.launch.py\n'}
+[19.640986] (wpr_simulation2) StdoutLine: {'line': b'-- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/share/wpr_simulation2/launch/wpb_face.launch.py\n'}
+[19.641087] (wpr_simulation2) StdoutLine: {'line': b'-- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/share/wpr_simulation2/launch/slam.launch.py\n'}
+[19.641154] (wpr_simulation2) StdoutLine: {'line': b'-- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/share/wpr_simulation2/launch/map_tools.launch.py\n'}
+[19.641218] (wpr_simulation2) StdoutLine: {'line': b'-- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/share/wpr_simulation2/launch/spawn_wpb_lidar.launch.py\n'}
+[19.641282] (wpr_simulation2) StdoutLine: {'line': b'-- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/share/wpr_simulation2/launch/wpb_simple.launch.py\n'}
+[19.641347] (wpr_simulation2) StdoutLine: {'line': b'-- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/share/wpr_simulation2/demo_launch\n'}
+[19.641449] (wpr_simulation2) StdoutLine: {'line': b'-- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/share/wpr_simulation2/demo_launch/8_nav.launch.py\n'}
+[19.641517] (wpr_simulation2) StdoutLine: {'line': b'-- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/share/wpr_simulation2/demo_launch/8_waypoint_nav.launch.py\n'}
+[19.641581] (wpr_simulation2) StdoutLine: {'line': b'-- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/share/wpr_simulation2/demo_launch/3_pub_sub.launch.py\n'}
+[19.641644] (wpr_simulation2) StdoutLine: {'line': b'-- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/share/wpr_simulation2/demo_launch/12_home.launch.py\n'}
+[19.641756] (wpr_simulation2) StdoutLine: {'line': b'-- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/share/wpr_simulation2/demo_launch/3_pub_sub.launch.yaml\n'}
+[19.641825] (wpr_simulation2) StdoutLine: {'line': b'-- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/share/wpr_simulation2/demo_launch/3_pub_sub.launch.xml\n'}
+[19.641889] (wpr_simulation2) StdoutLine: {'line': b'-- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/share/wpr_simulation2/demo_launch/7_slam.launch.py\n'}
+[19.641953] (wpr_simulation2) StdoutLine: {'line': b'-- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/share/wpr_simulation2/worlds\n'}
+[19.642017] (wpr_simulation2) StdoutLine: {'line': b'-- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/share/wpr_simulation2/worlds/light.world\n'}
+[19.642080] (wpr_simulation2) StdoutLine: {'line': b'-- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/share/wpr_simulation2/worlds/wpb_simple.world\n'}
+[19.642143] (wpr_simulation2) StdoutLine: {'line': b'-- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/share/wpr_simulation2/worlds/simple.world\n'}
+[19.642205] (wpr_simulation2) StdoutLine: {'line': b'-- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/share/wpr_simulation2/worlds/wpb_pose.world\n'}
+[19.642321] (wpr_simulation2) StdoutLine: {'line': b'-- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/share/wpr_simulation2/worlds/robocup_home.world\n'}
+[19.642391] (wpr_simulation2) StdoutLine: {'line': b'-- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/share/wpr_simulation2/worlds/table.world\n'}
+[19.642455] (wpr_simulation2) StdoutLine: {'line': b'-- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/share/wpr_simulation2/models\n'}
+[19.642520] (wpr_simulation2) StdoutLine: {'line': b'-- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/share/wpr_simulation2/models/tea_table.model\n'}
+[19.642584] (wpr_simulation2) StdoutLine: {'line': b'-- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/share/wpr_simulation2/models/bed.model\n'}
+[19.642647] (wpr_simulation2) StdoutLine: {'line': b'-- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/share/wpr_simulation2/models/wpv3.model\n'}
+[19.642756] (wpr_simulation2) StdoutLine: {'line': b'-- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/share/wpr_simulation2/models/wpb_home_lidar.model\n'}
+[19.642824] (wpr_simulation2) StdoutLine: {'line': b'-- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/share/wpr_simulation2/models/bottles\n'}
+[19.642921] (wpr_simulation2) StdoutLine: {'line': b'-- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/share/wpr_simulation2/models/bottles/red_bottle.model\n'}
+[19.642985] (wpr_simulation2) StdoutLine: {'line': b'-- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/share/wpr_simulation2/models/bottles/green_bottle.model\n'}
+[19.643050] (wpr_simulation2) StdoutLine: {'line': b'-- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/share/wpr_simulation2/models/bookshelft.model\n'}
+[19.643115] (wpr_simulation2) StdoutLine: {'line': b'-- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/share/wpr_simulation2/models/kai_standing.model\n'}
+[19.643179] (wpr_simulation2) StdoutLine: {'line': b'-- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/share/wpr_simulation2/models/cupboard.model\n'}
+[19.643243] (wpr_simulation2) StdoutLine: {'line': b'-- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/share/wpr_simulation2/models/wpr1.model\n'}
+[19.643307] (wpr_simulation2) StdoutLine: {'line': b'-- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/share/wpr_simulation2/models/man_2.model\n'}
+[19.643370] (wpr_simulation2) StdoutLine: {'line': b'-- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/share/wpr_simulation2/models/table.model\n'}
+[19.643433] (wpr_simulation2) StdoutLine: {'line': b'-- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/share/wpr_simulation2/models/balls\n'}
+[19.643496] (wpr_simulation2) StdoutLine: {'line': b'-- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/share/wpr_simulation2/models/balls/blue_ball.model\n'}
+[19.643559] (wpr_simulation2) StdoutLine: {'line': b'-- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/share/wpr_simulation2/models/balls/green_ball.model\n'}
+[19.643623] (wpr_simulation2) StdoutLine: {'line': b'-- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/share/wpr_simulation2/models/balls/orange_ball.model\n'}
+[19.643697] (wpr_simulation2) StdoutLine: {'line': b'-- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/share/wpr_simulation2/models/balls/red_ball.model\n'}
+[19.643750] (wpr_simulation2) StdoutLine: {'line': b'-- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/share/wpr_simulation2/models/sofa.model\n'}
+[19.643800] (wpr_simulation2) StdoutLine: {'line': b'-- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/share/wpr_simulation2/models/man_1.model\n'}
+[19.643850] (wpr_simulation2) StdoutLine: {'line': b'-- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/share/wpr_simulation2/models/wpb_home.model\n'}
+[19.643899] (wpr_simulation2) StdoutLine: {'line': b'-- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/share/wpr_simulation2/models/chair.model\n'}
+[19.643976] (wpr_simulation2) StdoutLine: {'line': b'-- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/share/wpr_simulation2/models/wpb_home_head_up.model\n'}
+[19.644071] (wpr_simulation2) StdoutLine: {'line': b'-- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/share/wpr_simulation2/models/woman.model\n'}
+[19.644122] (wpr_simulation2) StdoutLine: {'line': b'-- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/share/wpr_simulation2/models/wpb_home_mani.model\n'}
+[19.644172] (wpr_simulation2) StdoutLine: {'line': b'-- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/share/wpr_simulation2/meshes\n'}
+[19.644221] (wpr_simulation2) StdoutLine: {'line': b'-- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/share/wpr_simulation2/meshes/bookshelft.dae\n'}
+[19.644270] (wpr_simulation2) StdoutLine: {'line': b'-- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/share/wpr_simulation2/meshes/bed.dae\n'}
+[19.644319] (wpr_simulation2) StdoutLine: {'line': b'-- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/share/wpr_simulation2/meshes/tea_table.dae\n'}
+[19.644368] (wpr_simulation2) StdoutLine: {'line': b'-- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/share/wpr_simulation2/meshes/sofa.dae\n'}
+[19.644428] (wpr_simulation2) StdoutLine: {'line': b'-- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/share/wpr_simulation2/meshes/cupboard\n'}
+[19.644474] (wpr_simulation2) StdoutLine: {'line': b'-- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/share/wpr_simulation2/meshes/cupboard/Wood_Veneer_02.jpg\n'}
+[19.644523] (wpr_simulation2) StdoutLine: {'line': b'-- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/share/wpr_simulation2/meshes/bottle.stl\n'}
+[19.644569] (wpr_simulation2) StdoutLine: {'line': b'-- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/share/wpr_simulation2/meshes/tea_table\n'}
+[19.644614] (wpr_simulation2) StdoutLine: {'line': b'-- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/share/wpr_simulation2/meshes/tea_table/Wood_Cherry_Original.jpg\n'}
+[19.644686] (wpr_simulation2) StdoutLine: {'line': b'-- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/share/wpr_simulation2/meshes/table\n'}
+[19.644758] (wpr_simulation2) StdoutLine: {'line': b'-- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/share/wpr_simulation2/meshes/table/Wood_Cherry_Original.jpg\n'}
+[19.644819] (wpr_simulation2) StdoutLine: {'line': b'-- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/share/wpr_simulation2/meshes/wpr1\n'}
+[19.644940] (wpr_simulation2) StdoutLine: {'line': b'-- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/share/wpr_simulation2/meshes/wpr1/palm.dae\n'}
+[19.645044] (wpr_simulation2) StdoutLine: {'line': b'-- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/share/wpr_simulation2/meshes/wpr1/forearm.dae\n'}
+[19.645156] (wpr_simulation2) StdoutLine: {'line': b'-- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/share/wpr_simulation2/meshes/wpr1/torso.dae\n'}
+[19.647168] (wpr_simulation2) StdoutLine: {'line': b'-- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/share/wpr_simulation2/meshes/wpr1/fingertip.dae\n'}
+[19.647361] (wpr_simulation2) StdoutLine: {'line': b'-- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/share/wpr_simulation2/meshes/wpr1/base.dae\n'}
+[19.648104] (wpr_simulation2) StdoutLine: {'line': b'-- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/share/wpr_simulation2/meshes/wpr1/finger.dae\n'}
+[19.649129] (wpr_simulation2) StdoutLine: {'line': b'-- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/share/wpr_simulation2/meshes/wpr1/upperarm.dae\n'}
+[19.649691] (wpr_simulation2) StdoutLine: {'line': b'-- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/share/wpr_simulation2/meshes/chair\n'}
+[19.649802] (wpr_simulation2) StdoutLine: {'line': b'-- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/share/wpr_simulation2/meshes/chair/Wood_Cherry_Original.jpg\n'}
+[19.649898] (wpr_simulation2) StdoutLine: {'line': b'-- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/share/wpr_simulation2/meshes/wpb_home\n'}
+[19.649950] (wpr_simulation2) StdoutLine: {'line': b'-- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/share/wpr_simulation2/meshes/wpb_home/forearm.dae\n'}
+[19.650119] (wpr_simulation2) StdoutLine: {'line': b'-- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/share/wpr_simulation2/meshes/wpb_home/wpb_home_std.dae\n'}
+[19.654067] (wpr_simulation2) StdoutLine: {'line': b'-- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/share/wpr_simulation2/meshes/wpb_home/wpb_home_mani.dae\n'}
+[19.656673] (wpr_simulation2) StdoutLine: {'line': b'-- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/share/wpr_simulation2/meshes/man_1\n'}
+[19.656870] (wpr_simulation2) StdoutLine: {'line': b'-- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/share/wpr_simulation2/meshes/man_1/color.png\n'}
+[19.656935] (wpr_simulation2) StdoutLine: {'line': b'-- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/share/wpr_simulation2/meshes/man_1/man_1.dae\n'}
+[19.657064] (wpr_simulation2) StdoutLine: {'line': b'-- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/share/wpr_simulation2/meshes/cupboard.dae\n'}
+[19.657231] (wpr_simulation2) StdoutLine: {'line': b'-- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/share/wpr_simulation2/meshes/bookshelft\n'}
+[19.657309] (wpr_simulation2) StdoutLine: {'line': b'-- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/share/wpr_simulation2/meshes/bookshelft/Wood_Veneer_02.jpg\n'}
+[19.657367] (wpr_simulation2) StdoutLine: {'line': b'-- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/share/wpr_simulation2/meshes/sofa\n'}
+[19.657419] (wpr_simulation2) StdoutLine: {'line': b'-- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/share/wpr_simulation2/meshes/sofa/Carpet_Loop_Pattern.jpg\n'}
+[19.657501] (wpr_simulation2) StdoutLine: {'line': b'-- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/share/wpr_simulation2/meshes/bed\n'}
+[19.657558] (wpr_simulation2) StdoutLine: {'line': b'-- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/share/wpr_simulation2/meshes/bed/Wood_Bamboo.jpg\n'}
+[19.657625] (wpr_simulation2) StdoutLine: {'line': b'-- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/share/wpr_simulation2/meshes/bed/Carpet_Pattern_Squares_Multi.jpg\n'}
+[19.657685] (wpr_simulation2) StdoutLine: {'line': b'-- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/share/wpr_simulation2/meshes/wpv3\n'}
+[19.657737] (wpr_simulation2) StdoutLine: {'line': b'-- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/share/wpr_simulation2/meshes/wpv3/wpv3.dae\n'}
+[19.658401] (wpr_simulation2) StdoutLine: {'line': b'-- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/share/wpr_simulation2/meshes/chair.dae\n'}
+[19.658487] (wpr_simulation2) StdoutLine: {'line': b'-- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/share/wpr_simulation2/meshes/woman\n'}
+[19.658571] (wpr_simulation2) StdoutLine: {'line': b'-- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/share/wpr_simulation2/meshes/woman/woman.dae\n'}
+[19.658708] (wpr_simulation2) StdoutLine: {'line': b'-- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/share/wpr_simulation2/meshes/woman/color.png\n'}
+[19.658792] (wpr_simulation2) StdoutLine: {'line': b'-- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/share/wpr_simulation2/meshes/man_2\n'}
+[19.658859] (wpr_simulation2) StdoutLine: {'line': b'-- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/share/wpr_simulation2/meshes/man_2/color.png\n'}
+[19.658931] (wpr_simulation2) StdoutLine: {'line': b'-- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/share/wpr_simulation2/meshes/man_2/man_2.dae\n'}
+[19.659211] (wpr_simulation2) StdoutLine: {'line': b'-- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/share/wpr_simulation2/meshes/kai\n'}
+[19.659263] (wpr_simulation2) StdoutLine: {'line': b'-- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/share/wpr_simulation2/meshes/kai/kai_standing.dae\n'}
+[19.660232] (wpr_simulation2) StdoutLine: {'line': b'-- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/share/wpr_simulation2/meshes/kai/1931_LaFeiEr_D_512.png\n'}
+[19.660474] (wpr_simulation2) StdoutLine: {'line': b'-- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/share/wpr_simulation2/meshes/table.dae\n'}
+[19.660591] (wpr_simulation2) StdoutLine: {'line': b'-- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/share/wpr_simulation2/rviz\n'}
+[19.660648] (wpr_simulation2) StdoutLine: {'line': b'-- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/share/wpr_simulation2/rviz/fetch.rviz\n'}
+[19.660737] (wpr_simulation2) StdoutLine: {'line': b'-- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/share/wpr_simulation2/rviz/navi_3d.rviz\n'}
+[19.660794] (wpr_simulation2) StdoutLine: {'line': b'-- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/share/wpr_simulation2/rviz/pointcloud.rviz\n'}
+[19.660866] (wpr_simulation2) StdoutLine: {'line': b'-- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/share/wpr_simulation2/rviz/sensor.rviz\n'}
+[19.660929] (wpr_simulation2) StdoutLine: {'line': b'-- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/share/wpr_simulation2/rviz/navi.rviz\n'}
+[19.660978] (wpr_simulation2) StdoutLine: {'line': b'-- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/share/wpr_simulation2/rviz/slam.rviz\n'}
+[19.661083] (wpr_simulation2) StdoutLine: {'line': b'-- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/share/wpr_simulation2/rviz/objects.rviz\n'}
+[19.661135] (wpr_simulation2) StdoutLine: {'line': b'-- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/share/wpr_simulation2/src\n'}
+[19.661186] (wpr_simulation2) StdoutLine: {'line': b'-- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/share/wpr_simulation2/src/keyboard_vel_cmd.cpp\n'}
+[19.661256] (wpr_simulation2) StdoutLine: {'line': b'-- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/share/wpr_simulation2/src/face_detector.py\n'}
+[19.661307] (wpr_simulation2) StdoutLine: {'line': b'-- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/share/wpr_simulation2/src/ball_random_move.cpp\n'}
+[19.661378] (wpr_simulation2) StdoutLine: {'line': b'-- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/share/wpr_simulation2/src/wpb_home_mani_sim.cpp\n'}
+[19.661426] (wpr_simulation2) StdoutLine: {'line': b'-- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/share/wpr_simulation2/src/objects_publisher.cpp\n'}
+[19.661487] (wpr_simulation2) StdoutLine: {'line': b'-- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/share/wpr_simulation2/src/grab_object_sim.cpp\n'}
+[19.661556] (wpr_simulation2) StdoutLine: {'line': b'-- Up-to-date: /home/blizzard/ros2_ws/install/wpr_simulation2/share/wpr_simulation2/msg\n'}
+[19.661648] (wpr_simulation2) StdoutLine: {'line': b'-- Up-to-date: /home/blizzard/ros2_ws/install/wpr_simulation2/share/wpr_simulation2/msg/Object.msg\n'}
+[19.661712] (wpr_simulation2) StdoutLine: {'line': b'-- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/share/wpr_simulation2/maps\n'}
+[19.661761] (wpr_simulation2) StdoutLine: {'line': b'-- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/share/wpr_simulation2/maps/.gitignore\n'}
+[19.661838] (wpr_simulation2) StdoutLine: {'line': b'-- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/lib/wpr_simulation2/face_detector.py\n'}
+[19.661972] (wpr_simulation2) StdoutLine: {'line': b'-- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/lib/wpr_simulation2/wpb_home_mani_sim\n'}
+[19.664493] (wpr_simulation2) StdoutLine: {'line': b'-- Set runtime path of "/home/blizzard/ros2_ws/install/wpr_simulation2/lib/wpr_simulation2/wpb_home_mani_sim" to ""\n'}
+[19.664625] (-) TimerEvent: {}
+[19.664750] (wpr_simulation2) StdoutLine: {'line': b'-- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/lib/wpr_simulation2/keyboard_vel_cmd\n'}
+[19.665285] (wpr_simulation2) StdoutLine: {'line': b'-- Set runtime path of "/home/blizzard/ros2_ws/install/wpr_simulation2/lib/wpr_simulation2/keyboard_vel_cmd" to ""\n'}
+[19.665371] (wpr_simulation2) StdoutLine: {'line': b'-- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/lib/wpr_simulation2/ball_random_move\n'}
+[19.666085] (wpr_simulation2) StdoutLine: {'line': b'-- Set runtime path of "/home/blizzard/ros2_ws/install/wpr_simulation2/lib/wpr_simulation2/ball_random_move" to ""\n'}
+[19.666253] (wpr_simulation2) StdoutLine: {'line': b'-- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/lib/wpr_simulation2/objects_publisher\n'}
+[19.669845] (wpr_simulation2) StdoutLine: {'line': b'-- Set runtime path of "/home/blizzard/ros2_ws/install/wpr_simulation2/lib/wpr_simulation2/objects_publisher" to ""\n'}
+[19.669956] (wpr_simulation2) StdoutLine: {'line': b'-- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/lib/wpr_simulation2/grab_object_sim\n'}
+[19.673120] (wpr_simulation2) StdoutLine: {'line': b'-- Set runtime path of "/home/blizzard/ros2_ws/install/wpr_simulation2/lib/wpr_simulation2/grab_object_sim" to ""\n'}
+[19.673319] (wpr_simulation2) StdoutLine: {'line': b'-- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/lib/wpr_simulation2/3_publisher_node\n'}
+[19.673944] (wpr_simulation2) StdoutLine: {'line': b'-- Set runtime path of "/home/blizzard/ros2_ws/install/wpr_simulation2/lib/wpr_simulation2/3_publisher_node" to ""\n'}
+[19.674095] (wpr_simulation2) StdoutLine: {'line': b'-- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/lib/wpr_simulation2/3_subscriber_node\n'}
+[19.675950] (wpr_simulation2) StdoutLine: {'line': b'-- Set runtime path of "/home/blizzard/ros2_ws/install/wpr_simulation2/lib/wpr_simulation2/3_subscriber_node" to ""\n'}
+[19.676047] (wpr_simulation2) StdoutLine: {'line': b'-- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/lib/wpr_simulation2/4_velocity_command\n'}
+[19.676665] (wpr_simulation2) StdoutLine: {'line': b'-- Set runtime path of "/home/blizzard/ros2_ws/install/wpr_simulation2/lib/wpr_simulation2/4_velocity_command" to ""\n'}
+[19.676747] (wpr_simulation2) StdoutLine: {'line': b'-- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/lib/wpr_simulation2/5_lidar_data\n'}
+[19.679752] (wpr_simulation2) StdoutLine: {'line': b'-- Set runtime path of "/home/blizzard/ros2_ws/install/wpr_simulation2/lib/wpr_simulation2/5_lidar_data" to ""\n'}
+[19.680170] (wpr_simulation2) StdoutLine: {'line': b'-- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/lib/wpr_simulation2/5_lidar_behavior\n'}
+[19.682871] (wpr_simulation2) StdoutLine: {'line': b'-- Set runtime path of "/home/blizzard/ros2_ws/install/wpr_simulation2/lib/wpr_simulation2/5_lidar_behavior" to ""\n'}
+[19.683017] (wpr_simulation2) StdoutLine: {'line': b'-- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/lib/wpr_simulation2/6_imu_data\n'}
+[19.684729] (wpr_simulation2) StdoutLine: {'line': b'-- Set runtime path of "/home/blizzard/ros2_ws/install/wpr_simulation2/lib/wpr_simulation2/6_imu_data" to ""\n'}
+[19.684895] (wpr_simulation2) StdoutLine: {'line': b'-- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/lib/wpr_simulation2/6_imu_behavior\n'}
+[19.687079] (wpr_simulation2) StdoutLine: {'line': b'-- Set runtime path of "/home/blizzard/ros2_ws/install/wpr_simulation2/lib/wpr_simulation2/6_imu_behavior" to ""\n'}
+[19.687171] (wpr_simulation2) StdoutLine: {'line': b'-- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/lib/wpr_simulation2/8_waypoint_navigation\n'}
+[19.689132] (wpr_simulation2) StdoutLine: {'line': b'-- Set runtime path of "/home/blizzard/ros2_ws/install/wpr_simulation2/lib/wpr_simulation2/8_waypoint_navigation" to ""\n'}
+[19.689221] (wpr_simulation2) StdoutLine: {'line': b'-- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/lib/wpr_simulation2/9_cv_image\n'}
+[19.691179] (wpr_simulation2) StdoutLine: {'line': b'-- Set runtime path of "/home/blizzard/ros2_ws/install/wpr_simulation2/lib/wpr_simulation2/9_cv_image" to ""\n'}
+[19.691450] (wpr_simulation2) StdoutLine: {'line': b'-- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/lib/wpr_simulation2/9_cv_hsv\n'}
+[19.694121] (wpr_simulation2) StdoutLine: {'line': b'-- Set runtime path of "/home/blizzard/ros2_ws/install/wpr_simulation2/lib/wpr_simulation2/9_cv_hsv" to ""\n'}
+[19.695077] (wpr_simulation2) StdoutLine: {'line': b'-- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/lib/wpr_simulation2/9_cv_follow\n'}
+[19.696698] (wpr_simulation2) StdoutLine: {'line': b'-- Set runtime path of "/home/blizzard/ros2_ws/install/wpr_simulation2/lib/wpr_simulation2/9_cv_follow" to ""\n'}
+[19.696870] (wpr_simulation2) StdoutLine: {'line': b'-- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/lib/wpr_simulation2/9_cv_face_detect\n'}
+[19.700598] (wpr_simulation2) StdoutLine: {'line': b'-- Set runtime path of "/home/blizzard/ros2_ws/install/wpr_simulation2/lib/wpr_simulation2/9_cv_face_detect" to ""\n'}
+[19.700779] (wpr_simulation2) StdoutLine: {'line': b'-- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/lib/wpr_simulation2/10_pc_data\n'}
+[19.702675] (wpr_simulation2) StdoutLine: {'line': b'-- Set runtime path of "/home/blizzard/ros2_ws/install/wpr_simulation2/lib/wpr_simulation2/10_pc_data" to ""\n'}
+[19.702806] (wpr_simulation2) StdoutLine: {'line': b'-- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/lib/wpr_simulation2/10_pc_objects\n'}
+[19.705575] (wpr_simulation2) StdoutLine: {'line': b'-- Set runtime path of "/home/blizzard/ros2_ws/install/wpr_simulation2/lib/wpr_simulation2/10_pc_objects" to ""\n'}
+[19.705963] (wpr_simulation2) StdoutLine: {'line': b'-- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/lib/wpr_simulation2/11_mani_ctrl\n'}
+[19.706734] (wpr_simulation2) StdoutLine: {'line': b'-- Set runtime path of "/home/blizzard/ros2_ws/install/wpr_simulation2/lib/wpr_simulation2/11_mani_ctrl" to ""\n'}
+[19.707019] (wpr_simulation2) StdoutLine: {'line': b'-- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/lib/wpr_simulation2/11_grab_object\n'}
+[19.710058] (wpr_simulation2) StdoutLine: {'line': b'-- Set runtime path of "/home/blizzard/ros2_ws/install/wpr_simulation2/lib/wpr_simulation2/11_grab_object" to ""\n'}
+[19.710215] (wpr_simulation2) StdoutLine: {'line': b'-- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/lib/wpr_simulation2/12_fetch\n'}
+[19.712170] (wpr_simulation2) StdoutLine: {'line': b'-- Set runtime path of "/home/blizzard/ros2_ws/install/wpr_simulation2/lib/wpr_simulation2/12_fetch" to ""\n'}
+[19.712271] (wpr_simulation2) StdoutLine: {'line': b'-- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/lib/wpr_simulation2/demo_nav2_client\n'}
+[19.712743] (wpr_simulation2) StdoutLine: {'line': b'-- Set runtime path of "/home/blizzard/ros2_ws/install/wpr_simulation2/lib/wpr_simulation2/demo_nav2_client" to ""\n'}
+[19.712897] (wpr_simulation2) StdoutLine: {'line': b'-- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/share/ament_index/resource_index/package_run_dependencies/wpr_simulation2\n'}
+[19.713083] (wpr_simulation2) StdoutLine: {'line': b'-- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/share/ament_index/resource_index/parent_prefix_path/wpr_simulation2\n'}
+[19.713234] (wpr_simulation2) StdoutLine: {'line': b'-- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/share/wpr_simulation2/environment/ament_prefix_path.sh\n'}
+[19.713387] (wpr_simulation2) StdoutLine: {'line': b'-- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/share/wpr_simulation2/environment/ament_prefix_path.dsv\n'}
+[19.713447] (wpr_simulation2) StdoutLine: {'line': b'-- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/share/wpr_simulation2/environment/path.sh\n'}
+[19.713502] (wpr_simulation2) StdoutLine: {'line': b'-- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/share/wpr_simulation2/environment/path.dsv\n'}
+[19.713583] (wpr_simulation2) StdoutLine: {'line': b'-- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/share/wpr_simulation2/local_setup.bash\n'}
+[19.713675] (wpr_simulation2) StdoutLine: {'line': b'-- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/share/wpr_simulation2/local_setup.sh\n'}
+[19.713733] (wpr_simulation2) StdoutLine: {'line': b'-- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/share/wpr_simulation2/local_setup.zsh\n'}
+[19.713810] (wpr_simulation2) StdoutLine: {'line': b'-- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/share/wpr_simulation2/local_setup.dsv\n'}
+[19.713904] (wpr_simulation2) StdoutLine: {'line': b'-- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/share/wpr_simulation2/package.dsv\n'}
+[19.714035] (wpr_simulation2) StdoutLine: {'line': b'-- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/share/ament_index/resource_index/packages/wpr_simulation2\n'}
+[19.714161] (wpr_simulation2) StdoutLine: {'line': b'-- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/share/wpr_simulation2/cmake/export_wpr_simulation2__rosidl_generator_cExport.cmake\n'}
+[19.714268] (wpr_simulation2) StdoutLine: {'line': b'-- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/share/wpr_simulation2/cmake/export_wpr_simulation2__rosidl_generator_cExport-noconfig.cmake\n'}
+[19.714353] (wpr_simulation2) StdoutLine: {'line': b'-- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/share/wpr_simulation2/cmake/export_wpr_simulation2__rosidl_typesupport_fastrtps_cExport.cmake\n'}
+[19.714453] (wpr_simulation2) StdoutLine: {'line': b'-- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/share/wpr_simulation2/cmake/export_wpr_simulation2__rosidl_typesupport_fastrtps_cExport-noconfig.cmake\n'}
+[19.714564] (wpr_simulation2) StdoutLine: {'line': b'-- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/share/wpr_simulation2/cmake/export_wpr_simulation2__rosidl_generator_cppExport.cmake\n'}
+[19.714677] (wpr_simulation2) StdoutLine: {'line': b'-- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/share/wpr_simulation2/cmake/export_wpr_simulation2__rosidl_typesupport_fastrtps_cppExport.cmake\n'}
+[19.714827] (wpr_simulation2) StdoutLine: {'line': b'-- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/share/wpr_simulation2/cmake/export_wpr_simulation2__rosidl_typesupport_fastrtps_cppExport-noconfig.cmake\n'}
+[19.714949] (wpr_simulation2) StdoutLine: {'line': b'-- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/share/wpr_simulation2/cmake/wpr_simulation2__rosidl_typesupport_introspection_cExport.cmake\n'}
+[19.715072] (wpr_simulation2) StdoutLine: {'line': b'-- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/share/wpr_simulation2/cmake/wpr_simulation2__rosidl_typesupport_introspection_cExport-noconfig.cmake\n'}
+[19.715188] (wpr_simulation2) StdoutLine: {'line': b'-- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/share/wpr_simulation2/cmake/wpr_simulation2__rosidl_typesupport_cExport.cmake\n'}
+[19.715270] (wpr_simulation2) StdoutLine: {'line': b'-- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/share/wpr_simulation2/cmake/wpr_simulation2__rosidl_typesupport_cExport-noconfig.cmake\n'}
+[19.715346] (wpr_simulation2) StdoutLine: {'line': b'-- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/share/wpr_simulation2/cmake/wpr_simulation2__rosidl_typesupport_introspection_cppExport.cmake\n'}
+[19.715445] (wpr_simulation2) StdoutLine: {'line': b'-- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/share/wpr_simulation2/cmake/wpr_simulation2__rosidl_typesupport_introspection_cppExport-noconfig.cmake\n'}
+[19.715559] (wpr_simulation2) StdoutLine: {'line': b'-- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/share/wpr_simulation2/cmake/wpr_simulation2__rosidl_typesupport_cppExport.cmake\n'}
+[19.715669] (wpr_simulation2) StdoutLine: {'line': b'-- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/share/wpr_simulation2/cmake/wpr_simulation2__rosidl_typesupport_cppExport-noconfig.cmake\n'}
+[19.715837] (wpr_simulation2) StdoutLine: {'line': b'-- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/share/wpr_simulation2/cmake/export_wpr_simulation2__rosidl_generator_pyExport.cmake\n'}
+[19.715913] (wpr_simulation2) StdoutLine: {'line': b'-- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/share/wpr_simulation2/cmake/export_wpr_simulation2__rosidl_generator_pyExport-noconfig.cmake\n'}
+[19.716026] (wpr_simulation2) StdoutLine: {'line': b'-- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/share/wpr_simulation2/cmake/rosidl_cmake-extras.cmake\n'}
+[19.716139] (wpr_simulation2) StdoutLine: {'line': b'-- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/share/wpr_simulation2/cmake/ament_cmake_export_dependencies-extras.cmake\n'}
+[19.716249] (wpr_simulation2) StdoutLine: {'line': b'-- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/share/wpr_simulation2/cmake/ament_cmake_export_include_directories-extras.cmake\n'}
+[19.716350] (wpr_simulation2) StdoutLine: {'line': b'-- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/share/wpr_simulation2/cmake/ament_cmake_export_libraries-extras.cmake\n'}
+[19.716451] (wpr_simulation2) StdoutLine: {'line': b'-- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/share/wpr_simulation2/cmake/ament_cmake_export_targets-extras.cmake\n'}
+[19.716550] (wpr_simulation2) StdoutLine: {'line': b'-- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/share/wpr_simulation2/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake\n'}
+[19.716651] (wpr_simulation2) StdoutLine: {'line': b'-- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/share/wpr_simulation2/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake\n'}
+[19.716760] (wpr_simulation2) StdoutLine: {'line': b'-- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/share/wpr_simulation2/cmake/wpr_simulation2Config.cmake\n'}
+[19.716842] (wpr_simulation2) StdoutLine: {'line': b'-- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/share/wpr_simulation2/cmake/wpr_simulation2Config-version.cmake\n'}
+[19.716945] (wpr_simulation2) StdoutLine: {'line': b'-- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/share/wpr_simulation2/package.xml\n'}
+[19.719493] (wpr_simulation2) CommandEnded: {'returncode': 0}
+[19.732596] (wpr_simulation2) JobEnded: {'identifier': 'wpr_simulation2', 'rc': 0}
+[19.732934] (-) EventReactorShutdown: {}

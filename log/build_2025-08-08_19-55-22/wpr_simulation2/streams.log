@@ -1,0 +1,400 @@
+[0.014s] Invoking command in '/home/blizzard/ros2_ws/build/wpr_simulation2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/blizzard/ros2_ws/build/wpr_simulation2 -- -j8 -l8
+[0.067s] [  1%] Built target wpr_simulation2__cpp
+[0.077s] [35m[1mConsolidate compiler generated dependencies of target 3_publisher_node[0m
+[0.090s] [  3%] Built target 3_publisher_node
+[0.101s] [35m[1mConsolidate compiler generated dependencies of target 3_subscriber_node[0m
+[0.116s] [  6%] Built target 3_subscriber_node
+[0.125s] [35m[1mConsolidate compiler generated dependencies of target 4_velocity_command[0m
+[0.143s] [  8%] Built target 4_velocity_command
+[0.152s] [35m[1mConsolidate compiler generated dependencies of target 5_lidar_data[0m
+[0.167s] [ 11%] Built target 5_lidar_data
+[0.177s] [35m[1mConsolidate compiler generated dependencies of target 5_lidar_behavior[0m
+[0.191s] [ 13%] Built target 5_lidar_behavior
+[0.201s] [35m[1mConsolidate compiler generated dependencies of target 6_imu_data[0m
+[0.215s] [ 16%] Built target 6_imu_data
+[0.226s] [35m[1mConsolidate compiler generated dependencies of target 6_imu_behavior[0m
+[0.240s] [ 18%] Built target 6_imu_behavior
+[0.249s] [35m[1mConsolidate compiler generated dependencies of target 8_waypoint_navigation[0m
+[0.264s] [ 21%] Built target 8_waypoint_navigation
+[0.273s] [35m[1mConsolidate compiler generated dependencies of target 9_cv_image[0m
+[0.287s] [ 24%] Built target 9_cv_image
+[0.301s] [35m[1mConsolidate compiler generated dependencies of target 9_cv_hsv[0m
+[0.316s] [ 26%] Built target 9_cv_hsv
+[0.325s] [35m[1mConsolidate compiler generated dependencies of target 9_cv_follow[0m
+[0.341s] [ 29%] Built target 9_cv_follow
+[0.350s] [35m[1mConsolidate compiler generated dependencies of target 9_cv_face_detect[0m
+[0.366s] [ 31%] Built target 9_cv_face_detect
+[0.377s] [35m[1mConsolidate compiler generated dependencies of target 10_pc_data[0m
+[0.398s] [ 34%] Built target 10_pc_data
+[0.409s] [35m[1mConsolidate compiler generated dependencies of target 10_pc_objects[0m
+[0.433s] [ 36%] Built target 10_pc_objects
+[0.445s] [35m[1mConsolidate compiler generated dependencies of target 11_mani_ctrl[0m
+[0.460s] [ 39%] Built target 11_mani_ctrl
+[0.471s] [35m[1mConsolidate compiler generated dependencies of target 12_fetch[0m
+[0.486s] [ 41%] Built target 12_fetch
+[0.496s] [35m[1mConsolidate compiler generated dependencies of target demo_nav2_client[0m
+[0.512s] [ 44%] Built target demo_nav2_client
+[0.522s] [35m[1mConsolidate compiler generated dependencies of target wpr_simulation2__rosidl_typesupport_cpp[0m
+[0.537s] [ 48%] Built target wpr_simulation2__rosidl_typesupport_cpp
+[0.546s] [35m[1mConsolidate compiler generated dependencies of target wpr_simulation2__rosidl_typesupport_fastrtps_cpp[0m
+[0.557s] [ 51%] Built target wpr_simulation2__rosidl_typesupport_fastrtps_cpp
+[0.567s] [35m[1mConsolidate compiler generated dependencies of target wpr_simulation2__rosidl_typesupport_introspection_cpp[0m
+[0.577s] [ 55%] Built target wpr_simulation2__rosidl_typesupport_introspection_cpp
+[0.596s] [ 56%] [32mBuilding CXX object CMakeFiles/objects_publisher.dir/src/objects_publisher.cpp.o[0m
+[14.609s] [35m[1mConsolidate compiler generated dependencies of target grab_object_sim[0m
+[14.625s] [ 58%] [32m[1mLinking CXX executable grab_object_sim[0m
+[15.624s] [35m[1mConsolidate compiler generated dependencies of target 3_my_node[0m
+[15.644s] [ 60%] Built target 3_my_node
+[15.646s] [35m[1mConsolidate compiler generated dependencies of target ball_random_move[0m
+[15.656s] [35m[1mConsolidate compiler generated dependencies of target keyboard_vel_cmd[0m
+[15.665s] [ 63%] Built target ball_random_move
+[15.671s] [ 65%] Built target keyboard_vel_cmd
+[15.677s] [35m[1mConsolidate compiler generated dependencies of target 11_grab_object[0m
+[15.683s] [35m[1mConsolidate compiler generated dependencies of target wpb_home_mani_sim[0m
+[15.699s] [ 68%] Built target 11_grab_object
+[15.702s] [ 70%] Built target wpb_home_mani_sim
+[15.713s] [35m[1mConsolidate compiler generated dependencies of target wpr_simulation2__rosidl_generator_c[0m
+[15.726s] [ 74%] Built target wpr_simulation2__rosidl_generator_c
+[15.731s] [ 74%] Built target ament_cmake_python_copy_wpr_simulation2
+[15.738s] [35m[1mConsolidate compiler generated dependencies of target wpr_simulation2__rosidl_typesupport_fastrtps_c[0m
+[15.742s] [35m[1mConsolidate compiler generated dependencies of target wpr_simulation2__rosidl_typesupport_c[0m
+[15.749s] [ 78%] Built target wpr_simulation2__rosidl_typesupport_fastrtps_c
+[15.754s] [ 82%] Built target wpr_simulation2__rosidl_typesupport_c
+[15.765s] [35m[1mConsolidate compiler generated dependencies of target wpr_simulation2__rosidl_typesupport_introspection_c[0m
+[15.776s] [ 86%] Built target wpr_simulation2__rosidl_typesupport_introspection_c
+[15.796s] [ 86%] Built target wpr_simulation2
+[15.816s] [ 87%] Built target wpr_simulation2__py
+[15.827s] [35m[1mConsolidate compiler generated dependencies of target wpr_simulation2__rosidl_generator_py[0m
+[15.840s] [ 89%] Built target wpr_simulation2__rosidl_generator_py
+[15.850s] [35m[1mConsolidate compiler generated dependencies of target wpr_simulation2__rosidl_typesupport_fastrtps_c__pyext[0m
+[15.862s] [ 92%] Built target wpr_simulation2__rosidl_typesupport_fastrtps_c__pyext
+[15.874s] [35m[1mConsolidate compiler generated dependencies of target wpr_simulation2__rosidl_typesupport_c__pyext[0m
+[15.887s] [ 94%] Built target wpr_simulation2__rosidl_typesupport_c__pyext
+[15.903s] [35m[1mConsolidate compiler generated dependencies of target wpr_simulation2__rosidl_typesupport_introspection_c__pyext[0m
+[15.916s] [ 97%] Built target wpr_simulation2__rosidl_typesupport_introspection_c__pyext
+[16.039s] running egg_info
+[16.040s] writing wpr_simulation2.egg-info/PKG-INFO
+[16.041s] writing dependency_links to wpr_simulation2.egg-info/dependency_links.txt
+[16.041s] writing top-level names to wpr_simulation2.egg-info/top_level.txt
+[16.044s] reading manifest file 'wpr_simulation2.egg-info/SOURCES.txt'
+[16.044s] writing manifest file 'wpr_simulation2.egg-info/SOURCES.txt'
+[16.079s] [ 97%] Built target ament_cmake_python_build_wpr_simulation2_egg
+[16.207s] [ 98%] Built target grab_object_sim
+[17.623s] [100%] [32m[1mLinking CXX executable objects_publisher[0m
+[19.564s] [100%] Built target objects_publisher
+[19.575s] Invoked command in '/home/blizzard/ros2_ws/build/wpr_simulation2' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/blizzard/ros2_ws/build/wpr_simulation2 -- -j8 -l8
+[19.577s] Invoking command in '/home/blizzard/ros2_ws/build/wpr_simulation2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/blizzard/ros2_ws/build/wpr_simulation2
+[19.583s] -- Install configuration: ""
+[19.583s] -- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/share/ament_index/resource_index/rosidl_interfaces/wpr_simulation2
+[19.583s] -- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/include/wpr_simulation2/wpr_simulation2
+[19.583s] -- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/include/wpr_simulation2/wpr_simulation2/msg
+[19.583s] -- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/include/wpr_simulation2/wpr_simulation2/msg/detail
+[19.584s] -- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/include/wpr_simulation2/wpr_simulation2/msg/detail/object__functions.c
+[19.584s] -- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/include/wpr_simulation2/wpr_simulation2/msg/detail/object__functions.h
+[19.584s] -- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/include/wpr_simulation2/wpr_simulation2/msg/detail/object__type_support.h
+[19.584s] -- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/include/wpr_simulation2/wpr_simulation2/msg/detail/object__struct.h
+[19.584s] -- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/include/wpr_simulation2/wpr_simulation2/msg/rosidl_generator_c__visibility_control.h
+[19.584s] -- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/include/wpr_simulation2/wpr_simulation2/msg/object.h
+[19.584s] -- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/share/wpr_simulation2/environment/library_path.sh
+[19.584s] -- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/share/wpr_simulation2/environment/library_path.dsv
+[19.584s] -- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/lib/libwpr_simulation2__rosidl_generator_c.so
+[19.584s] -- Set runtime path of "/home/blizzard/ros2_ws/install/wpr_simulation2/lib/libwpr_simulation2__rosidl_generator_c.so" to ""
+[19.585s] -- Up-to-date: /home/blizzard/ros2_ws/install/wpr_simulation2/include/wpr_simulation2/wpr_simulation2
+[19.585s] -- Up-to-date: /home/blizzard/ros2_ws/install/wpr_simulation2/include/wpr_simulation2/wpr_simulation2/msg
+[19.585s] -- Up-to-date: /home/blizzard/ros2_ws/install/wpr_simulation2/include/wpr_simulation2/wpr_simulation2/msg/detail
+[19.585s] -- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/include/wpr_simulation2/wpr_simulation2/msg/detail/object__rosidl_typesupport_fastrtps_c.h
+[19.585s] -- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/include/wpr_simulation2/wpr_simulation2/msg/rosidl_typesupport_fastrtps_c__visibility_control.h
+[19.585s] -- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/lib/libwpr_simulation2__rosidl_typesupport_fastrtps_c.so
+[19.585s] -- Set runtime path of "/home/blizzard/ros2_ws/install/wpr_simulation2/lib/libwpr_simulation2__rosidl_typesupport_fastrtps_c.so" to ""
+[19.585s] -- Up-to-date: /home/blizzard/ros2_ws/install/wpr_simulation2/include/wpr_simulation2/wpr_simulation2
+[19.585s] -- Up-to-date: /home/blizzard/ros2_ws/install/wpr_simulation2/include/wpr_simulation2/wpr_simulation2/msg
+[19.585s] -- Up-to-date: /home/blizzard/ros2_ws/install/wpr_simulation2/include/wpr_simulation2/wpr_simulation2/msg/detail
+[19.585s] -- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/include/wpr_simulation2/wpr_simulation2/msg/detail/object__traits.hpp
+[19.585s] -- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/include/wpr_simulation2/wpr_simulation2/msg/detail/object__builder.hpp
+[19.585s] -- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/include/wpr_simulation2/wpr_simulation2/msg/detail/object__type_support.hpp
+[19.585s] -- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/include/wpr_simulation2/wpr_simulation2/msg/detail/object__struct.hpp
+[19.585s] -- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/include/wpr_simulation2/wpr_simulation2/msg/object.hpp
+[19.586s] -- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/include/wpr_simulation2/wpr_simulation2/msg/rosidl_generator_cpp__visibility_control.hpp
+[19.586s] -- Up-to-date: /home/blizzard/ros2_ws/install/wpr_simulation2/include/wpr_simulation2/wpr_simulation2
+[19.586s] -- Up-to-date: /home/blizzard/ros2_ws/install/wpr_simulation2/include/wpr_simulation2/wpr_simulation2/msg
+[19.586s] -- Up-to-date: /home/blizzard/ros2_ws/install/wpr_simulation2/include/wpr_simulation2/wpr_simulation2/msg/detail
+[19.586s] -- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/include/wpr_simulation2/wpr_simulation2/msg/detail/object__rosidl_typesupport_fastrtps_cpp.hpp
+[19.586s] -- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/include/wpr_simulation2/wpr_simulation2/msg/detail/dds_fastrtps
+[19.586s] -- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/include/wpr_simulation2/wpr_simulation2/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h
+[19.586s] -- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/lib/libwpr_simulation2__rosidl_typesupport_fastrtps_cpp.so
+[19.586s] -- Set runtime path of "/home/blizzard/ros2_ws/install/wpr_simulation2/lib/libwpr_simulation2__rosidl_typesupport_fastrtps_cpp.so" to ""
+[19.586s] -- Up-to-date: /home/blizzard/ros2_ws/install/wpr_simulation2/include/wpr_simulation2/wpr_simulation2
+[19.586s] -- Up-to-date: /home/blizzard/ros2_ws/install/wpr_simulation2/include/wpr_simulation2/wpr_simulation2/msg
+[19.586s] -- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/include/wpr_simulation2/wpr_simulation2/msg/rosidl_typesupport_introspection_c__visibility_control.h
+[19.586s] -- Up-to-date: /home/blizzard/ros2_ws/install/wpr_simulation2/include/wpr_simulation2/wpr_simulation2/msg/detail
+[19.586s] -- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/include/wpr_simulation2/wpr_simulation2/msg/detail/object__rosidl_typesupport_introspection_c.h
+[19.586s] -- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/include/wpr_simulation2/wpr_simulation2/msg/detail/object__type_support.c
+[19.586s] -- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/lib/libwpr_simulation2__rosidl_typesupport_introspection_c.so
+[19.587s] -- Set runtime path of "/home/blizzard/ros2_ws/install/wpr_simulation2/lib/libwpr_simulation2__rosidl_typesupport_introspection_c.so" to ""
+[19.587s] -- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/lib/libwpr_simulation2__rosidl_typesupport_c.so
+[19.587s] -- Set runtime path of "/home/blizzard/ros2_ws/install/wpr_simulation2/lib/libwpr_simulation2__rosidl_typesupport_c.so" to ""
+[19.587s] -- Up-to-date: /home/blizzard/ros2_ws/install/wpr_simulation2/include/wpr_simulation2/wpr_simulation2
+[19.587s] -- Up-to-date: /home/blizzard/ros2_ws/install/wpr_simulation2/include/wpr_simulation2/wpr_simulation2/msg
+[19.587s] -- Up-to-date: /home/blizzard/ros2_ws/install/wpr_simulation2/include/wpr_simulation2/wpr_simulation2/msg/detail
+[19.587s] -- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/include/wpr_simulation2/wpr_simulation2/msg/detail/object__type_support.cpp
+[19.587s] -- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/include/wpr_simulation2/wpr_simulation2/msg/detail/object__rosidl_typesupport_introspection_cpp.hpp
+[19.588s] -- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/lib/libwpr_simulation2__rosidl_typesupport_introspection_cpp.so
+[19.588s] -- Set runtime path of "/home/blizzard/ros2_ws/install/wpr_simulation2/lib/libwpr_simulation2__rosidl_typesupport_introspection_cpp.so" to ""
+[19.588s] -- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/lib/libwpr_simulation2__rosidl_typesupport_cpp.so
+[19.588s] -- Set runtime path of "/home/blizzard/ros2_ws/install/wpr_simulation2/lib/libwpr_simulation2__rosidl_typesupport_cpp.so" to ""
+[19.588s] -- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/share/wpr_simulation2/environment/pythonpath.sh
+[19.588s] -- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/share/wpr_simulation2/environment/pythonpath.dsv
+[19.588s] -- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/local/lib/python3.10/dist-packages/wpr_simulation2-1.0.0-py3.10.egg-info
+[19.589s] -- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/local/lib/python3.10/dist-packages/wpr_simulation2-1.0.0-py3.10.egg-info/SOURCES.txt
+[19.589s] -- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/local/lib/python3.10/dist-packages/wpr_simulation2-1.0.0-py3.10.egg-info/top_level.txt
+[19.589s] -- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/local/lib/python3.10/dist-packages/wpr_simulation2-1.0.0-py3.10.egg-info/dependency_links.txt
+[19.589s] -- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/local/lib/python3.10/dist-packages/wpr_simulation2-1.0.0-py3.10.egg-info/PKG-INFO
+[19.589s] -- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/local/lib/python3.10/dist-packages/wpr_simulation2
+[19.589s] -- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/local/lib/python3.10/dist-packages/wpr_simulation2/msg
+[19.589s] -- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/local/lib/python3.10/dist-packages/wpr_simulation2/msg/_object_s.c
+[19.590s] -- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/local/lib/python3.10/dist-packages/wpr_simulation2/msg/_object.py
+[19.590s] -- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/local/lib/python3.10/dist-packages/wpr_simulation2/msg/__init__.py
+[19.590s] -- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/local/lib/python3.10/dist-packages/wpr_simulation2/wpr_simulation2_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so
+[19.590s] -- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/local/lib/python3.10/dist-packages/wpr_simulation2/libwpr_simulation2__rosidl_generator_py.so
+[19.590s] -- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/local/lib/python3.10/dist-packages/wpr_simulation2/wpr_simulation2_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so
+[19.590s] -- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/local/lib/python3.10/dist-packages/wpr_simulation2/_wpr_simulation2_s.ep.rosidl_typesupport_introspection_c.c
+[19.590s] -- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/local/lib/python3.10/dist-packages/wpr_simulation2/__init__.py
+[19.590s] -- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/local/lib/python3.10/dist-packages/wpr_simulation2/wpr_simulation2_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so
+[19.590s] -- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/local/lib/python3.10/dist-packages/wpr_simulation2/_wpr_simulation2_s.ep.rosidl_typesupport_c.c
+[19.591s] -- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/local/lib/python3.10/dist-packages/wpr_simulation2/_wpr_simulation2_s.ep.rosidl_typesupport_fastrtps_c.c
+[19.621s] Listing '/home/blizzard/ros2_ws/install/wpr_simulation2/local/lib/python3.10/dist-packages/wpr_simulation2'...
+[19.621s] Compiling '/home/blizzard/ros2_ws/install/wpr_simulation2/local/lib/python3.10/dist-packages/wpr_simulation2/__init__.py'...
+[19.622s] Listing '/home/blizzard/ros2_ws/install/wpr_simulation2/local/lib/python3.10/dist-packages/wpr_simulation2/msg'...
+[19.622s] Compiling '/home/blizzard/ros2_ws/install/wpr_simulation2/local/lib/python3.10/dist-packages/wpr_simulation2/msg/__init__.py'...
+[19.622s] Compiling '/home/blizzard/ros2_ws/install/wpr_simulation2/local/lib/python3.10/dist-packages/wpr_simulation2/msg/_object.py'...
+[19.626s] -- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/local/lib/python3.10/dist-packages/wpr_simulation2/wpr_simulation2_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so
+[19.626s] -- Set runtime path of "/home/blizzard/ros2_ws/install/wpr_simulation2/local/lib/python3.10/dist-packages/wpr_simulation2/wpr_simulation2_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so" to ""
+[19.626s] -- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/local/lib/python3.10/dist-packages/wpr_simulation2/wpr_simulation2_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so
+[19.626s] -- Set runtime path of "/home/blizzard/ros2_ws/install/wpr_simulation2/local/lib/python3.10/dist-packages/wpr_simulation2/wpr_simulation2_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so" to ""
+[19.626s] -- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/local/lib/python3.10/dist-packages/wpr_simulation2/wpr_simulation2_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so
+[19.627s] -- Set runtime path of "/home/blizzard/ros2_ws/install/wpr_simulation2/local/lib/python3.10/dist-packages/wpr_simulation2/wpr_simulation2_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so" to ""
+[19.627s] -- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/lib/libwpr_simulation2__rosidl_generator_py.so
+[19.627s] -- Set runtime path of "/home/blizzard/ros2_ws/install/wpr_simulation2/lib/libwpr_simulation2__rosidl_generator_py.so" to ""
+[19.627s] -- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/share/wpr_simulation2/msg/Object.idl
+[19.628s] -- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/share/wpr_simulation2/msg/Object.msg
+[19.628s] -- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/share/wpr_simulation2/config
+[19.628s] -- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/share/wpr_simulation2/config/wpb_home_controller.yaml
+[19.628s] -- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/share/wpr_simulation2/config/nav2_params.yaml
+[19.629s] -- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/share/wpr_simulation2/launch
+[19.629s] -- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/share/wpr_simulation2/launch/navigation.launch.py
+[19.629s] -- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/share/wpr_simulation2/launch/wpb_objects.launch.py
+[19.629s] -- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/share/wpr_simulation2/launch/wpb_table.launch.py
+[19.630s] -- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/share/wpr_simulation2/launch/wpb_mani.launch.py
+[19.630s] -- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/share/wpr_simulation2/launch/spawn_wpb_head_up.launch.py
+[19.630s] -- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/share/wpr_simulation2/launch/robocup_home.launch.py
+[19.630s] -- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/share/wpr_simulation2/launch/demo_mani_ctrl.launch.py
+[19.630s] -- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/share/wpr_simulation2/launch/spawn_objects.launch.py
+[19.630s] -- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/share/wpr_simulation2/launch/robocup_home_mani.launch.py
+[19.630s] -- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/share/wpr_simulation2/launch/wpb_scene_1.launch.py
+[19.630s] -- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/share/wpr_simulation2/launch/world.launch.py
+[19.630s] -- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/share/wpr_simulation2/launch/spawn_persons.launch.py
+[19.630s] -- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/share/wpr_simulation2/launch/spawn_wpb_mani.launch.py
+[19.630s] -- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/share/wpr_simulation2/launch/wpb_balls.launch.py
+[19.630s] -- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/share/wpr_simulation2/launch/spawn_wpb.launch.py
+[19.630s] -- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/share/wpr_simulation2/launch/wpb_face.launch.py
+[19.630s] -- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/share/wpr_simulation2/launch/slam.launch.py
+[19.631s] -- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/share/wpr_simulation2/launch/map_tools.launch.py
+[19.631s] -- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/share/wpr_simulation2/launch/spawn_wpb_lidar.launch.py
+[19.631s] -- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/share/wpr_simulation2/launch/wpb_simple.launch.py
+[19.631s] -- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/share/wpr_simulation2/demo_launch
+[19.631s] -- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/share/wpr_simulation2/demo_launch/8_nav.launch.py
+[19.631s] -- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/share/wpr_simulation2/demo_launch/8_waypoint_nav.launch.py
+[19.631s] -- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/share/wpr_simulation2/demo_launch/3_pub_sub.launch.py
+[19.631s] -- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/share/wpr_simulation2/demo_launch/12_home.launch.py
+[19.631s] -- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/share/wpr_simulation2/demo_launch/3_pub_sub.launch.yaml
+[19.631s] -- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/share/wpr_simulation2/demo_launch/3_pub_sub.launch.xml
+[19.631s] -- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/share/wpr_simulation2/demo_launch/7_slam.launch.py
+[19.631s] -- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/share/wpr_simulation2/worlds
+[19.631s] -- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/share/wpr_simulation2/worlds/light.world
+[19.631s] -- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/share/wpr_simulation2/worlds/wpb_simple.world
+[19.632s] -- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/share/wpr_simulation2/worlds/simple.world
+[19.632s] -- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/share/wpr_simulation2/worlds/wpb_pose.world
+[19.632s] -- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/share/wpr_simulation2/worlds/robocup_home.world
+[19.632s] -- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/share/wpr_simulation2/worlds/table.world
+[19.632s] -- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/share/wpr_simulation2/models
+[19.632s] -- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/share/wpr_simulation2/models/tea_table.model
+[19.632s] -- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/share/wpr_simulation2/models/bed.model
+[19.632s] -- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/share/wpr_simulation2/models/wpv3.model
+[19.632s] -- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/share/wpr_simulation2/models/wpb_home_lidar.model
+[19.632s] -- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/share/wpr_simulation2/models/bottles
+[19.632s] -- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/share/wpr_simulation2/models/bottles/red_bottle.model
+[19.632s] -- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/share/wpr_simulation2/models/bottles/green_bottle.model
+[19.632s] -- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/share/wpr_simulation2/models/bookshelft.model
+[19.633s] -- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/share/wpr_simulation2/models/kai_standing.model
+[19.633s] -- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/share/wpr_simulation2/models/cupboard.model
+[19.633s] -- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/share/wpr_simulation2/models/wpr1.model
+[19.633s] -- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/share/wpr_simulation2/models/man_2.model
+[19.633s] -- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/share/wpr_simulation2/models/table.model
+[19.633s] -- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/share/wpr_simulation2/models/balls
+[19.633s] -- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/share/wpr_simulation2/models/balls/blue_ball.model
+[19.633s] -- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/share/wpr_simulation2/models/balls/green_ball.model
+[19.633s] -- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/share/wpr_simulation2/models/balls/orange_ball.model
+[19.633s] -- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/share/wpr_simulation2/models/balls/red_ball.model
+[19.633s] -- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/share/wpr_simulation2/models/sofa.model
+[19.633s] -- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/share/wpr_simulation2/models/man_1.model
+[19.633s] -- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/share/wpr_simulation2/models/wpb_home.model
+[19.633s] -- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/share/wpr_simulation2/models/chair.model
+[19.633s] -- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/share/wpr_simulation2/models/wpb_home_head_up.model
+[19.633s] -- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/share/wpr_simulation2/models/woman.model
+[19.634s] -- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/share/wpr_simulation2/models/wpb_home_mani.model
+[19.634s] -- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/share/wpr_simulation2/meshes
+[19.634s] -- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/share/wpr_simulation2/meshes/bookshelft.dae
+[19.634s] -- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/share/wpr_simulation2/meshes/bed.dae
+[19.634s] -- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/share/wpr_simulation2/meshes/tea_table.dae
+[19.634s] -- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/share/wpr_simulation2/meshes/sofa.dae
+[19.634s] -- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/share/wpr_simulation2/meshes/cupboard
+[19.634s] -- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/share/wpr_simulation2/meshes/cupboard/Wood_Veneer_02.jpg
+[19.634s] -- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/share/wpr_simulation2/meshes/bottle.stl
+[19.634s] -- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/share/wpr_simulation2/meshes/tea_table
+[19.634s] -- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/share/wpr_simulation2/meshes/tea_table/Wood_Cherry_Original.jpg
+[19.634s] -- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/share/wpr_simulation2/meshes/table
+[19.634s] -- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/share/wpr_simulation2/meshes/table/Wood_Cherry_Original.jpg
+[19.634s] -- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/share/wpr_simulation2/meshes/wpr1
+[19.634s] -- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/share/wpr_simulation2/meshes/wpr1/palm.dae
+[19.634s] -- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/share/wpr_simulation2/meshes/wpr1/forearm.dae
+[19.635s] -- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/share/wpr_simulation2/meshes/wpr1/torso.dae
+[19.637s] -- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/share/wpr_simulation2/meshes/wpr1/fingertip.dae
+[19.637s] -- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/share/wpr_simulation2/meshes/wpr1/base.dae
+[19.638s] -- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/share/wpr_simulation2/meshes/wpr1/finger.dae
+[19.639s] -- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/share/wpr_simulation2/meshes/wpr1/upperarm.dae
+[19.639s] -- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/share/wpr_simulation2/meshes/chair
+[19.639s] -- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/share/wpr_simulation2/meshes/chair/Wood_Cherry_Original.jpg
+[19.639s] -- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/share/wpr_simulation2/meshes/wpb_home
+[19.639s] -- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/share/wpr_simulation2/meshes/wpb_home/forearm.dae
+[19.640s] -- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/share/wpr_simulation2/meshes/wpb_home/wpb_home_std.dae
+[19.644s] -- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/share/wpr_simulation2/meshes/wpb_home/wpb_home_mani.dae
+[19.646s] -- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/share/wpr_simulation2/meshes/man_1
+[19.646s] -- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/share/wpr_simulation2/meshes/man_1/color.png
+[19.646s] -- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/share/wpr_simulation2/meshes/man_1/man_1.dae
+[19.646s] -- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/share/wpr_simulation2/meshes/cupboard.dae
+[19.647s] -- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/share/wpr_simulation2/meshes/bookshelft
+[19.647s] -- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/share/wpr_simulation2/meshes/bookshelft/Wood_Veneer_02.jpg
+[19.647s] -- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/share/wpr_simulation2/meshes/sofa
+[19.647s] -- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/share/wpr_simulation2/meshes/sofa/Carpet_Loop_Pattern.jpg
+[19.647s] -- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/share/wpr_simulation2/meshes/bed
+[19.647s] -- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/share/wpr_simulation2/meshes/bed/Wood_Bamboo.jpg
+[19.647s] -- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/share/wpr_simulation2/meshes/bed/Carpet_Pattern_Squares_Multi.jpg
+[19.647s] -- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/share/wpr_simulation2/meshes/wpv3
+[19.647s] -- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/share/wpr_simulation2/meshes/wpv3/wpv3.dae
+[19.648s] -- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/share/wpr_simulation2/meshes/chair.dae
+[19.648s] -- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/share/wpr_simulation2/meshes/woman
+[19.648s] -- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/share/wpr_simulation2/meshes/woman/woman.dae
+[19.648s] -- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/share/wpr_simulation2/meshes/woman/color.png
+[19.648s] -- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/share/wpr_simulation2/meshes/man_2
+[19.648s] -- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/share/wpr_simulation2/meshes/man_2/color.png
+[19.648s] -- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/share/wpr_simulation2/meshes/man_2/man_2.dae
+[19.649s] -- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/share/wpr_simulation2/meshes/kai
+[19.649s] -- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/share/wpr_simulation2/meshes/kai/kai_standing.dae
+[19.650s] -- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/share/wpr_simulation2/meshes/kai/1931_LaFeiEr_D_512.png
+[19.650s] -- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/share/wpr_simulation2/meshes/table.dae
+[19.650s] -- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/share/wpr_simulation2/rviz
+[19.650s] -- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/share/wpr_simulation2/rviz/fetch.rviz
+[19.650s] -- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/share/wpr_simulation2/rviz/navi_3d.rviz
+[19.650s] -- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/share/wpr_simulation2/rviz/pointcloud.rviz
+[19.650s] -- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/share/wpr_simulation2/rviz/sensor.rviz
+[19.650s] -- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/share/wpr_simulation2/rviz/navi.rviz
+[19.650s] -- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/share/wpr_simulation2/rviz/slam.rviz
+[19.650s] -- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/share/wpr_simulation2/rviz/objects.rviz
+[19.651s] -- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/share/wpr_simulation2/src
+[19.651s] -- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/share/wpr_simulation2/src/keyboard_vel_cmd.cpp
+[19.651s] -- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/share/wpr_simulation2/src/face_detector.py
+[19.651s] -- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/share/wpr_simulation2/src/ball_random_move.cpp
+[19.651s] -- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/share/wpr_simulation2/src/wpb_home_mani_sim.cpp
+[19.651s] -- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/share/wpr_simulation2/src/objects_publisher.cpp
+[19.651s] -- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/share/wpr_simulation2/src/grab_object_sim.cpp
+[19.651s] -- Up-to-date: /home/blizzard/ros2_ws/install/wpr_simulation2/share/wpr_simulation2/msg
+[19.651s] -- Up-to-date: /home/blizzard/ros2_ws/install/wpr_simulation2/share/wpr_simulation2/msg/Object.msg
+[19.651s] -- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/share/wpr_simulation2/maps
+[19.651s] -- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/share/wpr_simulation2/maps/.gitignore
+[19.651s] -- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/lib/wpr_simulation2/face_detector.py
+[19.651s] -- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/lib/wpr_simulation2/wpb_home_mani_sim
+[19.654s] -- Set runtime path of "/home/blizzard/ros2_ws/install/wpr_simulation2/lib/wpr_simulation2/wpb_home_mani_sim" to ""
+[19.654s] -- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/lib/wpr_simulation2/keyboard_vel_cmd
+[19.655s] -- Set runtime path of "/home/blizzard/ros2_ws/install/wpr_simulation2/lib/wpr_simulation2/keyboard_vel_cmd" to ""
+[19.655s] -- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/lib/wpr_simulation2/ball_random_move
+[19.656s] -- Set runtime path of "/home/blizzard/ros2_ws/install/wpr_simulation2/lib/wpr_simulation2/ball_random_move" to ""
+[19.656s] -- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/lib/wpr_simulation2/objects_publisher
+[19.659s] -- Set runtime path of "/home/blizzard/ros2_ws/install/wpr_simulation2/lib/wpr_simulation2/objects_publisher" to ""
+[19.659s] -- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/lib/wpr_simulation2/grab_object_sim
+[19.663s] -- Set runtime path of "/home/blizzard/ros2_ws/install/wpr_simulation2/lib/wpr_simulation2/grab_object_sim" to ""
+[19.663s] -- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/lib/wpr_simulation2/3_publisher_node
+[19.663s] -- Set runtime path of "/home/blizzard/ros2_ws/install/wpr_simulation2/lib/wpr_simulation2/3_publisher_node" to ""
+[19.663s] -- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/lib/wpr_simulation2/3_subscriber_node
+[19.665s] -- Set runtime path of "/home/blizzard/ros2_ws/install/wpr_simulation2/lib/wpr_simulation2/3_subscriber_node" to ""
+[19.665s] -- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/lib/wpr_simulation2/4_velocity_command
+[19.666s] -- Set runtime path of "/home/blizzard/ros2_ws/install/wpr_simulation2/lib/wpr_simulation2/4_velocity_command" to ""
+[19.666s] -- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/lib/wpr_simulation2/5_lidar_data
+[19.669s] -- Set runtime path of "/home/blizzard/ros2_ws/install/wpr_simulation2/lib/wpr_simulation2/5_lidar_data" to ""
+[19.670s] -- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/lib/wpr_simulation2/5_lidar_behavior
+[19.672s] -- Set runtime path of "/home/blizzard/ros2_ws/install/wpr_simulation2/lib/wpr_simulation2/5_lidar_behavior" to ""
+[19.672s] -- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/lib/wpr_simulation2/6_imu_data
+[19.674s] -- Set runtime path of "/home/blizzard/ros2_ws/install/wpr_simulation2/lib/wpr_simulation2/6_imu_data" to ""
+[19.674s] -- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/lib/wpr_simulation2/6_imu_behavior
+[19.676s] -- Set runtime path of "/home/blizzard/ros2_ws/install/wpr_simulation2/lib/wpr_simulation2/6_imu_behavior" to ""
+[19.677s] -- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/lib/wpr_simulation2/8_waypoint_navigation
+[19.679s] -- Set runtime path of "/home/blizzard/ros2_ws/install/wpr_simulation2/lib/wpr_simulation2/8_waypoint_navigation" to ""
+[19.679s] -- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/lib/wpr_simulation2/9_cv_image
+[19.681s] -- Set runtime path of "/home/blizzard/ros2_ws/install/wpr_simulation2/lib/wpr_simulation2/9_cv_image" to ""
+[19.681s] -- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/lib/wpr_simulation2/9_cv_hsv
+[19.684s] -- Set runtime path of "/home/blizzard/ros2_ws/install/wpr_simulation2/lib/wpr_simulation2/9_cv_hsv" to ""
+[19.685s] -- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/lib/wpr_simulation2/9_cv_follow
+[19.686s] -- Set runtime path of "/home/blizzard/ros2_ws/install/wpr_simulation2/lib/wpr_simulation2/9_cv_follow" to ""
+[19.686s] -- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/lib/wpr_simulation2/9_cv_face_detect
+[19.690s] -- Set runtime path of "/home/blizzard/ros2_ws/install/wpr_simulation2/lib/wpr_simulation2/9_cv_face_detect" to ""
+[19.690s] -- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/lib/wpr_simulation2/10_pc_data
+[19.692s] -- Set runtime path of "/home/blizzard/ros2_ws/install/wpr_simulation2/lib/wpr_simulation2/10_pc_data" to ""
+[19.692s] -- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/lib/wpr_simulation2/10_pc_objects
+[19.695s] -- Set runtime path of "/home/blizzard/ros2_ws/install/wpr_simulation2/lib/wpr_simulation2/10_pc_objects" to ""
+[19.695s] -- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/lib/wpr_simulation2/11_mani_ctrl
+[19.696s] -- Set runtime path of "/home/blizzard/ros2_ws/install/wpr_simulation2/lib/wpr_simulation2/11_mani_ctrl" to ""
+[19.696s] -- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/lib/wpr_simulation2/11_grab_object
+[19.700s] -- Set runtime path of "/home/blizzard/ros2_ws/install/wpr_simulation2/lib/wpr_simulation2/11_grab_object" to ""
+[19.700s] -- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/lib/wpr_simulation2/12_fetch
+[19.702s] -- Set runtime path of "/home/blizzard/ros2_ws/install/wpr_simulation2/lib/wpr_simulation2/12_fetch" to ""
+[19.702s] -- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/lib/wpr_simulation2/demo_nav2_client
+[19.702s] -- Set runtime path of "/home/blizzard/ros2_ws/install/wpr_simulation2/lib/wpr_simulation2/demo_nav2_client" to ""
+[19.702s] -- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/share/ament_index/resource_index/package_run_dependencies/wpr_simulation2
+[19.702s] -- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/share/ament_index/resource_index/parent_prefix_path/wpr_simulation2
+[19.703s] -- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/share/wpr_simulation2/environment/ament_prefix_path.sh
+[19.703s] -- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/share/wpr_simulation2/environment/ament_prefix_path.dsv
+[19.703s] -- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/share/wpr_simulation2/environment/path.sh
+[19.703s] -- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/share/wpr_simulation2/environment/path.dsv
+[19.703s] -- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/share/wpr_simulation2/local_setup.bash
+[19.703s] -- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/share/wpr_simulation2/local_setup.sh
+[19.703s] -- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/share/wpr_simulation2/local_setup.zsh
+[19.703s] -- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/share/wpr_simulation2/local_setup.dsv
+[19.703s] -- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/share/wpr_simulation2/package.dsv
+[19.703s] -- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/share/ament_index/resource_index/packages/wpr_simulation2
+[19.704s] -- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/share/wpr_simulation2/cmake/export_wpr_simulation2__rosidl_generator_cExport.cmake
+[19.704s] -- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/share/wpr_simulation2/cmake/export_wpr_simulation2__rosidl_generator_cExport-noconfig.cmake
+[19.704s] -- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/share/wpr_simulation2/cmake/export_wpr_simulation2__rosidl_typesupport_fastrtps_cExport.cmake
+[19.704s] -- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/share/wpr_simulation2/cmake/export_wpr_simulation2__rosidl_typesupport_fastrtps_cExport-noconfig.cmake
+[19.704s] -- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/share/wpr_simulation2/cmake/export_wpr_simulation2__rosidl_generator_cppExport.cmake
+[19.704s] -- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/share/wpr_simulation2/cmake/export_wpr_simulation2__rosidl_typesupport_fastrtps_cppExport.cmake
+[19.704s] -- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/share/wpr_simulation2/cmake/export_wpr_simulation2__rosidl_typesupport_fastrtps_cppExport-noconfig.cmake
+[19.704s] -- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/share/wpr_simulation2/cmake/wpr_simulation2__rosidl_typesupport_introspection_cExport.cmake
+[19.704s] -- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/share/wpr_simulation2/cmake/wpr_simulation2__rosidl_typesupport_introspection_cExport-noconfig.cmake
+[19.705s] -- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/share/wpr_simulation2/cmake/wpr_simulation2__rosidl_typesupport_cExport.cmake
+[19.705s] -- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/share/wpr_simulation2/cmake/wpr_simulation2__rosidl_typesupport_cExport-noconfig.cmake
+[19.705s] -- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/share/wpr_simulation2/cmake/wpr_simulation2__rosidl_typesupport_introspection_cppExport.cmake
+[19.705s] -- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/share/wpr_simulation2/cmake/wpr_simulation2__rosidl_typesupport_introspection_cppExport-noconfig.cmake
+[19.705s] -- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/share/wpr_simulation2/cmake/wpr_simulation2__rosidl_typesupport_cppExport.cmake
+[19.705s] -- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/share/wpr_simulation2/cmake/wpr_simulation2__rosidl_typesupport_cppExport-noconfig.cmake
+[19.705s] -- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/share/wpr_simulation2/cmake/export_wpr_simulation2__rosidl_generator_pyExport.cmake
+[19.705s] -- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/share/wpr_simulation2/cmake/export_wpr_simulation2__rosidl_generator_pyExport-noconfig.cmake
+[19.705s] -- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/share/wpr_simulation2/cmake/rosidl_cmake-extras.cmake
+[19.706s] -- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/share/wpr_simulation2/cmake/ament_cmake_export_dependencies-extras.cmake
+[19.706s] -- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/share/wpr_simulation2/cmake/ament_cmake_export_include_directories-extras.cmake
+[19.706s] -- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/share/wpr_simulation2/cmake/ament_cmake_export_libraries-extras.cmake
+[19.706s] -- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/share/wpr_simulation2/cmake/ament_cmake_export_targets-extras.cmake
+[19.706s] -- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/share/wpr_simulation2/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake
+[19.706s] -- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/share/wpr_simulation2/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake
+[19.706s] -- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/share/wpr_simulation2/cmake/wpr_simulation2Config.cmake
+[19.706s] -- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/share/wpr_simulation2/cmake/wpr_simulation2Config-version.cmake
+[19.706s] -- Installing: /home/blizzard/ros2_ws/install/wpr_simulation2/share/wpr_simulation2/package.xml
+[19.709s] Invoked command in '/home/blizzard/ros2_ws/build/wpr_simulation2' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/blizzard/ros2_ws/build/wpr_simulation2

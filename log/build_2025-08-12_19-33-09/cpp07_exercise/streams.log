@@ -1,0 +1,28 @@
+[0.017s] Invoking command in '/home/blizzard/ros2_ws/build/cpp07_exercise': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/blizzard/ros2_ws/install/pkg02_hello_py:/opt/ros/humble /usr/bin/cmake --build /home/blizzard/ros2_ws/build/cpp07_exercise -- -j8 -l8
+[0.074s] [35m[1mConsolidate compiler generated dependencies of target exer01_pub_sub[0m
+[0.101s] [ 50%] [32mBuilding CXX object CMakeFiles/exer01_pub_sub.dir/src/exer01_pub_sub.cpp.o[0m
+[4.544s] [100%] [32m[1mLinking CXX executable exer01_pub_sub[0m
+[4.724s] [100%] Built target exer01_pub_sub
+[4.740s] Invoked command in '/home/blizzard/ros2_ws/build/cpp07_exercise' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/blizzard/ros2_ws/install/pkg02_hello_py:/opt/ros/humble /usr/bin/cmake --build /home/blizzard/ros2_ws/build/cpp07_exercise -- -j8 -l8
+[4.753s] Invoking command in '/home/blizzard/ros2_ws/build/cpp07_exercise': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/blizzard/ros2_ws/install/pkg02_hello_py:/opt/ros/humble /usr/bin/cmake --install /home/blizzard/ros2_ws/build/cpp07_exercise
+[4.765s] -- Install configuration: ""
+[4.765s] -- Installing: /home/blizzard/ros2_ws/install/cpp07_exercise/lib/cpp07_exercise/exer01_pub_sub
+[4.766s] -- Set runtime path of "/home/blizzard/ros2_ws/install/cpp07_exercise/lib/cpp07_exercise/exer01_pub_sub" to ""
+[4.766s] -- Installing: /home/blizzard/ros2_ws/install/cpp07_exercise/share/&{PROJECT_NAME}/launch
+[4.766s] -- Installing: /home/blizzard/ros2_ws/install/cpp07_exercise/share/&{PROJECT_NAME}/launch/exer01_pub_sub_launch.py
+[4.766s] -- Installing: /home/blizzard/ros2_ws/install/cpp07_exercise/share/ament_index/resource_index/package_run_dependencies/cpp07_exercise
+[4.767s] -- Installing: /home/blizzard/ros2_ws/install/cpp07_exercise/share/ament_index/resource_index/parent_prefix_path/cpp07_exercise
+[4.767s] -- Installing: /home/blizzard/ros2_ws/install/cpp07_exercise/share/cpp07_exercise/environment/ament_prefix_path.sh
+[4.767s] -- Installing: /home/blizzard/ros2_ws/install/cpp07_exercise/share/cpp07_exercise/environment/ament_prefix_path.dsv
+[4.767s] -- Installing: /home/blizzard/ros2_ws/install/cpp07_exercise/share/cpp07_exercise/environment/path.sh
+[4.768s] -- Installing: /home/blizzard/ros2_ws/install/cpp07_exercise/share/cpp07_exercise/environment/path.dsv
+[4.768s] -- Installing: /home/blizzard/ros2_ws/install/cpp07_exercise/share/cpp07_exercise/local_setup.bash
+[4.768s] -- Installing: /home/blizzard/ros2_ws/install/cpp07_exercise/share/cpp07_exercise/local_setup.sh
+[4.768s] -- Installing: /home/blizzard/ros2_ws/install/cpp07_exercise/share/cpp07_exercise/local_setup.zsh
+[4.768s] -- Installing: /home/blizzard/ros2_ws/install/cpp07_exercise/share/cpp07_exercise/local_setup.dsv
+[4.769s] -- Installing: /home/blizzard/ros2_ws/install/cpp07_exercise/share/cpp07_exercise/package.dsv
+[4.769s] -- Installing: /home/blizzard/ros2_ws/install/cpp07_exercise/share/ament_index/resource_index/packages/cpp07_exercise
+[4.769s] -- Installing: /home/blizzard/ros2_ws/install/cpp07_exercise/share/cpp07_exercise/cmake/cpp07_exerciseConfig.cmake
+[4.769s] -- Installing: /home/blizzard/ros2_ws/install/cpp07_exercise/share/cpp07_exercise/cmake/cpp07_exerciseConfig-version.cmake
+[4.770s] -- Installing: /home/blizzard/ros2_ws/install/cpp07_exercise/share/cpp07_exercise/package.xml
+[4.773s] Invoked command in '/home/blizzard/ros2_ws/build/cpp07_exercise' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/blizzard/ros2_ws/install/pkg02_hello_py:/opt/ros/humble /usr/bin/cmake --install /home/blizzard/ros2_ws/build/cpp07_exercise

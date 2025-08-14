@@ -1,0 +1,26 @@
+[35m[1mConsolidate compiler generated dependencies of target radar_node[0m
+[35m[1mConsolidate compiler generated dependencies of target radar_behavior[0m
+[ 50%] Built target radar_node
+[ 75%] [32mBuilding CXX object CMakeFiles/radar_behavior.dir/src/radar_behavior.cpp.o[0m
+[100%] [32m[1mLinking CXX executable radar_behavior[0m
+[100%] Built target radar_behavior
+-- Install configuration: ""
+-- Up-to-date: /home/blizzard/ros2_ws/install/radar_pkg/share/ament_index/resource_index/package_run_dependencies/radar_pkg
+-- Installing: /home/blizzard/ros2_ws/install/radar_pkg/share/ament_index/resource_index/parent_prefix_path/radar_pkg
+-- Up-to-date: /home/blizzard/ros2_ws/install/radar_pkg/share/radar_pkg/environment/ament_prefix_path.sh
+-- Installing: /home/blizzard/ros2_ws/install/radar_pkg/share/radar_pkg/environment/ament_prefix_path.dsv
+-- Up-to-date: /home/blizzard/ros2_ws/install/radar_pkg/share/radar_pkg/environment/path.sh
+-- Installing: /home/blizzard/ros2_ws/install/radar_pkg/share/radar_pkg/environment/path.dsv
+-- Up-to-date: /home/blizzard/ros2_ws/install/radar_pkg/share/radar_pkg/local_setup.bash
+-- Up-to-date: /home/blizzard/ros2_ws/install/radar_pkg/share/radar_pkg/local_setup.sh
+-- Up-to-date: /home/blizzard/ros2_ws/install/radar_pkg/share/radar_pkg/local_setup.zsh
+-- Installing: /home/blizzard/ros2_ws/install/radar_pkg/share/radar_pkg/local_setup.dsv
+-- Installing: /home/blizzard/ros2_ws/install/radar_pkg/share/radar_pkg/package.dsv
+-- Up-to-date: /home/blizzard/ros2_ws/install/radar_pkg/share/ament_index/resource_index/packages/radar_pkg
+-- Up-to-date: /home/blizzard/ros2_ws/install/radar_pkg/share/radar_pkg/cmake/radar_pkgConfig.cmake
+-- Up-to-date: /home/blizzard/ros2_ws/install/radar_pkg/share/radar_pkg/cmake/radar_pkgConfig-version.cmake
+-- Up-to-date: /home/blizzard/ros2_ws/install/radar_pkg/share/radar_pkg/package.xml
+-- Installing: /home/blizzard/ros2_ws/install/radar_pkg/lib/radar_pkg/radar_node
+-- Set runtime path of "/home/blizzard/ros2_ws/install/radar_pkg/lib/radar_pkg/radar_node" to ""
+-- Installing: /home/blizzard/ros2_ws/install/radar_pkg/lib/radar_pkg/radar_behavior
+-- Set runtime path of "/home/blizzard/ros2_ws/install/radar_pkg/lib/radar_pkg/radar_behavior" to ""

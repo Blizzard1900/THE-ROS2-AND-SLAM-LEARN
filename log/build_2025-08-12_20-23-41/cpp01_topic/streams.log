@@ -1,0 +1,70 @@
+[0.018s] Invoking command in '/home/blizzard/ros2_ws/build/cpp01_topic': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/blizzard/ros2_ws/install/pkg02_hello_py:/opt/ros/humble LD_LIBRARY_PATH=/home/blizzard/ros2_ws/install/base_interfaces_demo/lib:/home/blizzard/ros2_ws/install/wpr_simulation2/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins /usr/bin/cmake /home/blizzard/ros2_ws/src/cpp01_topic -DCMAKE_INSTALL_PREFIX=/home/blizzard/ros2_ws/install/cpp01_topic
+[0.035s] -- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.230s] -- Found rclcpp: 16.0.14 (/opt/ros/humble/share/rclcpp/cmake)
+[0.275s] -- Found rosidl_generator_c: 3.1.7 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[0.279s] -- Found rosidl_adapter: 3.1.7 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[0.288s] -- Found rosidl_generator_cpp: 3.1.7 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[0.303s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.322s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.372s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[0.374s] -- Found rmw_fastrtps_cpp: 6.2.8 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+[0.532s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[0.608s] -- Found base_interfaces_demo: 0.0.0 (/home/blizzard/ros2_ws/install/base_interfaces_demo/share/base_interfaces_demo/cmake)
+[0.626s] -- Found ament_lint_auto: 0.12.14 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[0.728s] -- Added test 'cppcheck' to perform static code analysis on C / C++ code
+[0.728s] -- Configured cppcheck include dirs: 
+[0.728s] -- Configured cppcheck exclude dirs and/or files: 
+[0.729s] -- Added test 'lint_cmake' to check CMake code style
+[0.730s] -- Added test 'uncrustify' to check C / C++ code style
+[0.730s] -- Configured uncrustify additional arguments: 
+[0.730s] -- Added test 'xmllint' to check XML markup files
+[0.732s] -- Configuring done
+[0.748s] -- Generating done
+[0.756s] -- Build files have been written to: /home/blizzard/ros2_ws/build/cpp01_topic
+[0.766s] Invoked command in '/home/blizzard/ros2_ws/build/cpp01_topic' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/blizzard/ros2_ws/install/pkg02_hello_py:/opt/ros/humble LD_LIBRARY_PATH=/home/blizzard/ros2_ws/install/base_interfaces_demo/lib:/home/blizzard/ros2_ws/install/wpr_simulation2/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins /usr/bin/cmake /home/blizzard/ros2_ws/src/cpp01_topic -DCMAKE_INSTALL_PREFIX=/home/blizzard/ros2_ws/install/cpp01_topic
+[0.769s] Invoking command in '/home/blizzard/ros2_ws/build/cpp01_topic': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/blizzard/ros2_ws/install/pkg02_hello_py:/opt/ros/humble LD_LIBRARY_PATH=/home/blizzard/ros2_ws/install/base_interfaces_demo/lib:/home/blizzard/ros2_ws/install/wpr_simulation2/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins /usr/bin/cmake --build /home/blizzard/ros2_ws/build/cpp01_topic -- -j8 -l8
+[0.831s] [ 50%] [32mBuilding CXX object CMakeFiles/demo01_talker_stu.dir/src/demo01_talker_stu.cpp.o[0m
+[0.831s] [ 50%] [32mBuilding CXX object CMakeFiles/demo04_listener_stu.dir/src/demo04_listener_stu.cpp.o[0m
+[4.308s] [01m[K/home/blizzard/ros2_ws/src/cpp01_topic/src/demo01_talker_stu.cpp:[m[K In member function ‘[01m[Kvoid MinimalPublisher::timer_callback()[m[K’:
+[4.308s] [01m[K/home/blizzard/ros2_ws/src/cpp01_topic/src/demo01_talker_stu.cpp:31:11:[m[K [01;31m[Kerror: [m[K‘[01m[Kstruct base_interfaces_demo::msg::Student_<std::allocator<void> >[m[K’ has no member named ‘[01m[Kheight[m[K’; did you mean ‘[01m[Kheigh[m[K’?
+[4.309s]    31 |       stu.[01;31m[Kheight[m[K = 1.65;
+[4.309s]       |           [01;31m[K^~~~~~[m[K
+[4.309s]       |           [32m[Kheigh[m[K
+[4.311s] In file included from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/logging.hpp:24[m[K,
+[4.311s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/client.hpp:40[m[K,
+[4.311s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/callback_group.hpp:24[m[K,
+[4.311s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/any_executable.hpp:20[m[K,
+[4.311s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategy.hpp:25[m[K,
+[4.311s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategies.hpp:18[m[K,
+[4.312s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executor_options.hpp:20[m[K,
+[4.312s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executor.hpp:37[m[K,
+[4.312s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors/multi_threaded_executor.hpp:25[m[K,
+[4.312s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:21[m[K,
+[4.312s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp:155[m[K,
+[4.312s]                  from [01m[K/home/blizzard/ros2_ws/src/cpp01_topic/src/demo01_talker_stu.cpp:6[m[K:
+[4.312s] [01m[K/home/blizzard/ros2_ws/src/cpp01_topic/src/demo01_talker_stu.cpp:32:107:[m[K [01;31m[Kerror: [m[K‘[01m[Kstruct base_interfaces_demo::msg::Student_<std::allocator<void> >[m[K’ has no member named ‘[01m[Kheight[m[K’; did you mean ‘[01m[Kheigh[m[K’?
+[4.313s]    32 |       RCLCPP_INFO(this->get_logger(), "学生信息:name=%s,age=%d,height=%.2f", stu.name.c_str(),stu.age,stu.[01;31m[Kheight[m[K);
+[4.313s]       |                                                                                                           [01;31m[K^~~~~~[m[K
+[4.531s] In file included from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/logging.hpp:24[m[K,
+[4.531s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/client.hpp:40[m[K,
+[4.532s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/callback_group.hpp:24[m[K,
+[4.532s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/any_executable.hpp:20[m[K,
+[4.532s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategy.hpp:25[m[K,
+[4.532s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategies.hpp:18[m[K,
+[4.532s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executor_options.hpp:20[m[K,
+[4.532s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executor.hpp:37[m[K,
+[4.533s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors/multi_threaded_executor.hpp:25[m[K,
+[4.533s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:21[m[K,
+[4.533s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp:155[m[K,
+[4.533s]                  from [01m[K/home/blizzard/ros2_ws/src/cpp01_topic/src/demo04_listener_stu.cpp:6[m[K:
+[4.533s] [01m[K/home/blizzard/ros2_ws/src/cpp01_topic/src/demo04_listener_stu.cpp:[m[K In member function ‘[01m[Kvoid MinimalSubscriber::topic_callback(const Student&) const[m[K’:
+[4.533s] [01m[K/home/blizzard/ros2_ws/src/cpp01_topic/src/demo04_listener_stu.cpp:26:115:[m[K [01;31m[Kerror: [m[K‘[01m[Kconst Student[m[K’ {aka ‘[01m[Kconst struct base_interfaces_demo::msg::Student_<std::allocator<void> >[m[K’} has no member named ‘[01m[Kheight[m[K’; did you mean ‘[01m[Kheigh[m[K’?
+[4.534s]    26 |       RCLCPP_INFO(this->get_logger(), "订阅的学生消息：name=%s,age=%d,height=%.2f", msg.name.c_str(),msg.age, msg.[01;31m[Kheight[m[K);
+[4.534s]       |                                                                                                                   [01;31m[K^~~~~~[m[K
+[5.599s] gmake[2]: *** [CMakeFiles/demo01_talker_stu.dir/build.make:76: CMakeFiles/demo01_talker_stu.dir/src/demo01_talker_stu.cpp.o] Error 1
+[5.599s] gmake[1]: *** [CMakeFiles/Makefile2:139: CMakeFiles/demo01_talker_stu.dir/all] Error 2
+[5.599s] gmake[1]: *** Waiting for unfinished jobs....
+[8.134s] gmake[2]: *** [CMakeFiles/demo04_listener_stu.dir/build.make:76: CMakeFiles/demo04_listener_stu.dir/src/demo04_listener_stu.cpp.o] Error 1
+[8.134s] gmake[1]: *** [CMakeFiles/Makefile2:165: CMakeFiles/demo04_listener_stu.dir/all] Error 2
+[8.134s] gmake: *** [Makefile:146: all] Error 2
+[8.137s] Invoked command in '/home/blizzard/ros2_ws/build/cpp01_topic' returned '2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/blizzard/ros2_ws/install/pkg02_hello_py:/opt/ros/humble LD_LIBRARY_PATH=/home/blizzard/ros2_ws/install/base_interfaces_demo/lib:/home/blizzard/ros2_ws/install/wpr_simulation2/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins /usr/bin/cmake --build /home/blizzard/ros2_ws/build/cpp01_topic -- -j8 -l8

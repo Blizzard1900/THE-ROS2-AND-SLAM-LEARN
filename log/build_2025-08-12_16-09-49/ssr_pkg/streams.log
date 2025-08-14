@@ -1,0 +1,27 @@
+[0.049s] Invoking command in '/home/blizzard/ros2_ws/build/ssr_pkg': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/blizzard/ros2_ws/build/ssr_pkg -- -j8 -l8
+[0.178s] [ 50%] Built target chao_node
+[0.201s] [100%] Built target yao_node
+[0.344s] Invoked command in '/home/blizzard/ros2_ws/build/ssr_pkg' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/blizzard/ros2_ws/build/ssr_pkg -- -j8 -l8
+[0.347s] Invoking command in '/home/blizzard/ros2_ws/build/ssr_pkg': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/blizzard/ros2_ws/build/ssr_pkg
+[0.366s] -- Install configuration: ""
+[0.369s] -- Execute custom install script
+[0.369s] -- Up-to-date symlink: /home/blizzard/ros2_ws/install/ssr_pkg/lib/ssr_pkg/chao_node
+[0.373s] -- Up-to-date symlink: /home/blizzard/ros2_ws/install/ssr_pkg/lib/ssr_pkg/yao_node
+[0.378s] -- Up-to-date symlink: /home/blizzard/ros2_ws/install/ssr_pkg/lib/ssr_pkg/chao_node.py
+[0.378s] -- Up-to-date symlink: /home/blizzard/ros2_ws/install/ssr_pkg/lib/ssr_pkg/yao_node.py
+[0.378s] -- Up-to-date symlink: /home/blizzard/ros2_ws/install/ssr_pkg/share/ament_index/resource_index/package_run_dependencies/ssr_pkg
+[0.378s] -- Up-to-date symlink: /home/blizzard/ros2_ws/install/ssr_pkg/share/ament_index/resource_index/parent_prefix_path/ssr_pkg
+[0.378s] -- Up-to-date symlink: /home/blizzard/ros2_ws/install/ssr_pkg/share/ssr_pkg/environment/ament_prefix_path.sh
+[0.379s] -- Up-to-date symlink: /home/blizzard/ros2_ws/install/ssr_pkg/share/ssr_pkg/environment/ament_prefix_path.dsv
+[0.379s] -- Up-to-date symlink: /home/blizzard/ros2_ws/install/ssr_pkg/share/ssr_pkg/environment/path.sh
+[0.379s] -- Up-to-date symlink: /home/blizzard/ros2_ws/install/ssr_pkg/share/ssr_pkg/environment/path.dsv
+[0.379s] -- Up-to-date symlink: /home/blizzard/ros2_ws/install/ssr_pkg/share/ssr_pkg/local_setup.bash
+[0.379s] -- Up-to-date symlink: /home/blizzard/ros2_ws/install/ssr_pkg/share/ssr_pkg/local_setup.sh
+[0.380s] -- Up-to-date symlink: /home/blizzard/ros2_ws/install/ssr_pkg/share/ssr_pkg/local_setup.zsh
+[0.380s] -- Up-to-date symlink: /home/blizzard/ros2_ws/install/ssr_pkg/share/ssr_pkg/local_setup.dsv
+[0.380s] -- Symlinking: /home/blizzard/ros2_ws/install/ssr_pkg/share/ssr_pkg/package.dsv
+[0.421s] -- Up-to-date symlink: /home/blizzard/ros2_ws/install/ssr_pkg/share/ament_index/resource_index/packages/ssr_pkg
+[0.422s] -- Up-to-date symlink: /home/blizzard/ros2_ws/install/ssr_pkg/share/ssr_pkg/cmake/ssr_pkgConfig.cmake
+[0.422s] -- Up-to-date symlink: /home/blizzard/ros2_ws/install/ssr_pkg/share/ssr_pkg/cmake/ssr_pkgConfig-version.cmake
+[0.422s] -- Up-to-date symlink: /home/blizzard/ros2_ws/install/ssr_pkg/share/ssr_pkg/package.xml
+[0.470s] Invoked command in '/home/blizzard/ros2_ws/build/ssr_pkg' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/blizzard/ros2_ws/build/ssr_pkg

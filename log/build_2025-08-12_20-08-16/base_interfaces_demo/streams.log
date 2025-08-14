@@ -1,0 +1,214 @@
+[0.016s] Invoking command in '/home/blizzard/ros2_ws/build/base_interfaces_demo': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/blizzard/ros2_ws/install/pkg02_hello_py:/opt/ros/humble /usr/bin/cmake /home/blizzard/ros2_ws/src/base_interfaces_demo -DCMAKE_INSTALL_PREFIX=/home/blizzard/ros2_ws/install/base_interfaces_demo
+[0.033s] -- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.231s] -- Found rosidl_default_generators: 1.2.0 (/opt/ros/humble/share/rosidl_default_generators/cmake)
+[0.234s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.238s] -- Found rosidl_adapter: 3.1.7 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[0.285s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.684s] -- Found ament_cmake_ros: 0.10.0 (/opt/ros/humble/share/ament_cmake_ros/cmake)
+[0.957s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[1.302s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[1.336s] -- Found PythonInterp: /usr/bin/python3 (found suitable version "3.10.12", minimum required is "3.6") 
+[1.339s] -- Found python_cmake_module: 0.10.0 (/opt/ros/humble/share/python_cmake_module/cmake)
+[1.379s] -- Found PythonLibs: /usr/lib/x86_64-linux-gnu/libpython3.10.so (found suitable version "3.10.12", minimum required is "3.5") 
+[1.380s] -- Using PYTHON_EXECUTABLE: /usr/bin/python3
+[1.380s] -- Using PYTHON_INCLUDE_DIRS: /usr/include/python3.10
+[1.380s] -- Using PYTHON_LIBRARIES: /usr/lib/x86_64-linux-gnu/libpython3.10.so
+[1.411s] -- Found PythonExtra: .so  
+[1.462s] -- Found ament_lint_auto: 0.12.14 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[1.497s] -- Added test 'lint_cmake' to check CMake code style
+[1.499s] -- Added test 'xmllint' to check XML markup files
+[1.502s] -- Configuring done
+[1.539s] -- Generating done
+[1.553s] -- Build files have been written to: /home/blizzard/ros2_ws/build/base_interfaces_demo
+[1.562s] Invoked command in '/home/blizzard/ros2_ws/build/base_interfaces_demo' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/blizzard/ros2_ws/install/pkg02_hello_py:/opt/ros/humble /usr/bin/cmake /home/blizzard/ros2_ws/src/base_interfaces_demo -DCMAKE_INSTALL_PREFIX=/home/blizzard/ros2_ws/install/base_interfaces_demo
+[1.565s] Invoking command in '/home/blizzard/ros2_ws/build/base_interfaces_demo': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/blizzard/ros2_ws/install/pkg02_hello_py:/opt/ros/humble /usr/bin/cmake --build /home/blizzard/ros2_ws/build/base_interfaces_demo -- -j8 -l8
+[1.616s] [  3%] [34m[1mGenerating C code for ROS interfaces[0m
+[1.629s] [  6%] [34m[1mGenerating C++ code for ROS interfaces[0m
+[1.641s] [  6%] Built target ament_cmake_python_copy_base_interfaces_demo
+[2.073s] [  6%] Built target base_interfaces_demo__cpp
+[2.081s] [  9%] [32mBuilding C object CMakeFiles/base_interfaces_demo__rosidl_generator_c.dir/rosidl_generator_c/base_interfaces_demo/msg/detail/student__functions.c.o[0m
+[2.088s] [ 12%] [34m[1mGenerating C++ introspection for ROS interfaces[0m
+[2.090s] [ 19%] [34m[1mGenerating C++ type support for eProsima Fast-RTPS[0m
+[2.091s] [ 19%] [34m[1mGenerating C++ type support dispatch for ROS interfaces[0m
+[2.125s] running egg_info
+[2.126s] creating base_interfaces_demo.egg-info
+[2.127s] writing base_interfaces_demo.egg-info/PKG-INFO
+[2.127s] writing dependency_links to base_interfaces_demo.egg-info/dependency_links.txt
+[2.127s] writing top-level names to base_interfaces_demo.egg-info/top_level.txt
+[2.128s] writing manifest file 'base_interfaces_demo.egg-info/SOURCES.txt'
+[2.134s] reading manifest file 'base_interfaces_demo.egg-info/SOURCES.txt'
+[2.135s] writing manifest file 'base_interfaces_demo.egg-info/SOURCES.txt'
+[2.187s] [ 19%] Built target ament_cmake_python_build_base_interfaces_demo_egg
+[2.190s] [ 22%] [32m[1mLinking C shared library libbase_interfaces_demo__rosidl_generator_c.so[0m
+[2.241s] [ 22%] Built target base_interfaces_demo__rosidl_generator_c
+[2.261s] [ 29%] [34m[1mGenerating C introspection for ROS interfaces[0m
+[2.261s] [ 29%] [34m[1mGenerating C type support for eProsima Fast-RTPS[0m
+[2.263s] [ 32%] [34m[1mGenerating C type support dispatch for ROS interfaces[0m
+[2.502s] [ 35%] [32mBuilding CXX object CMakeFiles/base_interfaces_demo__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/base_interfaces_demo/msg/student__type_support.cpp.o[0m
+[2.637s] [ 38%] [32mBuilding CXX object CMakeFiles/base_interfaces_demo__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/base_interfaces_demo/msg/detail/student__type_support.cpp.o[0m
+[2.639s] [ 41%] [32mBuilding CXX object CMakeFiles/base_interfaces_demo__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/base_interfaces_demo/msg/detail/dds_fastrtps/student__type_support.cpp.o[0m
+[2.769s] [ 45%] [32mBuilding CXX object CMakeFiles/base_interfaces_demo__rosidl_typesupport_c.dir/rosidl_typesupport_c/base_interfaces_demo/msg/student__type_support.cpp.o[0m
+[2.790s] [ 48%] [32mBuilding C object CMakeFiles/base_interfaces_demo__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/base_interfaces_demo/msg/detail/student__type_support.c.o[0m
+[2.828s] [ 51%] [32m[1mLinking CXX shared library libbase_interfaces_demo__rosidl_typesupport_c.so[0m
+[2.849s] [ 54%] [32mBuilding CXX object CMakeFiles/base_interfaces_demo__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/base_interfaces_demo/msg/detail/student__type_support_c.cpp.o[0m
+[2.866s] [ 58%] [32m[1mLinking C shared library libbase_interfaces_demo__rosidl_typesupport_introspection_c.so[0m
+[2.915s] [ 58%] Built target base_interfaces_demo__rosidl_typesupport_c
+[2.921s] [ 58%] Built target base_interfaces_demo__rosidl_typesupport_introspection_c
+[3.001s] [ 61%] [32m[1mLinking CXX shared library libbase_interfaces_demo__rosidl_typesupport_cpp.so[0m
+[3.067s] [ 61%] Built target base_interfaces_demo__rosidl_typesupport_cpp
+[3.301s] [ 64%] [32m[1mLinking CXX shared library libbase_interfaces_demo__rosidl_typesupport_introspection_cpp.so[0m
+[3.362s] [ 67%] [32m[1mLinking CXX shared library libbase_interfaces_demo__rosidl_typesupport_fastrtps_cpp.so[0m
+[3.400s] [ 67%] Built target base_interfaces_demo__rosidl_typesupport_introspection_cpp
+[3.436s] [ 70%] [32m[1mLinking CXX shared library libbase_interfaces_demo__rosidl_typesupport_fastrtps_c.so[0m
+[3.474s] [ 70%] Built target base_interfaces_demo__rosidl_typesupport_fastrtps_cpp
+[3.541s] [ 70%] Built target base_interfaces_demo__rosidl_typesupport_fastrtps_c
+[3.568s] [ 70%] Built target base_interfaces_demo
+[3.595s] [ 74%] [34m[1mGenerating Python code for ROS interfaces[0m
+[4.160s] [ 74%] Built target base_interfaces_demo__py
+[4.187s] [ 77%] [32mBuilding C object CMakeFiles/base_interfaces_demo__rosidl_generator_py.dir/rosidl_generator_py/base_interfaces_demo/msg/_student_s.c.o[0m
+[4.356s] [ 80%] [32m[1mLinking C shared library rosidl_generator_py/base_interfaces_demo/libbase_interfaces_demo__rosidl_generator_py.so[0m
+[4.410s] [ 80%] Built target base_interfaces_demo__rosidl_generator_py
+[4.438s] [ 87%] [32mBuilding C object CMakeFiles/base_interfaces_demo__rosidl_typesupport_fastrtps_c__pyext.dir/rosidl_generator_py/base_interfaces_demo/_base_interfaces_demo_s.ep.rosidl_typesupport_fastrtps_c.c.o[0m
+[4.438s] [ 90%] [32mBuilding C object CMakeFiles/base_interfaces_demo__rosidl_typesupport_introspection_c__pyext.dir/rosidl_generator_py/base_interfaces_demo/_base_interfaces_demo_s.ep.rosidl_typesupport_introspection_c.c.o[0m
+[4.438s] [ 90%] [32mBuilding C object CMakeFiles/base_interfaces_demo__rosidl_typesupport_c__pyext.dir/rosidl_generator_py/base_interfaces_demo/_base_interfaces_demo_s.ep.rosidl_typesupport_c.c.o[0m
+[4.569s] [ 93%] [32m[1mLinking C shared library rosidl_generator_py/base_interfaces_demo/base_interfaces_demo_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so[0m
+[4.569s] [ 96%] [32m[1mLinking C shared library rosidl_generator_py/base_interfaces_demo/base_interfaces_demo_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so[0m
+[4.573s] [100%] [32m[1mLinking C shared library rosidl_generator_py/base_interfaces_demo/base_interfaces_demo_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so[0m
+[4.615s] [100%] Built target base_interfaces_demo__rosidl_typesupport_c__pyext
+[4.615s] [100%] Built target base_interfaces_demo__rosidl_typesupport_introspection_c__pyext
+[4.619s] [100%] Built target base_interfaces_demo__rosidl_typesupport_fastrtps_c__pyext
+[4.634s] Invoked command in '/home/blizzard/ros2_ws/build/base_interfaces_demo' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/blizzard/ros2_ws/install/pkg02_hello_py:/opt/ros/humble /usr/bin/cmake --build /home/blizzard/ros2_ws/build/base_interfaces_demo -- -j8 -l8
+[4.651s] Invoking command in '/home/blizzard/ros2_ws/build/base_interfaces_demo': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/blizzard/ros2_ws/install/pkg02_hello_py:/opt/ros/humble /usr/bin/cmake --install /home/blizzard/ros2_ws/build/base_interfaces_demo
+[4.661s] -- Install configuration: ""
+[4.662s] -- Installing: /home/blizzard/ros2_ws/install/base_interfaces_demo/share/ament_index/resource_index/rosidl_interfaces/base_interfaces_demo
+[4.662s] -- Installing: /home/blizzard/ros2_ws/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo
+[4.662s] -- Installing: /home/blizzard/ros2_ws/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo/msg
+[4.662s] -- Installing: /home/blizzard/ros2_ws/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo/msg/student.h
+[4.662s] -- Installing: /home/blizzard/ros2_ws/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo/msg/detail
+[4.663s] -- Installing: /home/blizzard/ros2_ws/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo/msg/detail/student__type_support.h
+[4.663s] -- Installing: /home/blizzard/ros2_ws/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo/msg/detail/student__functions.c
+[4.663s] -- Installing: /home/blizzard/ros2_ws/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo/msg/detail/student__struct.h
+[4.663s] -- Installing: /home/blizzard/ros2_ws/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo/msg/detail/student__functions.h
+[4.664s] -- Installing: /home/blizzard/ros2_ws/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo/msg/rosidl_generator_c__visibility_control.h
+[4.664s] -- Installing: /home/blizzard/ros2_ws/install/base_interfaces_demo/share/base_interfaces_demo/environment/library_path.sh
+[4.664s] -- Installing: /home/blizzard/ros2_ws/install/base_interfaces_demo/share/base_interfaces_demo/environment/library_path.dsv
+[4.664s] -- Installing: /home/blizzard/ros2_ws/install/base_interfaces_demo/lib/libbase_interfaces_demo__rosidl_generator_c.so
+[4.665s] -- Set runtime path of "/home/blizzard/ros2_ws/install/base_interfaces_demo/lib/libbase_interfaces_demo__rosidl_generator_c.so" to ""
+[4.665s] -- Up-to-date: /home/blizzard/ros2_ws/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo
+[4.665s] -- Up-to-date: /home/blizzard/ros2_ws/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo/msg
+[4.665s] -- Up-to-date: /home/blizzard/ros2_ws/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo/msg/detail
+[4.665s] -- Installing: /home/blizzard/ros2_ws/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo/msg/detail/student__rosidl_typesupport_fastrtps_c.h
+[4.666s] -- Installing: /home/blizzard/ros2_ws/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo/msg/rosidl_typesupport_fastrtps_c__visibility_control.h
+[4.666s] -- Installing: /home/blizzard/ros2_ws/install/base_interfaces_demo/lib/libbase_interfaces_demo__rosidl_typesupport_fastrtps_c.so
+[4.666s] -- Set runtime path of "/home/blizzard/ros2_ws/install/base_interfaces_demo/lib/libbase_interfaces_demo__rosidl_typesupport_fastrtps_c.so" to ""
+[4.666s] -- Up-to-date: /home/blizzard/ros2_ws/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo
+[4.666s] -- Up-to-date: /home/blizzard/ros2_ws/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo/msg
+[4.666s] -- Installing: /home/blizzard/ros2_ws/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo/msg/rosidl_typesupport_introspection_c__visibility_control.h
+[4.666s] -- Up-to-date: /home/blizzard/ros2_ws/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo/msg/detail
+[4.666s] -- Installing: /home/blizzard/ros2_ws/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo/msg/detail/student__rosidl_typesupport_introspection_c.h
+[4.666s] -- Installing: /home/blizzard/ros2_ws/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo/msg/detail/student__type_support.c
+[4.667s] -- Installing: /home/blizzard/ros2_ws/install/base_interfaces_demo/lib/libbase_interfaces_demo__rosidl_typesupport_introspection_c.so
+[4.667s] -- Set runtime path of "/home/blizzard/ros2_ws/install/base_interfaces_demo/lib/libbase_interfaces_demo__rosidl_typesupport_introspection_c.so" to ""
+[4.667s] -- Installing: /home/blizzard/ros2_ws/install/base_interfaces_demo/lib/libbase_interfaces_demo__rosidl_typesupport_c.so
+[4.667s] -- Set runtime path of "/home/blizzard/ros2_ws/install/base_interfaces_demo/lib/libbase_interfaces_demo__rosidl_typesupport_c.so" to ""
+[4.667s] -- Up-to-date: /home/blizzard/ros2_ws/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo
+[4.667s] -- Up-to-date: /home/blizzard/ros2_ws/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo/msg
+[4.667s] -- Up-to-date: /home/blizzard/ros2_ws/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo/msg/detail
+[4.668s] -- Installing: /home/blizzard/ros2_ws/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo/msg/detail/student__type_support.hpp
+[4.668s] -- Installing: /home/blizzard/ros2_ws/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo/msg/detail/student__traits.hpp
+[4.668s] -- Installing: /home/blizzard/ros2_ws/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo/msg/detail/student__struct.hpp
+[4.668s] -- Installing: /home/blizzard/ros2_ws/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo/msg/detail/student__builder.hpp
+[4.668s] -- Installing: /home/blizzard/ros2_ws/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo/msg/student.hpp
+[4.668s] -- Installing: /home/blizzard/ros2_ws/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo/msg/rosidl_generator_cpp__visibility_control.hpp
+[4.668s] -- Up-to-date: /home/blizzard/ros2_ws/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo
+[4.668s] -- Up-to-date: /home/blizzard/ros2_ws/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo/msg
+[4.668s] -- Up-to-date: /home/blizzard/ros2_ws/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo/msg/detail
+[4.669s] -- Installing: /home/blizzard/ros2_ws/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo/msg/detail/student__rosidl_typesupport_fastrtps_cpp.hpp
+[4.669s] -- Installing: /home/blizzard/ros2_ws/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo/msg/detail/dds_fastrtps
+[4.669s] -- Installing: /home/blizzard/ros2_ws/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h
+[4.669s] -- Installing: /home/blizzard/ros2_ws/install/base_interfaces_demo/lib/libbase_interfaces_demo__rosidl_typesupport_fastrtps_cpp.so
+[4.669s] -- Set runtime path of "/home/blizzard/ros2_ws/install/base_interfaces_demo/lib/libbase_interfaces_demo__rosidl_typesupport_fastrtps_cpp.so" to ""
+[4.669s] -- Up-to-date: /home/blizzard/ros2_ws/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo
+[4.669s] -- Up-to-date: /home/blizzard/ros2_ws/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo/msg
+[4.669s] -- Up-to-date: /home/blizzard/ros2_ws/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo/msg/detail
+[4.670s] -- Installing: /home/blizzard/ros2_ws/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo/msg/detail/student__type_support.cpp
+[4.670s] -- Installing: /home/blizzard/ros2_ws/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo/msg/detail/student__rosidl_typesupport_introspection_cpp.hpp
+[4.670s] -- Installing: /home/blizzard/ros2_ws/install/base_interfaces_demo/lib/libbase_interfaces_demo__rosidl_typesupport_introspection_cpp.so
+[4.670s] -- Set runtime path of "/home/blizzard/ros2_ws/install/base_interfaces_demo/lib/libbase_interfaces_demo__rosidl_typesupport_introspection_cpp.so" to ""
+[4.670s] -- Installing: /home/blizzard/ros2_ws/install/base_interfaces_demo/lib/libbase_interfaces_demo__rosidl_typesupport_cpp.so
+[4.670s] -- Set runtime path of "/home/blizzard/ros2_ws/install/base_interfaces_demo/lib/libbase_interfaces_demo__rosidl_typesupport_cpp.so" to ""
+[4.670s] -- Installing: /home/blizzard/ros2_ws/install/base_interfaces_demo/share/base_interfaces_demo/environment/pythonpath.sh
+[4.670s] -- Installing: /home/blizzard/ros2_ws/install/base_interfaces_demo/share/base_interfaces_demo/environment/pythonpath.dsv
+[4.671s] -- Installing: /home/blizzard/ros2_ws/install/base_interfaces_demo/local/lib/python3.10/dist-packages/base_interfaces_demo-0.0.0-py3.10.egg-info
+[4.671s] -- Installing: /home/blizzard/ros2_ws/install/base_interfaces_demo/local/lib/python3.10/dist-packages/base_interfaces_demo-0.0.0-py3.10.egg-info/SOURCES.txt
+[4.671s] -- Installing: /home/blizzard/ros2_ws/install/base_interfaces_demo/local/lib/python3.10/dist-packages/base_interfaces_demo-0.0.0-py3.10.egg-info/top_level.txt
+[4.671s] -- Installing: /home/blizzard/ros2_ws/install/base_interfaces_demo/local/lib/python3.10/dist-packages/base_interfaces_demo-0.0.0-py3.10.egg-info/dependency_links.txt
+[4.671s] -- Installing: /home/blizzard/ros2_ws/install/base_interfaces_demo/local/lib/python3.10/dist-packages/base_interfaces_demo-0.0.0-py3.10.egg-info/PKG-INFO
+[4.671s] -- Installing: /home/blizzard/ros2_ws/install/base_interfaces_demo/local/lib/python3.10/dist-packages/base_interfaces_demo
+[4.671s] -- Installing: /home/blizzard/ros2_ws/install/base_interfaces_demo/local/lib/python3.10/dist-packages/base_interfaces_demo/base_interfaces_demo_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so
+[4.671s] -- Installing: /home/blizzard/ros2_ws/install/base_interfaces_demo/local/lib/python3.10/dist-packages/base_interfaces_demo/libbase_interfaces_demo__rosidl_generator_py.so
+[4.672s] -- Installing: /home/blizzard/ros2_ws/install/base_interfaces_demo/local/lib/python3.10/dist-packages/base_interfaces_demo/msg
+[4.672s] -- Installing: /home/blizzard/ros2_ws/install/base_interfaces_demo/local/lib/python3.10/dist-packages/base_interfaces_demo/msg/_student.py
+[4.672s] -- Installing: /home/blizzard/ros2_ws/install/base_interfaces_demo/local/lib/python3.10/dist-packages/base_interfaces_demo/msg/_student_s.c
+[4.672s] -- Installing: /home/blizzard/ros2_ws/install/base_interfaces_demo/local/lib/python3.10/dist-packages/base_interfaces_demo/msg/__init__.py
+[4.672s] -- Installing: /home/blizzard/ros2_ws/install/base_interfaces_demo/local/lib/python3.10/dist-packages/base_interfaces_demo/_base_interfaces_demo_s.ep.rosidl_typesupport_fastrtps_c.c
+[4.672s] -- Installing: /home/blizzard/ros2_ws/install/base_interfaces_demo/local/lib/python3.10/dist-packages/base_interfaces_demo/_base_interfaces_demo_s.ep.rosidl_typesupport_introspection_c.c
+[4.672s] -- Installing: /home/blizzard/ros2_ws/install/base_interfaces_demo/local/lib/python3.10/dist-packages/base_interfaces_demo/_base_interfaces_demo_s.ep.rosidl_typesupport_c.c
+[4.673s] -- Installing: /home/blizzard/ros2_ws/install/base_interfaces_demo/local/lib/python3.10/dist-packages/base_interfaces_demo/__init__.py
+[4.673s] -- Installing: /home/blizzard/ros2_ws/install/base_interfaces_demo/local/lib/python3.10/dist-packages/base_interfaces_demo/base_interfaces_demo_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so
+[4.673s] -- Installing: /home/blizzard/ros2_ws/install/base_interfaces_demo/local/lib/python3.10/dist-packages/base_interfaces_demo/base_interfaces_demo_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so
+[4.723s] Listing '/home/blizzard/ros2_ws/install/base_interfaces_demo/local/lib/python3.10/dist-packages/base_interfaces_demo'...
+[4.724s] Compiling '/home/blizzard/ros2_ws/install/base_interfaces_demo/local/lib/python3.10/dist-packages/base_interfaces_demo/__init__.py'...
+[4.724s] Listing '/home/blizzard/ros2_ws/install/base_interfaces_demo/local/lib/python3.10/dist-packages/base_interfaces_demo/msg'...
+[4.724s] Compiling '/home/blizzard/ros2_ws/install/base_interfaces_demo/local/lib/python3.10/dist-packages/base_interfaces_demo/msg/__init__.py'...
+[4.724s] Compiling '/home/blizzard/ros2_ws/install/base_interfaces_demo/local/lib/python3.10/dist-packages/base_interfaces_demo/msg/_student.py'...
+[4.731s] -- Installing: /home/blizzard/ros2_ws/install/base_interfaces_demo/local/lib/python3.10/dist-packages/base_interfaces_demo/base_interfaces_demo_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so
+[4.732s] -- Set runtime path of "/home/blizzard/ros2_ws/install/base_interfaces_demo/local/lib/python3.10/dist-packages/base_interfaces_demo/base_interfaces_demo_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so" to ""
+[4.732s] -- Installing: /home/blizzard/ros2_ws/install/base_interfaces_demo/local/lib/python3.10/dist-packages/base_interfaces_demo/base_interfaces_demo_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so
+[4.732s] -- Set runtime path of "/home/blizzard/ros2_ws/install/base_interfaces_demo/local/lib/python3.10/dist-packages/base_interfaces_demo/base_interfaces_demo_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so" to ""
+[4.733s] -- Installing: /home/blizzard/ros2_ws/install/base_interfaces_demo/local/lib/python3.10/dist-packages/base_interfaces_demo/base_interfaces_demo_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so
+[4.733s] -- Set runtime path of "/home/blizzard/ros2_ws/install/base_interfaces_demo/local/lib/python3.10/dist-packages/base_interfaces_demo/base_interfaces_demo_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so" to ""
+[4.733s] -- Installing: /home/blizzard/ros2_ws/install/base_interfaces_demo/lib/libbase_interfaces_demo__rosidl_generator_py.so
+[4.734s] -- Set runtime path of "/home/blizzard/ros2_ws/install/base_interfaces_demo/lib/libbase_interfaces_demo__rosidl_generator_py.so" to ""
+[4.734s] -- Installing: /home/blizzard/ros2_ws/install/base_interfaces_demo/share/base_interfaces_demo/msg/Student.idl
+[4.734s] -- Installing: /home/blizzard/ros2_ws/install/base_interfaces_demo/share/base_interfaces_demo/msg/Student.msg
+[4.734s] -- Installing: /home/blizzard/ros2_ws/install/base_interfaces_demo/share/ament_index/resource_index/package_run_dependencies/base_interfaces_demo
+[4.735s] -- Installing: /home/blizzard/ros2_ws/install/base_interfaces_demo/share/ament_index/resource_index/parent_prefix_path/base_interfaces_demo
+[4.735s] -- Installing: /home/blizzard/ros2_ws/install/base_interfaces_demo/share/base_interfaces_demo/environment/ament_prefix_path.sh
+[4.735s] -- Installing: /home/blizzard/ros2_ws/install/base_interfaces_demo/share/base_interfaces_demo/environment/ament_prefix_path.dsv
+[4.735s] -- Installing: /home/blizzard/ros2_ws/install/base_interfaces_demo/share/base_interfaces_demo/environment/path.sh
+[4.736s] -- Installing: /home/blizzard/ros2_ws/install/base_interfaces_demo/share/base_interfaces_demo/environment/path.dsv
+[4.736s] -- Installing: /home/blizzard/ros2_ws/install/base_interfaces_demo/share/base_interfaces_demo/local_setup.bash
+[4.736s] -- Installing: /home/blizzard/ros2_ws/install/base_interfaces_demo/share/base_interfaces_demo/local_setup.sh
+[4.736s] -- Installing: /home/blizzard/ros2_ws/install/base_interfaces_demo/share/base_interfaces_demo/local_setup.zsh
+[4.737s] -- Installing: /home/blizzard/ros2_ws/install/base_interfaces_demo/share/base_interfaces_demo/local_setup.dsv
+[4.737s] -- Installing: /home/blizzard/ros2_ws/install/base_interfaces_demo/share/base_interfaces_demo/package.dsv
+[4.737s] -- Installing: /home/blizzard/ros2_ws/install/base_interfaces_demo/share/ament_index/resource_index/packages/base_interfaces_demo
+[4.737s] -- Installing: /home/blizzard/ros2_ws/install/base_interfaces_demo/share/base_interfaces_demo/cmake/export_base_interfaces_demo__rosidl_generator_cExport.cmake
+[4.738s] -- Installing: /home/blizzard/ros2_ws/install/base_interfaces_demo/share/base_interfaces_demo/cmake/export_base_interfaces_demo__rosidl_generator_cExport-noconfig.cmake
+[4.738s] -- Installing: /home/blizzard/ros2_ws/install/base_interfaces_demo/share/base_interfaces_demo/cmake/export_base_interfaces_demo__rosidl_typesupport_fastrtps_cExport.cmake
+[4.738s] -- Installing: /home/blizzard/ros2_ws/install/base_interfaces_demo/share/base_interfaces_demo/cmake/export_base_interfaces_demo__rosidl_typesupport_fastrtps_cExport-noconfig.cmake
+[4.738s] -- Installing: /home/blizzard/ros2_ws/install/base_interfaces_demo/share/base_interfaces_demo/cmake/base_interfaces_demo__rosidl_typesupport_introspection_cExport.cmake
+[4.739s] -- Installing: /home/blizzard/ros2_ws/install/base_interfaces_demo/share/base_interfaces_demo/cmake/base_interfaces_demo__rosidl_typesupport_introspection_cExport-noconfig.cmake
+[4.739s] -- Installing: /home/blizzard/ros2_ws/install/base_interfaces_demo/share/base_interfaces_demo/cmake/base_interfaces_demo__rosidl_typesupport_cExport.cmake
+[4.739s] -- Installing: /home/blizzard/ros2_ws/install/base_interfaces_demo/share/base_interfaces_demo/cmake/base_interfaces_demo__rosidl_typesupport_cExport-noconfig.cmake
+[4.739s] -- Installing: /home/blizzard/ros2_ws/install/base_interfaces_demo/share/base_interfaces_demo/cmake/export_base_interfaces_demo__rosidl_generator_cppExport.cmake
+[4.740s] -- Installing: /home/blizzard/ros2_ws/install/base_interfaces_demo/share/base_interfaces_demo/cmake/export_base_interfaces_demo__rosidl_typesupport_fastrtps_cppExport.cmake
+[4.740s] -- Installing: /home/blizzard/ros2_ws/install/base_interfaces_demo/share/base_interfaces_demo/cmake/export_base_interfaces_demo__rosidl_typesupport_fastrtps_cppExport-noconfig.cmake
+[4.740s] -- Installing: /home/blizzard/ros2_ws/install/base_interfaces_demo/share/base_interfaces_demo/cmake/base_interfaces_demo__rosidl_typesupport_introspection_cppExport.cmake
+[4.740s] -- Installing: /home/blizzard/ros2_ws/install/base_interfaces_demo/share/base_interfaces_demo/cmake/base_interfaces_demo__rosidl_typesupport_introspection_cppExport-noconfig.cmake
+[4.741s] -- Installing: /home/blizzard/ros2_ws/install/base_interfaces_demo/share/base_interfaces_demo/cmake/base_interfaces_demo__rosidl_typesupport_cppExport.cmake
+[4.741s] -- Installing: /home/blizzard/ros2_ws/install/base_interfaces_demo/share/base_interfaces_demo/cmake/base_interfaces_demo__rosidl_typesupport_cppExport-noconfig.cmake
+[4.741s] -- Installing: /home/blizzard/ros2_ws/install/base_interfaces_demo/share/base_interfaces_demo/cmake/export_base_interfaces_demo__rosidl_generator_pyExport.cmake
+[4.741s] -- Installing: /home/blizzard/ros2_ws/install/base_interfaces_demo/share/base_interfaces_demo/cmake/export_base_interfaces_demo__rosidl_generator_pyExport-noconfig.cmake
+[4.742s] -- Installing: /home/blizzard/ros2_ws/install/base_interfaces_demo/share/base_interfaces_demo/cmake/rosidl_cmake-extras.cmake
+[4.742s] -- Installing: /home/blizzard/ros2_ws/install/base_interfaces_demo/share/base_interfaces_demo/cmake/ament_cmake_export_include_directories-extras.cmake
+[4.742s] -- Installing: /home/blizzard/ros2_ws/install/base_interfaces_demo/share/base_interfaces_demo/cmake/ament_cmake_export_libraries-extras.cmake
+[4.742s] -- Installing: /home/blizzard/ros2_ws/install/base_interfaces_demo/share/base_interfaces_demo/cmake/ament_cmake_export_targets-extras.cmake
+[4.743s] -- Installing: /home/blizzard/ros2_ws/install/base_interfaces_demo/share/base_interfaces_demo/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake
+[4.743s] -- Installing: /home/blizzard/ros2_ws/install/base_interfaces_demo/share/base_interfaces_demo/cmake/ament_cmake_export_dependencies-extras.cmake
+[4.743s] -- Installing: /home/blizzard/ros2_ws/install/base_interfaces_demo/share/base_interfaces_demo/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake
+[4.743s] -- Installing: /home/blizzard/ros2_ws/install/base_interfaces_demo/share/base_interfaces_demo/cmake/base_interfaces_demoConfig.cmake
+[4.743s] -- Installing: /home/blizzard/ros2_ws/install/base_interfaces_demo/share/base_interfaces_demo/cmake/base_interfaces_demoConfig-version.cmake
+[4.744s] -- Installing: /home/blizzard/ros2_ws/install/base_interfaces_demo/share/base_interfaces_demo/package.xml
+[4.747s] Invoked command in '/home/blizzard/ros2_ws/build/base_interfaces_demo' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/blizzard/ros2_ws/install/pkg02_hello_py:/opt/ros/humble /usr/bin/cmake --install /home/blizzard/ros2_ws/build/base_interfaces_demo

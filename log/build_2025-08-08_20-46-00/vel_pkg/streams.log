@@ -1,0 +1,55 @@
+[0.010s] Invoking command in '/home/blizzard/ros2_ws/build/vel_pkg': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake /home/blizzard/ros2_ws/src/vel_pkg -DCMAKE_INSTALL_PREFIX=/home/blizzard/ros2_ws/install/vel_pkg
+[0.064s] -- The C compiler identification is GNU 11.4.0
+[0.122s] -- The CXX compiler identification is GNU 11.4.0
+[0.130s] -- Detecting C compiler ABI info
+[0.196s] -- Detecting C compiler ABI info - done
+[0.204s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.204s] -- Detecting C compile features
+[0.205s] -- Detecting C compile features - done
+[0.208s] -- Detecting CXX compiler ABI info
+[0.284s] -- Detecting CXX compiler ABI info - done
+[0.292s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.292s] -- Detecting CXX compile features
+[0.292s] -- Detecting CXX compile features - done
+[0.295s] -- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.455s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[0.555s] -- Found rclcpp: 16.0.14 (/opt/ros/humble/share/rclcpp/cmake)
+[0.602s] -- Found rosidl_generator_c: 3.1.7 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[0.609s] -- Found rosidl_adapter: 3.1.7 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[0.618s] -- Found rosidl_generator_cpp: 3.1.7 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[0.632s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.650s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.700s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[0.703s] -- Found rmw_fastrtps_cpp: 6.2.8 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+[0.790s] -- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.2")  
+[0.821s] -- Found FastRTPS: /opt/ros/humble/include  
+[0.878s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[0.887s] -- Looking for pthread.h
+[0.954s] -- Looking for pthread.h - found
+[0.954s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+[1.025s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+[1.026s] -- Found Threads: TRUE  
+[1.096s] -- Found rclpy: 3.3.17 (/opt/ros/humble/share/rclpy/cmake)
+[1.098s] -- Found geometry_msgs: 4.9.0 (/opt/ros/humble/share/geometry_msgs/cmake)
+[1.120s] -- Found ament_lint_auto: 0.12.14 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[1.203s] -- Added test 'cppcheck' to perform static code analysis on C / C++ code
+[1.203s] -- Configured cppcheck include dirs: 
+[1.203s] -- Configured cppcheck exclude dirs and/or files: 
+[1.204s] -- Added test 'lint_cmake' to check CMake code style
+[1.205s] -- Added test 'uncrustify' to check C / C++ code style
+[1.205s] -- Configured uncrustify additional arguments: 
+[1.205s] -- Added test 'xmllint' to check XML markup files
+[1.206s] -- Configuring done
+[1.213s] -- Generating done
+[1.216s] -- Build files have been written to: /home/blizzard/ros2_ws/build/vel_pkg
+[1.227s] Invoked command in '/home/blizzard/ros2_ws/build/vel_pkg' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake /home/blizzard/ros2_ws/src/vel_pkg -DCMAKE_INSTALL_PREFIX=/home/blizzard/ros2_ws/install/vel_pkg
+[1.230s] Invoking command in '/home/blizzard/ros2_ws/build/vel_pkg': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/blizzard/ros2_ws/build/vel_pkg -- -j8 -l8
+[1.279s] [ 50%] [32mBuilding CXX object CMakeFiles/vel_node.dir/src/vel_node.cpp.o[0m
+[1.286s] [01m[K/home/blizzard/ros2_ws/src/vel_pkg/src/vel_node.cpp:1:10:[m[K [01;31m[Kfatal error: [m[Krclcpp/rclcpp.hpp: No such file or directory
+[1.286s]     1 | #include [01;31m[K<rclcpp/rclcpp.hpp>[m[K
+[1.286s]       |          [01;31m[K^~~~~~~~~~~~~~~~~~~[m[K
+[1.286s] compilation terminated.
+[1.286s] gmake[2]: *** [CMakeFiles/vel_node.dir/build.make:76: CMakeFiles/vel_node.dir/src/vel_node.cpp.o] Error 1
+[1.286s] gmake[1]: *** [CMakeFiles/Makefile2:137: CMakeFiles/vel_node.dir/all] Error 2
+[1.287s] gmake: *** [Makefile:146: all] Error 2
+[1.289s] Invoked command in '/home/blizzard/ros2_ws/build/vel_pkg' returned '2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/blizzard/ros2_ws/build/vel_pkg -- -j8 -l8

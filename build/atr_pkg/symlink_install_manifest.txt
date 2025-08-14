@@ -1,0 +1,17 @@
+/home/blizzard/ros2_ws/install/atr_pkg/lib/atr_pkg/ma_node
+/home/blizzard/ros2_ws/install/atr_pkg/lib/atr_pkg/ma_node.py
+/home/blizzard/ros2_ws/install/atr_pkg/share/ament_index/resource_index/package_run_dependencies/atr_pkg
+/home/blizzard/ros2_ws/install/atr_pkg/share/ament_index/resource_index/parent_prefix_path/atr_pkg
+/home/blizzard/ros2_ws/install/atr_pkg/share/atr_pkg/environment/ament_prefix_path.sh
+/home/blizzard/ros2_ws/install/atr_pkg/share/atr_pkg/environment/ament_prefix_path.dsv
+/home/blizzard/ros2_ws/install/atr_pkg/share/atr_pkg/environment/path.sh
+/home/blizzard/ros2_ws/install/atr_pkg/share/atr_pkg/environment/path.dsv
+/home/blizzard/ros2_ws/install/atr_pkg/share/atr_pkg/local_setup.bash
+/home/blizzard/ros2_ws/install/atr_pkg/share/atr_pkg/local_setup.sh
+/home/blizzard/ros2_ws/install/atr_pkg/share/atr_pkg/local_setup.zsh
+/home/blizzard/ros2_ws/install/atr_pkg/share/atr_pkg/local_setup.dsv
+/home/blizzard/ros2_ws/install/atr_pkg/share/atr_pkg/package.dsv
+/home/blizzard/ros2_ws/install/atr_pkg/share/ament_index/resource_index/packages/atr_pkg
+/home/blizzard/ros2_ws/install/atr_pkg/share/atr_pkg/cmake/atr_pkgConfig.cmake
+/home/blizzard/ros2_ws/install/atr_pkg/share/atr_pkg/cmake/atr_pkgConfig-version.cmake
+/home/blizzard/ros2_ws/install/atr_pkg/share/atr_pkg/package.xml

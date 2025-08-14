@@ -1,0 +1,11 @@
+[0.012s] Invoking command in '/home/blizzard/ros2_ws/build/vel_pkg': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/blizzard/ros2_ws/build/vel_pkg -- -j8 -l8
+[0.054s] [35m[1mConsolidate compiler generated dependencies of target vel_node[0m
+[0.069s] [ 50%] [32mBuilding CXX object CMakeFiles/vel_node.dir/src/vel_node.cpp.o[0m
+[0.280s] [01m[K/home/blizzard/ros2_ws/src/vel_pkg/src/vel_node.cpp:4:10:[m[K [01;31m[Kfatal error: [m[Kiostrem: No such file or directory
+[0.280s]     4 | #include [01;31m[K<iostrem>[m[K
+[0.280s]       |          [01;31m[K^~~~~~~~~[m[K
+[0.281s] compilation terminated.
+[0.284s] gmake[2]: *** [CMakeFiles/vel_node.dir/build.make:76: CMakeFiles/vel_node.dir/src/vel_node.cpp.o] Error 1
+[0.285s] gmake[1]: *** [CMakeFiles/Makefile2:137: CMakeFiles/vel_node.dir/all] Error 2
+[0.285s] gmake: *** [Makefile:146: all] Error 2
+[0.287s] Invoked command in '/home/blizzard/ros2_ws/build/vel_pkg' returned '2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/blizzard/ros2_ws/build/vel_pkg -- -j8 -l8

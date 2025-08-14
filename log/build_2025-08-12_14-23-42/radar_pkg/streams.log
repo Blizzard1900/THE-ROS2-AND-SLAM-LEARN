@@ -1,0 +1,8 @@
+[0.056s] Invoking command in '/home/blizzard/ros2_ws/build/radar_pkg': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/blizzard/ros2_ws/build/radar_pkg -- -j8 -l8
+[0.158s] [35m[1mConsolidate compiler generated dependencies of target radar_behavior[0m
+[0.184s] [ 25%] [32mBuilding CXX object CMakeFiles/radar_node.dir/src/radar_node.cpp.o[0m
+[0.198s] [ 50%] [32mBuilding CXX object CMakeFiles/radar_behavior.dir/src/radar_behavior.cpp.o[0m
+[14.964s] [ 75%] [32m[1mLinking CXX executable radar_node[0m
+[15.283s] [100%] [32m[1mLinking CXX executable radar_behavior[0m
+[15.697s] [100%] Built target radar_node
+[15.942s] [100%] Built target radar_behavior

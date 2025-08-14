@@ -1,0 +1,49 @@
+[0.054s] Invoking command in '/home/blizzard/ros2_ws/build/map_pkg': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/blizzard/ros2_ws/build/map_pkg -- -j8 -l8
+[0.116s] -- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.626s] -- Found rclcpp: 16.0.14 (/opt/ros/humble/share/rclcpp/cmake)
+[0.733s] -- Found rosidl_generator_c: 3.1.7 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[0.750s] -- Found rosidl_adapter: 3.1.7 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[0.764s] -- Found rosidl_generator_cpp: 3.1.7 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[0.784s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.808s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.874s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[0.877s] -- Found rmw_fastrtps_cpp: 6.2.8 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+[1.057s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[1.145s] -- Found rclpy: 3.3.17 (/opt/ros/humble/share/rclpy/cmake)
+[1.145s] -- Found nav2_msgs: 1.1.18 (/opt/ros/humble/share/nav2_msgs/cmake)
+[1.337s] -- Found rclcpp_action: 16.0.14 (/opt/ros/humble/share/rclcpp_action/cmake)
+[1.364s] -- Found ament_lint_auto: 0.12.14 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[1.519s] -- Added test 'cppcheck' to perform static code analysis on C / C++ code
+[1.519s] -- Configured cppcheck include dirs: 
+[1.520s] -- Configured cppcheck exclude dirs and/or files: 
+[1.525s] -- Added test 'lint_cmake' to check CMake code style
+[1.527s] -- Added test 'uncrustify' to check C / C++ code style
+[1.527s] -- Configured uncrustify additional arguments: 
+[1.527s] -- Added test 'xmllint' to check XML markup files
+[1.529s] -- Configuring done
+[1.553s] -- Generating done
+[1.564s] -- Build files have been written to: /home/blizzard/ros2_ws/build/map_pkg
+[1.632s] [ 50%] [32mBuilding CXX object CMakeFiles/map_pub_node.dir/src/map_pub_node.cpp.o[0m
+[7.874s] [100%] [32m[1mLinking CXX executable map_pub_node[0m
+[8.177s] [100%] Built target map_pub_node
+[8.193s] Invoked command in '/home/blizzard/ros2_ws/build/map_pkg' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/blizzard/ros2_ws/build/map_pkg -- -j8 -l8
+[8.195s] Invoking command in '/home/blizzard/ros2_ws/build/map_pkg': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/blizzard/ros2_ws/build/map_pkg
+[8.205s] -- Install configuration: ""
+[8.205s] -- Installing: /home/blizzard/ros2_ws/install/map_pkg/lib/map_pkg/map_pub_node
+[8.206s] -- Set runtime path of "/home/blizzard/ros2_ws/install/map_pkg/lib/map_pkg/map_pub_node" to ""
+[8.206s] -- Installing: /home/blizzard/ros2_ws/install/map_pkg/share/ament_index/resource_index/package_run_dependencies/map_pkg
+[8.207s] -- Installing: /home/blizzard/ros2_ws/install/map_pkg/share/ament_index/resource_index/parent_prefix_path/map_pkg
+[8.207s] -- Installing: /home/blizzard/ros2_ws/install/map_pkg/share/map_pkg/environment/ament_prefix_path.sh
+[8.207s] -- Installing: /home/blizzard/ros2_ws/install/map_pkg/share/map_pkg/environment/ament_prefix_path.dsv
+[8.207s] -- Installing: /home/blizzard/ros2_ws/install/map_pkg/share/map_pkg/environment/path.sh
+[8.208s] -- Installing: /home/blizzard/ros2_ws/install/map_pkg/share/map_pkg/environment/path.dsv
+[8.208s] -- Installing: /home/blizzard/ros2_ws/install/map_pkg/share/map_pkg/local_setup.bash
+[8.208s] -- Installing: /home/blizzard/ros2_ws/install/map_pkg/share/map_pkg/local_setup.sh
+[8.208s] -- Installing: /home/blizzard/ros2_ws/install/map_pkg/share/map_pkg/local_setup.zsh
+[8.208s] -- Installing: /home/blizzard/ros2_ws/install/map_pkg/share/map_pkg/local_setup.dsv
+[8.208s] -- Installing: /home/blizzard/ros2_ws/install/map_pkg/share/map_pkg/package.dsv
+[8.209s] -- Installing: /home/blizzard/ros2_ws/install/map_pkg/share/ament_index/resource_index/packages/map_pkg
+[8.209s] -- Installing: /home/blizzard/ros2_ws/install/map_pkg/share/map_pkg/cmake/map_pkgConfig.cmake
+[8.209s] -- Installing: /home/blizzard/ros2_ws/install/map_pkg/share/map_pkg/cmake/map_pkgConfig-version.cmake
+[8.209s] -- Installing: /home/blizzard/ros2_ws/install/map_pkg/share/map_pkg/package.xml
+[8.212s] Invoked command in '/home/blizzard/ros2_ws/build/map_pkg' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/blizzard/ros2_ws/build/map_pkg

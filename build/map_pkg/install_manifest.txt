@@ -1,0 +1,16 @@
+/home/blizzard/ros2_ws/install/map_pkg/lib/map_pkg/map_pub_node
+/home/blizzard/ros2_ws/install/map_pkg/share/ament_index/resource_index/package_run_dependencies/map_pkg
+/home/blizzard/ros2_ws/install/map_pkg/share/ament_index/resource_index/parent_prefix_path/map_pkg
+/home/blizzard/ros2_ws/install/map_pkg/share/map_pkg/environment/ament_prefix_path.sh
+/home/blizzard/ros2_ws/install/map_pkg/share/map_pkg/environment/ament_prefix_path.dsv
+/home/blizzard/ros2_ws/install/map_pkg/share/map_pkg/environment/path.sh
+/home/blizzard/ros2_ws/install/map_pkg/share/map_pkg/environment/path.dsv
+/home/blizzard/ros2_ws/install/map_pkg/share/map_pkg/local_setup.bash
+/home/blizzard/ros2_ws/install/map_pkg/share/map_pkg/local_setup.sh
+/home/blizzard/ros2_ws/install/map_pkg/share/map_pkg/local_setup.zsh
+/home/blizzard/ros2_ws/install/map_pkg/share/map_pkg/local_setup.dsv
+/home/blizzard/ros2_ws/install/map_pkg/share/map_pkg/package.dsv
+/home/blizzard/ros2_ws/install/map_pkg/share/ament_index/resource_index/packages/map_pkg
+/home/blizzard/ros2_ws/install/map_pkg/share/map_pkg/cmake/map_pkgConfig.cmake
+/home/blizzard/ros2_ws/install/map_pkg/share/map_pkg/cmake/map_pkgConfig-version.cmake
+/home/blizzard/ros2_ws/install/map_pkg/share/map_pkg/package.xml

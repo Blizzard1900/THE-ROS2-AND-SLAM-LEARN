@@ -1,0 +1,22 @@
+[35m[1mConsolidate compiler generated dependencies of target radar_node[0m
+[ 50%] [32mBuilding CXX object CMakeFiles/radar_node.dir/src/radar_node.cpp.o[0m
+[100%] [32m[1mLinking CXX executable radar_node[0m
+[100%] Built target radar_node
+-- Install configuration: ""
+-- Installing: /home/blizzard/ros2_ws/install/radar_pkg/share/ament_index/resource_index/package_run_dependencies/radar_pkg
+-- Installing: /home/blizzard/ros2_ws/install/radar_pkg/share/ament_index/resource_index/parent_prefix_path/radar_pkg
+-- Installing: /home/blizzard/ros2_ws/install/radar_pkg/share/radar_pkg/environment/ament_prefix_path.sh
+-- Installing: /home/blizzard/ros2_ws/install/radar_pkg/share/radar_pkg/environment/ament_prefix_path.dsv
+-- Installing: /home/blizzard/ros2_ws/install/radar_pkg/share/radar_pkg/environment/path.sh
+-- Installing: /home/blizzard/ros2_ws/install/radar_pkg/share/radar_pkg/environment/path.dsv
+-- Installing: /home/blizzard/ros2_ws/install/radar_pkg/share/radar_pkg/local_setup.bash
+-- Installing: /home/blizzard/ros2_ws/install/radar_pkg/share/radar_pkg/local_setup.sh
+-- Installing: /home/blizzard/ros2_ws/install/radar_pkg/share/radar_pkg/local_setup.zsh
+-- Installing: /home/blizzard/ros2_ws/install/radar_pkg/share/radar_pkg/local_setup.dsv
+-- Installing: /home/blizzard/ros2_ws/install/radar_pkg/share/radar_pkg/package.dsv
+-- Installing: /home/blizzard/ros2_ws/install/radar_pkg/share/ament_index/resource_index/packages/radar_pkg
+-- Installing: /home/blizzard/ros2_ws/install/radar_pkg/share/radar_pkg/cmake/radar_pkgConfig.cmake
+-- Installing: /home/blizzard/ros2_ws/install/radar_pkg/share/radar_pkg/cmake/radar_pkgConfig-version.cmake
+-- Installing: /home/blizzard/ros2_ws/install/radar_pkg/share/radar_pkg/package.xml
+-- Installing: /home/blizzard/ros2_ws/install/radar_pkg/lib/radar_pkg/radar_node
+-- Set runtime path of "/home/blizzard/ros2_ws/install/radar_pkg/lib/radar_pkg/radar_node" to ""

@@ -1,0 +1,24 @@
+[01m[K/home/blizzard/ros2_ws/src/vel_pkg/src/vel_node.cpp:[m[K In function ‘[01m[Kint main(int, char**)[m[K’:
+[01m[K/home/blizzard/ros2_ws/src/vel_pkg/src/vel_node.cpp:10:53:[m[K [01;31m[Kerror: [m[K‘[01m[Kgeometry_msgs[m[K’ was not declared in this scope
+   10 |     rclcpp::Publisher vel_pub = n->create_publisher<[01;31m[Kgeometry_msgs[m[K::msg::Twist>("/cmd_vel", 10);
+      |                                                     [01;31m[K^~~~~~~~~~~~~[m[K
+[01m[K/home/blizzard/ros2_ws/src/vel_pkg/src/vel_node.cpp:10:36:[m[K [01;31m[Kerror: [m[Kparse error in template argument list
+   10 |     rclcpp::Publisher vel_pub = n->[01;31m[Kcreate_publisher<geometry_msgs::msg::Twist>[m[K("/cmd_vel", 10);
+      |                                    [01;31m[K^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/blizzard/ros2_ws/src/vel_pkg/src/vel_node.cpp:10:79:[m[K [01;31m[Kerror: [m[Kno matching function for call to ‘[01m[Krclcpp::Node::create_publisher<<expression error> >(const char [9], int)[m[K’
+   10 |     rclcpp::Publisher vel_pub = [01;31m[Kn->create_publisher<geometry_msgs::msg::Twist>("/cmd_vel", 10)[m[K;
+      |                                 [01;31m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~[m[K
+In file included from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors/single_threaded_executor.hpp:28[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:22[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp:155[m[K,
+                 from [01m[K/home/blizzard/ros2_ws/src/vel_pkg/src/vel_node.cpp:1[m[K:
+[01m[K/opt/ros/humble/include/rclcpp/rclcpp/node.hpp:195:3:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Ktemplate<class MessageT, class AllocatorT, class PublisherT> std::shared_ptr<PublisherT> rclcpp::Node::create_publisher(const string&, const rclcpp::QoS&, const rclcpp::PublisherOptionsWithAllocator<AllocatorT>&)[m[K’
+  195 |   [01;36m[Kcreate_publisher[m[K(
+      |   [01;36m[K^~~~~~~~~~~~~~~~[m[K
+[01m[K/opt/ros/humble/include/rclcpp/rclcpp/node.hpp:195:3:[m[K [01;36m[Knote: [m[K  template argument deduction/substitution failed:
+[01m[K/home/blizzard/ros2_ws/src/vel_pkg/src/vel_node.cpp:10:79:[m[K [01;31m[Kerror: [m[Ktemplate argument 1 is invalid
+   10 |     rclcpp::Publisher vel_pub = [01;31m[Kn->create_publisher<geometry_msgs::msg::Twist>("/cmd_vel", 10)[m[K;
+      |                                 [01;31m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~[m[K
+gmake[2]: *** [CMakeFiles/vel_node.dir/build.make:76: CMakeFiles/vel_node.dir/src/vel_node.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:137: CMakeFiles/vel_node.dir/all] Error 2
+gmake: *** [Makefile:146: all] Error 2

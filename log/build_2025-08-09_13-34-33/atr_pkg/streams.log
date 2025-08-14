@@ -1,0 +1,24 @@
+[0.034s] Invoking command in '/home/blizzard/ros2_ws/build/atr_pkg': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/blizzard/ros2_ws/build/atr_pkg -- -j8 -l8
+[0.119s] [100%] Built target ma_node
+[0.153s] Invoked command in '/home/blizzard/ros2_ws/build/atr_pkg' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/blizzard/ros2_ws/build/atr_pkg -- -j8 -l8
+[0.197s] Invoking command in '/home/blizzard/ros2_ws/build/atr_pkg': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/blizzard/ros2_ws/build/atr_pkg
+[0.267s] -- Install configuration: ""
+[0.267s] -- Execute custom install script
+[0.267s] -- Up-to-date symlink: /home/blizzard/ros2_ws/install/atr_pkg/lib/atr_pkg/ma_node
+[0.267s] -- Up-to-date symlink: /home/blizzard/ros2_ws/install/atr_pkg/lib/atr_pkg/ma_node.py
+[0.267s] -- Up-to-date symlink: /home/blizzard/ros2_ws/install/atr_pkg/share/ament_index/resource_index/package_run_dependencies/atr_pkg
+[0.268s] -- Up-to-date symlink: /home/blizzard/ros2_ws/install/atr_pkg/share/ament_index/resource_index/parent_prefix_path/atr_pkg
+[0.268s] -- Up-to-date symlink: /home/blizzard/ros2_ws/install/atr_pkg/share/atr_pkg/environment/ament_prefix_path.sh
+[0.268s] -- Up-to-date symlink: /home/blizzard/ros2_ws/install/atr_pkg/share/atr_pkg/environment/ament_prefix_path.dsv
+[0.268s] -- Up-to-date symlink: /home/blizzard/ros2_ws/install/atr_pkg/share/atr_pkg/environment/path.sh
+[0.268s] -- Up-to-date symlink: /home/blizzard/ros2_ws/install/atr_pkg/share/atr_pkg/environment/path.dsv
+[0.268s] -- Up-to-date symlink: /home/blizzard/ros2_ws/install/atr_pkg/share/atr_pkg/local_setup.bash
+[0.269s] -- Up-to-date symlink: /home/blizzard/ros2_ws/install/atr_pkg/share/atr_pkg/local_setup.sh
+[0.269s] -- Up-to-date symlink: /home/blizzard/ros2_ws/install/atr_pkg/share/atr_pkg/local_setup.zsh
+[0.269s] -- Up-to-date symlink: /home/blizzard/ros2_ws/install/atr_pkg/share/atr_pkg/local_setup.dsv
+[0.269s] -- Symlinking: /home/blizzard/ros2_ws/install/atr_pkg/share/atr_pkg/package.dsv
+[0.283s] -- Up-to-date symlink: /home/blizzard/ros2_ws/install/atr_pkg/share/ament_index/resource_index/packages/atr_pkg
+[0.283s] -- Up-to-date symlink: /home/blizzard/ros2_ws/install/atr_pkg/share/atr_pkg/cmake/atr_pkgConfig.cmake
+[0.284s] -- Up-to-date symlink: /home/blizzard/ros2_ws/install/atr_pkg/share/atr_pkg/cmake/atr_pkgConfig-version.cmake
+[0.284s] -- Up-to-date symlink: /home/blizzard/ros2_ws/install/atr_pkg/share/atr_pkg/package.xml
+[0.351s] Invoked command in '/home/blizzard/ros2_ws/build/atr_pkg' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/blizzard/ros2_ws/build/atr_pkg

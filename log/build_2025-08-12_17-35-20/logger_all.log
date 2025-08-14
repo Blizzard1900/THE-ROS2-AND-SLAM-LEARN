@@ -1,0 +1,597 @@
+[0.189s] DEBUG:colcon:Command line arguments: ['/usr/bin/colcon', 'build']
+[0.190s] DEBUG:colcon:Parsed command line arguments: Namespace(log_base=None, log_level=None, verb_name='build', build_base='build', install_base='install', merge_install=False, symlink_install=False, test_result_base=None, continue_on_error=False, executor='parallel', parallel_workers=8, event_handlers=None, ignore_user_meta=False, metas=['./colcon.meta'], base_paths=['.'], packages_ignore=None, packages_ignore_regex=None, paths=None, packages_up_to=None, packages_up_to_regex=None, packages_above=None, packages_above_and_dependencies=None, packages_above_depth=None, packages_select_by_dep=None, packages_skip_by_dep=None, packages_skip_up_to=None, packages_select_build_failed=False, packages_skip_build_finished=False, packages_select_test_failures=False, packages_skip_test_passed=False, packages_select=None, packages_skip=None, packages_select_regex=None, packages_skip_regex=None, packages_start=None, packages_end=None, allow_overriding=[], cmake_args=None, cmake_target=None, cmake_target_skip_unavailable=False, cmake_clean_cache=False, cmake_clean_first=False, cmake_force_configure=False, ament_cmake_args=None, catkin_cmake_args=None, catkin_skip_building_tests=False, mixin_files=None, mixin=None, verb_parser=<colcon_mixin.mixin.mixin_argument.MixinArgumentDecorator object at 0x7f25430673a0>, verb_extension=<colcon_core.verb.build.BuildVerb object at 0x7f2543020dc0>, main=<bound method BuildVerb.main of <colcon_core.verb.build.BuildVerb object at 0x7f2543020dc0>>, mixin_verb=('build',))
+[0.494s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) check parameters
+[0.494s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) check parameters
+[0.494s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) check parameters
+[0.494s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) check parameters
+[0.494s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) discover
+[0.494s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) discover
+[0.494s] INFO:colcon.colcon_core.package_discovery:Crawling recursively for packages in '/home/blizzard/ros2_ws'
+[0.495s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ignore', 'ignore_ament_install']
+[0.495s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore'
+[0.495s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore_ament_install'
+[0.495s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_pkg']
+[0.495s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_pkg'
+[0.495s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_meta']
+[0.495s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_meta'
+[0.495s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ros']
+[0.495s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ros'
+[0.513s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['cmake', 'python']
+[0.514s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'cmake'
+[0.514s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python'
+[0.514s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['python_setup_py']
+[0.514s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python_setup_py'
+[0.514s] Level 1:colcon.colcon_core.package_identification:_identify(__pycache__) by extensions ['ignore', 'ignore_ament_install']
+[0.514s] Level 1:colcon.colcon_core.package_identification:_identify(__pycache__) by extension 'ignore'
+[0.514s] Level 1:colcon.colcon_core.package_identification:_identify(__pycache__) by extension 'ignore_ament_install'
+[0.514s] Level 1:colcon.colcon_core.package_identification:_identify(__pycache__) by extensions ['colcon_pkg']
+[0.514s] Level 1:colcon.colcon_core.package_identification:_identify(__pycache__) by extension 'colcon_pkg'
+[0.514s] Level 1:colcon.colcon_core.package_identification:_identify(__pycache__) by extensions ['colcon_meta']
+[0.514s] Level 1:colcon.colcon_core.package_identification:_identify(__pycache__) by extension 'colcon_meta'
+[0.514s] Level 1:colcon.colcon_core.package_identification:_identify(__pycache__) by extensions ['ros']
+[0.515s] Level 1:colcon.colcon_core.package_identification:_identify(__pycache__) by extension 'ros'
+[0.515s] Level 1:colcon.colcon_core.package_identification:_identify(__pycache__) by extensions ['cmake', 'python']
+[0.515s] Level 1:colcon.colcon_core.package_identification:_identify(__pycache__) by extension 'cmake'
+[0.515s] Level 1:colcon.colcon_core.package_identification:_identify(__pycache__) by extension 'python'
+[0.515s] Level 1:colcon.colcon_core.package_identification:_identify(__pycache__) by extensions ['python_setup_py']
+[0.515s] Level 1:colcon.colcon_core.package_identification:_identify(__pycache__) by extension 'python_setup_py'
+[0.515s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extensions ['ignore', 'ignore_ament_install']
+[0.515s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extension 'ignore'
+[0.515s] Level 1:colcon.colcon_core.package_identification:_identify(build) ignored
+[0.515s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extensions ['ignore', 'ignore_ament_install']
+[0.515s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extension 'ignore'
+[0.516s] Level 1:colcon.colcon_core.package_identification:_identify(install) ignored
+[0.516s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extensions ['ignore', 'ignore_ament_install']
+[0.516s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extension 'ignore'
+[0.516s] Level 1:colcon.colcon_core.package_identification:_identify(log) ignored
+[0.516s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ignore', 'ignore_ament_install']
+[0.516s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore'
+[0.516s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore_ament_install'
+[0.516s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_pkg']
+[0.516s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_pkg'
+[0.516s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_meta']
+[0.516s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_meta'
+[0.516s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ros']
+[0.517s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ros'
+[0.517s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['cmake', 'python']
+[0.517s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'cmake'
+[0.517s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python'
+[0.517s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['python_setup_py']
+[0.517s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python_setup_py'
+[0.517s] Level 1:colcon.colcon_core.package_identification:_identify(src/atr_pkg) by extensions ['ignore', 'ignore_ament_install']
+[0.517s] Level 1:colcon.colcon_core.package_identification:_identify(src/atr_pkg) by extension 'ignore'
+[0.517s] Level 1:colcon.colcon_core.package_identification:_identify(src/atr_pkg) by extension 'ignore_ament_install'
+[0.517s] Level 1:colcon.colcon_core.package_identification:_identify(src/atr_pkg) by extensions ['colcon_pkg']
+[0.517s] Level 1:colcon.colcon_core.package_identification:_identify(src/atr_pkg) by extension 'colcon_pkg'
+[0.517s] Level 1:colcon.colcon_core.package_identification:_identify(src/atr_pkg) by extensions ['colcon_meta']
+[0.517s] Level 1:colcon.colcon_core.package_identification:_identify(src/atr_pkg) by extension 'colcon_meta'
+[0.518s] Level 1:colcon.colcon_core.package_identification:_identify(src/atr_pkg) by extensions ['ros']
+[0.518s] Level 1:colcon.colcon_core.package_identification:_identify(src/atr_pkg) by extension 'ros'
+[0.535s] DEBUG:colcon.colcon_core.package_identification:Package 'src/atr_pkg' with type 'ros.ament_cmake' and name 'atr_pkg'
+[0.535s] Level 1:colcon.colcon_core.package_identification:_identify(src/map_pkg) by extensions ['ignore', 'ignore_ament_install']
+[0.536s] Level 1:colcon.colcon_core.package_identification:_identify(src/map_pkg) by extension 'ignore'
+[0.536s] Level 1:colcon.colcon_core.package_identification:_identify(src/map_pkg) by extension 'ignore_ament_install'
+[0.536s] Level 1:colcon.colcon_core.package_identification:_identify(src/map_pkg) by extensions ['colcon_pkg']
+[0.536s] Level 1:colcon.colcon_core.package_identification:_identify(src/map_pkg) by extension 'colcon_pkg'
+[0.536s] Level 1:colcon.colcon_core.package_identification:_identify(src/map_pkg) by extensions ['colcon_meta']
+[0.536s] Level 1:colcon.colcon_core.package_identification:_identify(src/map_pkg) by extension 'colcon_meta'
+[0.536s] Level 1:colcon.colcon_core.package_identification:_identify(src/map_pkg) by extensions ['ros']
+[0.536s] Level 1:colcon.colcon_core.package_identification:_identify(src/map_pkg) by extension 'ros'
+[0.537s] DEBUG:colcon.colcon_core.package_identification:Package 'src/map_pkg' with type 'ros.ament_cmake' and name 'map_pkg'
+[0.537s] Level 1:colcon.colcon_core.package_identification:_identify(src/pkg01_helloworld) by extensions ['ignore', 'ignore_ament_install']
+[0.538s] Level 1:colcon.colcon_core.package_identification:_identify(src/pkg01_helloworld) by extension 'ignore'
+[0.538s] Level 1:colcon.colcon_core.package_identification:_identify(src/pkg01_helloworld) by extension 'ignore_ament_install'
+[0.538s] Level 1:colcon.colcon_core.package_identification:_identify(src/pkg01_helloworld) by extensions ['colcon_pkg']
+[0.538s] Level 1:colcon.colcon_core.package_identification:_identify(src/pkg01_helloworld) by extension 'colcon_pkg'
+[0.538s] Level 1:colcon.colcon_core.package_identification:_identify(src/pkg01_helloworld) by extensions ['colcon_meta']
+[0.538s] Level 1:colcon.colcon_core.package_identification:_identify(src/pkg01_helloworld) by extension 'colcon_meta'
+[0.538s] Level 1:colcon.colcon_core.package_identification:_identify(src/pkg01_helloworld) by extensions ['ros']
+[0.538s] Level 1:colcon.colcon_core.package_identification:_identify(src/pkg01_helloworld) by extension 'ros'
+[0.539s] DEBUG:colcon.colcon_core.package_identification:Package 'src/pkg01_helloworld' with type 'ros.ament_cmake' and name 'pkg01_helloworld'
+[0.539s] Level 1:colcon.colcon_core.package_identification:_identify(src/pkg02_hello_py) by extensions ['ignore', 'ignore_ament_install']
+[0.540s] Level 1:colcon.colcon_core.package_identification:_identify(src/pkg02_hello_py) by extension 'ignore'
+[0.540s] Level 1:colcon.colcon_core.package_identification:_identify(src/pkg02_hello_py) by extension 'ignore_ament_install'
+[0.540s] Level 1:colcon.colcon_core.package_identification:_identify(src/pkg02_hello_py) by extensions ['colcon_pkg']
+[0.540s] Level 1:colcon.colcon_core.package_identification:_identify(src/pkg02_hello_py) by extension 'colcon_pkg'
+[0.540s] Level 1:colcon.colcon_core.package_identification:_identify(src/pkg02_hello_py) by extensions ['colcon_meta']
+[0.540s] Level 1:colcon.colcon_core.package_identification:_identify(src/pkg02_hello_py) by extension 'colcon_meta'
+[0.540s] Level 1:colcon.colcon_core.package_identification:_identify(src/pkg02_hello_py) by extensions ['ros']
+[0.540s] Level 1:colcon.colcon_core.package_identification:_identify(src/pkg02_hello_py) by extension 'ros'
+[0.541s] DEBUG:colcon.colcon_core.package_identification:Package 'src/pkg02_hello_py' with type 'ros.ament_python' and name 'pkg02_hello_py'
+[0.541s] Level 1:colcon.colcon_core.package_identification:_identify(src/radar_pkg) by extensions ['ignore', 'ignore_ament_install']
+[0.541s] Level 1:colcon.colcon_core.package_identification:_identify(src/radar_pkg) by extension 'ignore'
+[0.541s] Level 1:colcon.colcon_core.package_identification:_identify(src/radar_pkg) by extension 'ignore_ament_install'
+[0.541s] Level 1:colcon.colcon_core.package_identification:_identify(src/radar_pkg) by extensions ['colcon_pkg']
+[0.541s] Level 1:colcon.colcon_core.package_identification:_identify(src/radar_pkg) by extension 'colcon_pkg'
+[0.542s] Level 1:colcon.colcon_core.package_identification:_identify(src/radar_pkg) by extensions ['colcon_meta']
+[0.542s] Level 1:colcon.colcon_core.package_identification:_identify(src/radar_pkg) by extension 'colcon_meta'
+[0.542s] Level 1:colcon.colcon_core.package_identification:_identify(src/radar_pkg) by extensions ['ros']
+[0.542s] Level 1:colcon.colcon_core.package_identification:_identify(src/radar_pkg) by extension 'ros'
+[0.543s] DEBUG:colcon.colcon_core.package_identification:Package 'src/radar_pkg' with type 'ros.ament_cmake' and name 'radar_pkg'
+[0.543s] Level 1:colcon.colcon_core.package_identification:_identify(src/ssr_pkg) by extensions ['ignore', 'ignore_ament_install']
+[0.543s] Level 1:colcon.colcon_core.package_identification:_identify(src/ssr_pkg) by extension 'ignore'
+[0.543s] Level 1:colcon.colcon_core.package_identification:_identify(src/ssr_pkg) by extension 'ignore_ament_install'
+[0.543s] Level 1:colcon.colcon_core.package_identification:_identify(src/ssr_pkg) by extensions ['colcon_pkg']
+[0.543s] Level 1:colcon.colcon_core.package_identification:_identify(src/ssr_pkg) by extension 'colcon_pkg'
+[0.543s] Level 1:colcon.colcon_core.package_identification:_identify(src/ssr_pkg) by extensions ['colcon_meta']
+[0.543s] Level 1:colcon.colcon_core.package_identification:_identify(src/ssr_pkg) by extension 'colcon_meta'
+[0.543s] Level 1:colcon.colcon_core.package_identification:_identify(src/ssr_pkg) by extensions ['ros']
+[0.543s] Level 1:colcon.colcon_core.package_identification:_identify(src/ssr_pkg) by extension 'ros'
+[0.544s] DEBUG:colcon.colcon_core.package_identification:Package 'src/ssr_pkg' with type 'ros.ament_cmake' and name 'ssr_pkg'
+[0.545s] Level 1:colcon.colcon_core.package_identification:_identify(src/vel_pkg) by extensions ['ignore', 'ignore_ament_install']
+[0.545s] Level 1:colcon.colcon_core.package_identification:_identify(src/vel_pkg) by extension 'ignore'
+[0.545s] Level 1:colcon.colcon_core.package_identification:_identify(src/vel_pkg) by extension 'ignore_ament_install'
+[0.545s] Level 1:colcon.colcon_core.package_identification:_identify(src/vel_pkg) by extensions ['colcon_pkg']
+[0.545s] Level 1:colcon.colcon_core.package_identification:_identify(src/vel_pkg) by extension 'colcon_pkg'
+[0.545s] Level 1:colcon.colcon_core.package_identification:_identify(src/vel_pkg) by extensions ['colcon_meta']
+[0.545s] Level 1:colcon.colcon_core.package_identification:_identify(src/vel_pkg) by extension 'colcon_meta'
+[0.545s] Level 1:colcon.colcon_core.package_identification:_identify(src/vel_pkg) by extensions ['ros']
+[0.545s] Level 1:colcon.colcon_core.package_identification:_identify(src/vel_pkg) by extension 'ros'
+[0.546s] DEBUG:colcon.colcon_core.package_identification:Package 'src/vel_pkg' with type 'ros.ament_cmake' and name 'vel_pkg'
+[0.546s] Level 1:colcon.colcon_core.package_identification:_identify(src/wpr_simulation2) by extensions ['ignore', 'ignore_ament_install']
+[0.547s] Level 1:colcon.colcon_core.package_identification:_identify(src/wpr_simulation2) by extension 'ignore'
+[0.547s] Level 1:colcon.colcon_core.package_identification:_identify(src/wpr_simulation2) by extension 'ignore_ament_install'
+[0.547s] Level 1:colcon.colcon_core.package_identification:_identify(src/wpr_simulation2) by extensions ['colcon_pkg']
+[0.547s] Level 1:colcon.colcon_core.package_identification:_identify(src/wpr_simulation2) by extension 'colcon_pkg'
+[0.547s] Level 1:colcon.colcon_core.package_identification:_identify(src/wpr_simulation2) by extensions ['colcon_meta']
+[0.547s] Level 1:colcon.colcon_core.package_identification:_identify(src/wpr_simulation2) by extension 'colcon_meta'
+[0.547s] Level 1:colcon.colcon_core.package_identification:_identify(src/wpr_simulation2) by extensions ['ros']
+[0.547s] Level 1:colcon.colcon_core.package_identification:_identify(src/wpr_simulation2) by extension 'ros'
+[0.549s] DEBUG:colcon.colcon_core.package_identification:Package 'src/wpr_simulation2' with type 'ros.ament_cmake' and name 'wpr_simulation2'
+[0.550s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) using defaults
+[0.550s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) discover
+[0.550s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) using defaults
+[0.550s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) discover
+[0.550s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) using defaults
+[0.583s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) check parameters
+[0.583s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) discover
+[0.586s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 8 installed packages in /home/blizzard/ros2_ws/install
+[0.589s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 430 installed packages in /opt/ros/humble
+[0.593s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) using defaults
+[0.673s] Level 5:colcon.colcon_core.verb:set package 'atr_pkg' build argument 'cmake_args' from command line to 'None'
+[0.673s] Level 5:colcon.colcon_core.verb:set package 'atr_pkg' build argument 'cmake_target' from command line to 'None'
+[0.673s] Level 5:colcon.colcon_core.verb:set package 'atr_pkg' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.673s] Level 5:colcon.colcon_core.verb:set package 'atr_pkg' build argument 'cmake_clean_cache' from command line to 'False'
+[0.673s] Level 5:colcon.colcon_core.verb:set package 'atr_pkg' build argument 'cmake_clean_first' from command line to 'False'
+[0.673s] Level 5:colcon.colcon_core.verb:set package 'atr_pkg' build argument 'cmake_force_configure' from command line to 'False'
+[0.673s] Level 5:colcon.colcon_core.verb:set package 'atr_pkg' build argument 'ament_cmake_args' from command line to 'None'
+[0.673s] Level 5:colcon.colcon_core.verb:set package 'atr_pkg' build argument 'catkin_cmake_args' from command line to 'None'
+[0.674s] Level 5:colcon.colcon_core.verb:set package 'atr_pkg' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.674s] DEBUG:colcon.colcon_core.verb:Building package 'atr_pkg' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/blizzard/ros2_ws/build/atr_pkg', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/blizzard/ros2_ws/install/atr_pkg', 'merge_install': False, 'path': '/home/blizzard/ros2_ws/src/atr_pkg', 'symlink_install': False, 'test_result_base': None}
+[0.674s] Level 5:colcon.colcon_core.verb:set package 'map_pkg' build argument 'cmake_args' from command line to 'None'
+[0.674s] Level 5:colcon.colcon_core.verb:set package 'map_pkg' build argument 'cmake_target' from command line to 'None'
+[0.674s] Level 5:colcon.colcon_core.verb:set package 'map_pkg' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.674s] Level 5:colcon.colcon_core.verb:set package 'map_pkg' build argument 'cmake_clean_cache' from command line to 'False'
+[0.674s] Level 5:colcon.colcon_core.verb:set package 'map_pkg' build argument 'cmake_clean_first' from command line to 'False'
+[0.674s] Level 5:colcon.colcon_core.verb:set package 'map_pkg' build argument 'cmake_force_configure' from command line to 'False'
+[0.674s] Level 5:colcon.colcon_core.verb:set package 'map_pkg' build argument 'ament_cmake_args' from command line to 'None'
+[0.674s] Level 5:colcon.colcon_core.verb:set package 'map_pkg' build argument 'catkin_cmake_args' from command line to 'None'
+[0.674s] Level 5:colcon.colcon_core.verb:set package 'map_pkg' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.675s] DEBUG:colcon.colcon_core.verb:Building package 'map_pkg' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/blizzard/ros2_ws/build/map_pkg', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/blizzard/ros2_ws/install/map_pkg', 'merge_install': False, 'path': '/home/blizzard/ros2_ws/src/map_pkg', 'symlink_install': False, 'test_result_base': None}
+[0.675s] Level 5:colcon.colcon_core.verb:set package 'pkg01_helloworld' build argument 'cmake_args' from command line to 'None'
+[0.675s] Level 5:colcon.colcon_core.verb:set package 'pkg01_helloworld' build argument 'cmake_target' from command line to 'None'
+[0.675s] Level 5:colcon.colcon_core.verb:set package 'pkg01_helloworld' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.675s] Level 5:colcon.colcon_core.verb:set package 'pkg01_helloworld' build argument 'cmake_clean_cache' from command line to 'False'
+[0.675s] Level 5:colcon.colcon_core.verb:set package 'pkg01_helloworld' build argument 'cmake_clean_first' from command line to 'False'
+[0.676s] Level 5:colcon.colcon_core.verb:set package 'pkg01_helloworld' build argument 'cmake_force_configure' from command line to 'False'
+[0.676s] Level 5:colcon.colcon_core.verb:set package 'pkg01_helloworld' build argument 'ament_cmake_args' from command line to 'None'
+[0.676s] Level 5:colcon.colcon_core.verb:set package 'pkg01_helloworld' build argument 'catkin_cmake_args' from command line to 'None'
+[0.676s] Level 5:colcon.colcon_core.verb:set package 'pkg01_helloworld' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.676s] DEBUG:colcon.colcon_core.verb:Building package 'pkg01_helloworld' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/blizzard/ros2_ws/build/pkg01_helloworld', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/blizzard/ros2_ws/install/pkg01_helloworld', 'merge_install': False, 'path': '/home/blizzard/ros2_ws/src/pkg01_helloworld', 'symlink_install': False, 'test_result_base': None}
+[0.676s] Level 5:colcon.colcon_core.verb:set package 'pkg02_hello_py' build argument 'cmake_args' from command line to 'None'
+[0.676s] Level 5:colcon.colcon_core.verb:set package 'pkg02_hello_py' build argument 'cmake_target' from command line to 'None'
+[0.676s] Level 5:colcon.colcon_core.verb:set package 'pkg02_hello_py' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.676s] Level 5:colcon.colcon_core.verb:set package 'pkg02_hello_py' build argument 'cmake_clean_cache' from command line to 'False'
+[0.676s] Level 5:colcon.colcon_core.verb:set package 'pkg02_hello_py' build argument 'cmake_clean_first' from command line to 'False'
+[0.676s] Level 5:colcon.colcon_core.verb:set package 'pkg02_hello_py' build argument 'cmake_force_configure' from command line to 'False'
+[0.676s] Level 5:colcon.colcon_core.verb:set package 'pkg02_hello_py' build argument 'ament_cmake_args' from command line to 'None'
+[0.677s] Level 5:colcon.colcon_core.verb:set package 'pkg02_hello_py' build argument 'catkin_cmake_args' from command line to 'None'
+[0.677s] Level 5:colcon.colcon_core.verb:set package 'pkg02_hello_py' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.677s] DEBUG:colcon.colcon_core.verb:Building package 'pkg02_hello_py' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/blizzard/ros2_ws/build/pkg02_hello_py', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/blizzard/ros2_ws/install/pkg02_hello_py', 'merge_install': False, 'path': '/home/blizzard/ros2_ws/src/pkg02_hello_py', 'symlink_install': False, 'test_result_base': None}
+[0.677s] Level 5:colcon.colcon_core.verb:set package 'radar_pkg' build argument 'cmake_args' from command line to 'None'
+[0.677s] Level 5:colcon.colcon_core.verb:set package 'radar_pkg' build argument 'cmake_target' from command line to 'None'
+[0.677s] Level 5:colcon.colcon_core.verb:set package 'radar_pkg' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.678s] Level 5:colcon.colcon_core.verb:set package 'radar_pkg' build argument 'cmake_clean_cache' from command line to 'False'
+[0.678s] Level 5:colcon.colcon_core.verb:set package 'radar_pkg' build argument 'cmake_clean_first' from command line to 'False'
+[0.678s] Level 5:colcon.colcon_core.verb:set package 'radar_pkg' build argument 'cmake_force_configure' from command line to 'False'
+[0.678s] Level 5:colcon.colcon_core.verb:set package 'radar_pkg' build argument 'ament_cmake_args' from command line to 'None'
+[0.678s] Level 5:colcon.colcon_core.verb:set package 'radar_pkg' build argument 'catkin_cmake_args' from command line to 'None'
+[0.678s] Level 5:colcon.colcon_core.verb:set package 'radar_pkg' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.678s] DEBUG:colcon.colcon_core.verb:Building package 'radar_pkg' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/blizzard/ros2_ws/build/radar_pkg', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/blizzard/ros2_ws/install/radar_pkg', 'merge_install': False, 'path': '/home/blizzard/ros2_ws/src/radar_pkg', 'symlink_install': False, 'test_result_base': None}
+[0.678s] Level 5:colcon.colcon_core.verb:set package 'ssr_pkg' build argument 'cmake_args' from command line to 'None'
+[0.678s] Level 5:colcon.colcon_core.verb:set package 'ssr_pkg' build argument 'cmake_target' from command line to 'None'
+[0.678s] Level 5:colcon.colcon_core.verb:set package 'ssr_pkg' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.678s] Level 5:colcon.colcon_core.verb:set package 'ssr_pkg' build argument 'cmake_clean_cache' from command line to 'False'
+[0.678s] Level 5:colcon.colcon_core.verb:set package 'ssr_pkg' build argument 'cmake_clean_first' from command line to 'False'
+[0.678s] Level 5:colcon.colcon_core.verb:set package 'ssr_pkg' build argument 'cmake_force_configure' from command line to 'False'
+[0.679s] Level 5:colcon.colcon_core.verb:set package 'ssr_pkg' build argument 'ament_cmake_args' from command line to 'None'
+[0.679s] Level 5:colcon.colcon_core.verb:set package 'ssr_pkg' build argument 'catkin_cmake_args' from command line to 'None'
+[0.679s] Level 5:colcon.colcon_core.verb:set package 'ssr_pkg' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.679s] DEBUG:colcon.colcon_core.verb:Building package 'ssr_pkg' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/blizzard/ros2_ws/build/ssr_pkg', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/blizzard/ros2_ws/install/ssr_pkg', 'merge_install': False, 'path': '/home/blizzard/ros2_ws/src/ssr_pkg', 'symlink_install': False, 'test_result_base': None}
+[0.679s] Level 5:colcon.colcon_core.verb:set package 'vel_pkg' build argument 'cmake_args' from command line to 'None'
+[0.679s] Level 5:colcon.colcon_core.verb:set package 'vel_pkg' build argument 'cmake_target' from command line to 'None'
+[0.679s] Level 5:colcon.colcon_core.verb:set package 'vel_pkg' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.679s] Level 5:colcon.colcon_core.verb:set package 'vel_pkg' build argument 'cmake_clean_cache' from command line to 'False'
+[0.679s] Level 5:colcon.colcon_core.verb:set package 'vel_pkg' build argument 'cmake_clean_first' from command line to 'False'
+[0.679s] Level 5:colcon.colcon_core.verb:set package 'vel_pkg' build argument 'cmake_force_configure' from command line to 'False'
+[0.679s] Level 5:colcon.colcon_core.verb:set package 'vel_pkg' build argument 'ament_cmake_args' from command line to 'None'
+[0.679s] Level 5:colcon.colcon_core.verb:set package 'vel_pkg' build argument 'catkin_cmake_args' from command line to 'None'
+[0.679s] Level 5:colcon.colcon_core.verb:set package 'vel_pkg' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.680s] DEBUG:colcon.colcon_core.verb:Building package 'vel_pkg' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/blizzard/ros2_ws/build/vel_pkg', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/blizzard/ros2_ws/install/vel_pkg', 'merge_install': False, 'path': '/home/blizzard/ros2_ws/src/vel_pkg', 'symlink_install': False, 'test_result_base': None}
+[0.680s] Level 5:colcon.colcon_core.verb:set package 'wpr_simulation2' build argument 'cmake_args' from command line to 'None'
+[0.680s] Level 5:colcon.colcon_core.verb:set package 'wpr_simulation2' build argument 'cmake_target' from command line to 'None'
+[0.680s] Level 5:colcon.colcon_core.verb:set package 'wpr_simulation2' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.680s] Level 5:colcon.colcon_core.verb:set package 'wpr_simulation2' build argument 'cmake_clean_cache' from command line to 'False'
+[0.680s] Level 5:colcon.colcon_core.verb:set package 'wpr_simulation2' build argument 'cmake_clean_first' from command line to 'False'
+[0.680s] Level 5:colcon.colcon_core.verb:set package 'wpr_simulation2' build argument 'cmake_force_configure' from command line to 'False'
+[0.680s] Level 5:colcon.colcon_core.verb:set package 'wpr_simulation2' build argument 'ament_cmake_args' from command line to 'None'
+[0.680s] Level 5:colcon.colcon_core.verb:set package 'wpr_simulation2' build argument 'catkin_cmake_args' from command line to 'None'
+[0.680s] Level 5:colcon.colcon_core.verb:set package 'wpr_simulation2' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.680s] DEBUG:colcon.colcon_core.verb:Building package 'wpr_simulation2' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/blizzard/ros2_ws/build/wpr_simulation2', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/blizzard/ros2_ws/install/wpr_simulation2', 'merge_install': False, 'path': '/home/blizzard/ros2_ws/src/wpr_simulation2', 'symlink_install': False, 'test_result_base': None}
+[0.681s] INFO:colcon.colcon_core.executor:Executing jobs using 'parallel' executor
+[0.682s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete
+[0.682s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/blizzard/ros2_ws/src/atr_pkg' with build type 'ament_cmake'
+[0.682s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/blizzard/ros2_ws/src/atr_pkg'
+[0.686s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_core.shell.bat': Not used on non-Windows systems
+[0.687s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.687s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.692s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/blizzard/ros2_ws/src/map_pkg' with build type 'ament_cmake'
+[0.693s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/blizzard/ros2_ws/src/map_pkg'
+[0.693s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.693s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.699s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/blizzard/ros2_ws/src/pkg01_helloworld' with build type 'ament_cmake'
+[0.699s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/blizzard/ros2_ws/src/pkg01_helloworld'
+[0.699s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.699s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.705s] INFO:colcon.colcon_ros.task.ament_python.build:Building ROS package in '/home/blizzard/ros2_ws/src/pkg02_hello_py' with build type 'ament_python'
+[0.706s] Level 1:colcon.colcon_core.shell:create_environment_hook('pkg02_hello_py', 'ament_prefix_path')
+[0.706s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/blizzard/ros2_ws/install/pkg02_hello_py/share/pkg02_hello_py/hook/ament_prefix_path.ps1'
+[0.707s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/blizzard/ros2_ws/install/pkg02_hello_py/share/pkg02_hello_py/hook/ament_prefix_path.dsv'
+[0.707s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/blizzard/ros2_ws/install/pkg02_hello_py/share/pkg02_hello_py/hook/ament_prefix_path.sh'
+[0.709s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.709s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.714s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/blizzard/ros2_ws/src/radar_pkg' with build type 'ament_cmake'
+[0.714s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/blizzard/ros2_ws/src/radar_pkg'
+[0.715s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.715s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.722s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/blizzard/ros2_ws/src/ssr_pkg' with build type 'ament_cmake'
+[0.722s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/blizzard/ros2_ws/src/ssr_pkg'
+[0.722s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.722s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.728s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/blizzard/ros2_ws/src/vel_pkg' with build type 'ament_cmake'
+[0.728s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/blizzard/ros2_ws/src/vel_pkg'
+[0.729s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.729s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.734s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/blizzard/ros2_ws/src/wpr_simulation2' with build type 'ament_cmake'
+[0.734s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/blizzard/ros2_ws/src/wpr_simulation2'
+[0.734s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.735s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.749s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/blizzard/ros2_ws/build/atr_pkg': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/blizzard/ros2_ws/build/atr_pkg -- -j8 -l8
+[0.754s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/blizzard/ros2_ws/build/map_pkg': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/blizzard/ros2_ws/build/map_pkg -- -j8 -l8
+[0.760s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/blizzard/ros2_ws/build/pkg01_helloworld': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/blizzard/ros2_ws/build/pkg01_helloworld -- -j8 -l8
+[1.245s] INFO:colcon.colcon_core.task.python.build:Building Python package in '/home/blizzard/ros2_ws/src/pkg02_hello_py'
+[1.246s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[1.246s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[1.262s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/blizzard/ros2_ws/build/radar_pkg': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/blizzard/ros2_ws/build/radar_pkg -- -j8 -l8
+[1.267s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/blizzard/ros2_ws/build/ssr_pkg': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/blizzard/ros2_ws/build/ssr_pkg -- -j8 -l8
+[1.270s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/blizzard/ros2_ws/build/vel_pkg': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/blizzard/ros2_ws/build/vel_pkg -- -j8 -l8
+[1.280s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/blizzard/ros2_ws/build/wpr_simulation2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/blizzard/ros2_ws/build/wpr_simulation2 -- -j8 -l8
+[1.302s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/blizzard/ros2_ws/build/map_pkg' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/blizzard/ros2_ws/build/map_pkg -- -j8 -l8
+[1.325s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/blizzard/ros2_ws/build/map_pkg': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/blizzard/ros2_ws/build/map_pkg
+[1.326s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/blizzard/ros2_ws/build/atr_pkg' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/blizzard/ros2_ws/build/atr_pkg -- -j8 -l8
+[1.327s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/blizzard/ros2_ws/build/atr_pkg': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/blizzard/ros2_ws/build/atr_pkg
+[1.361s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(map_pkg)
+[1.367s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/blizzard/ros2_ws/build/map_pkg' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/blizzard/ros2_ws/build/map_pkg
+[1.374s] Level 1:colcon.colcon_core.environment:checking '/home/blizzard/ros2_ws/install/map_pkg' for CMake module files
+[1.375s] Level 1:colcon.colcon_core.environment:checking '/home/blizzard/ros2_ws/install/map_pkg' for CMake config files
+[1.376s] Level 1:colcon.colcon_core.shell:create_environment_hook('map_pkg', 'cmake_prefix_path')
+[1.376s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/blizzard/ros2_ws/install/map_pkg/share/map_pkg/hook/cmake_prefix_path.ps1'
+[1.377s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/blizzard/ros2_ws/install/map_pkg/share/map_pkg/hook/cmake_prefix_path.dsv'
+[1.378s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/blizzard/ros2_ws/install/map_pkg/share/map_pkg/hook/cmake_prefix_path.sh'
+[1.380s] Level 1:colcon.colcon_core.environment:checking '/home/blizzard/ros2_ws/install/map_pkg/lib'
+[1.381s] Level 1:colcon.colcon_core.environment:checking '/home/blizzard/ros2_ws/install/map_pkg/bin'
+[1.381s] Level 1:colcon.colcon_core.environment:checking '/home/blizzard/ros2_ws/install/map_pkg/lib/pkgconfig/map_pkg.pc'
+[1.381s] Level 1:colcon.colcon_core.environment:checking '/home/blizzard/ros2_ws/install/map_pkg/lib/python3.10/site-packages'
+[1.382s] Level 1:colcon.colcon_core.environment:checking '/home/blizzard/ros2_ws/install/map_pkg/bin'
+[1.384s] INFO:colcon.colcon_core.shell:Creating package script '/home/blizzard/ros2_ws/install/map_pkg/share/map_pkg/package.ps1'
+[1.387s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/blizzard/ros2_ws/install/map_pkg/share/map_pkg/package.dsv'
+[1.389s] INFO:colcon.colcon_core.shell:Creating package script '/home/blizzard/ros2_ws/install/map_pkg/share/map_pkg/package.sh'
+[1.391s] INFO:colcon.colcon_core.shell:Creating package script '/home/blizzard/ros2_ws/install/map_pkg/share/map_pkg/package.bash'
+[1.393s] INFO:colcon.colcon_core.shell:Creating package script '/home/blizzard/ros2_ws/install/map_pkg/share/map_pkg/package.zsh'
+[1.395s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/blizzard/ros2_ws/install/map_pkg/share/colcon-core/packages/map_pkg)
+[1.397s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(map_pkg)
+[1.398s] Level 1:colcon.colcon_core.environment:checking '/home/blizzard/ros2_ws/install/map_pkg' for CMake module files
+[1.399s] Level 1:colcon.colcon_core.environment:checking '/home/blizzard/ros2_ws/install/map_pkg' for CMake config files
+[1.399s] Level 1:colcon.colcon_core.shell:create_environment_hook('map_pkg', 'cmake_prefix_path')
+[1.400s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/blizzard/ros2_ws/install/map_pkg/share/map_pkg/hook/cmake_prefix_path.ps1'
+[1.401s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/blizzard/ros2_ws/install/map_pkg/share/map_pkg/hook/cmake_prefix_path.dsv'
+[1.402s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/blizzard/ros2_ws/install/map_pkg/share/map_pkg/hook/cmake_prefix_path.sh'
+[1.405s] Level 1:colcon.colcon_core.environment:checking '/home/blizzard/ros2_ws/install/map_pkg/lib'
+[1.405s] Level 1:colcon.colcon_core.environment:checking '/home/blizzard/ros2_ws/install/map_pkg/bin'
+[1.405s] Level 1:colcon.colcon_core.environment:checking '/home/blizzard/ros2_ws/install/map_pkg/lib/pkgconfig/map_pkg.pc'
+[1.406s] Level 1:colcon.colcon_core.environment:checking '/home/blizzard/ros2_ws/install/map_pkg/lib/python3.10/site-packages'
+[1.406s] Level 1:colcon.colcon_core.environment:checking '/home/blizzard/ros2_ws/install/map_pkg/bin'
+[1.407s] INFO:colcon.colcon_core.shell:Creating package script '/home/blizzard/ros2_ws/install/map_pkg/share/map_pkg/package.ps1'
+[1.410s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/blizzard/ros2_ws/install/map_pkg/share/map_pkg/package.dsv'
+[1.414s] INFO:colcon.colcon_core.shell:Creating package script '/home/blizzard/ros2_ws/install/map_pkg/share/map_pkg/package.sh'
+[1.415s] INFO:colcon.colcon_core.shell:Creating package script '/home/blizzard/ros2_ws/install/map_pkg/share/map_pkg/package.bash'
+[1.416s] INFO:colcon.colcon_core.shell:Creating package script '/home/blizzard/ros2_ws/install/map_pkg/share/map_pkg/package.zsh'
+[1.417s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/blizzard/ros2_ws/install/map_pkg/share/colcon-core/packages/map_pkg)
+[1.423s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(atr_pkg)
+[1.425s] Level 1:colcon.colcon_core.environment:checking '/home/blizzard/ros2_ws/install/atr_pkg' for CMake module files
+[1.426s] Level 1:colcon.colcon_core.environment:checking '/home/blizzard/ros2_ws/install/atr_pkg' for CMake config files
+[1.424s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/blizzard/ros2_ws/build/atr_pkg' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/blizzard/ros2_ws/build/atr_pkg
+[1.426s] Level 1:colcon.colcon_core.shell:create_environment_hook('atr_pkg', 'cmake_prefix_path')
+[1.427s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/blizzard/ros2_ws/install/atr_pkg/share/atr_pkg/hook/cmake_prefix_path.ps1'
+[1.428s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/blizzard/ros2_ws/install/atr_pkg/share/atr_pkg/hook/cmake_prefix_path.dsv'
+[1.432s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/blizzard/ros2_ws/install/atr_pkg/share/atr_pkg/hook/cmake_prefix_path.sh'
+[1.434s] Level 1:colcon.colcon_core.environment:checking '/home/blizzard/ros2_ws/install/atr_pkg/lib'
+[1.434s] Level 1:colcon.colcon_core.environment:checking '/home/blizzard/ros2_ws/install/atr_pkg/bin'
+[1.434s] Level 1:colcon.colcon_core.environment:checking '/home/blizzard/ros2_ws/install/atr_pkg/lib/pkgconfig/atr_pkg.pc'
+[1.435s] Level 1:colcon.colcon_core.environment:checking '/home/blizzard/ros2_ws/install/atr_pkg/lib/python3.10/site-packages'
+[1.436s] Level 1:colcon.colcon_core.environment:checking '/home/blizzard/ros2_ws/install/atr_pkg/bin'
+[1.437s] INFO:colcon.colcon_core.shell:Creating package script '/home/blizzard/ros2_ws/install/atr_pkg/share/atr_pkg/package.ps1'
+[1.441s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/blizzard/ros2_ws/install/atr_pkg/share/atr_pkg/package.dsv'
+[1.446s] INFO:colcon.colcon_core.shell:Creating package script '/home/blizzard/ros2_ws/install/atr_pkg/share/atr_pkg/package.sh'
+[1.450s] INFO:colcon.colcon_core.shell:Creating package script '/home/blizzard/ros2_ws/install/atr_pkg/share/atr_pkg/package.bash'
+[1.451s] INFO:colcon.colcon_core.shell:Creating package script '/home/blizzard/ros2_ws/install/atr_pkg/share/atr_pkg/package.zsh'
+[1.452s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/blizzard/ros2_ws/install/atr_pkg/share/colcon-core/packages/atr_pkg)
+[1.453s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(atr_pkg)
+[1.454s] Level 1:colcon.colcon_core.environment:checking '/home/blizzard/ros2_ws/install/atr_pkg' for CMake module files
+[1.455s] Level 1:colcon.colcon_core.environment:checking '/home/blizzard/ros2_ws/install/atr_pkg' for CMake config files
+[1.455s] Level 1:colcon.colcon_core.shell:create_environment_hook('atr_pkg', 'cmake_prefix_path')
+[1.459s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/blizzard/ros2_ws/install/atr_pkg/share/atr_pkg/hook/cmake_prefix_path.ps1'
+[1.460s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/blizzard/ros2_ws/install/atr_pkg/share/atr_pkg/hook/cmake_prefix_path.dsv'
+[1.461s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/blizzard/ros2_ws/install/atr_pkg/share/atr_pkg/hook/cmake_prefix_path.sh'
+[1.462s] Level 1:colcon.colcon_core.environment:checking '/home/blizzard/ros2_ws/install/atr_pkg/lib'
+[1.463s] Level 1:colcon.colcon_core.environment:checking '/home/blizzard/ros2_ws/install/atr_pkg/bin'
+[1.463s] Level 1:colcon.colcon_core.environment:checking '/home/blizzard/ros2_ws/install/atr_pkg/lib/pkgconfig/atr_pkg.pc'
+[1.463s] Level 1:colcon.colcon_core.environment:checking '/home/blizzard/ros2_ws/install/atr_pkg/lib/python3.10/site-packages'
+[1.464s] Level 1:colcon.colcon_core.environment:checking '/home/blizzard/ros2_ws/install/atr_pkg/bin'
+[1.465s] INFO:colcon.colcon_core.shell:Creating package script '/home/blizzard/ros2_ws/install/atr_pkg/share/atr_pkg/package.ps1'
+[1.466s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/blizzard/ros2_ws/install/atr_pkg/share/atr_pkg/package.dsv'
+[1.467s] INFO:colcon.colcon_core.shell:Creating package script '/home/blizzard/ros2_ws/install/atr_pkg/share/atr_pkg/package.sh'
+[1.468s] INFO:colcon.colcon_core.shell:Creating package script '/home/blizzard/ros2_ws/install/atr_pkg/share/atr_pkg/package.bash'
+[1.470s] INFO:colcon.colcon_core.shell:Creating package script '/home/blizzard/ros2_ws/install/atr_pkg/share/atr_pkg/package.zsh'
+[1.471s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/blizzard/ros2_ws/install/atr_pkg/share/colcon-core/packages/atr_pkg)
+[1.484s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/blizzard/ros2_ws/build/radar_pkg' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/blizzard/ros2_ws/build/radar_pkg -- -j8 -l8
+[1.491s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/blizzard/ros2_ws/build/radar_pkg': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/blizzard/ros2_ws/build/radar_pkg
+[1.502s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/blizzard/ros2_ws/build/ssr_pkg' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/blizzard/ros2_ws/build/ssr_pkg -- -j8 -l8
+[1.503s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/blizzard/ros2_ws/build/ssr_pkg': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/blizzard/ros2_ws/build/ssr_pkg
+[1.516s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/blizzard/ros2_ws/build/vel_pkg' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/blizzard/ros2_ws/build/vel_pkg -- -j8 -l8
+[1.520s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/blizzard/ros2_ws/build/vel_pkg': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/blizzard/ros2_ws/build/vel_pkg
+[1.529s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(radar_pkg)
+[1.530s] Level 1:colcon.colcon_core.environment:checking '/home/blizzard/ros2_ws/install/radar_pkg' for CMake module files
+[1.531s] Level 1:colcon.colcon_core.environment:checking '/home/blizzard/ros2_ws/install/radar_pkg' for CMake config files
+[1.531s] Level 1:colcon.colcon_core.shell:create_environment_hook('radar_pkg', 'cmake_prefix_path')
+[1.532s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/blizzard/ros2_ws/install/radar_pkg/share/radar_pkg/hook/cmake_prefix_path.ps1'
+[1.534s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/blizzard/ros2_ws/install/radar_pkg/share/radar_pkg/hook/cmake_prefix_path.dsv'
+[1.535s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/blizzard/ros2_ws/install/radar_pkg/share/radar_pkg/hook/cmake_prefix_path.sh'
+[1.536s] Level 1:colcon.colcon_core.environment:checking '/home/blizzard/ros2_ws/install/radar_pkg/lib'
+[1.537s] Level 1:colcon.colcon_core.environment:checking '/home/blizzard/ros2_ws/install/radar_pkg/bin'
+[1.537s] Level 1:colcon.colcon_core.environment:checking '/home/blizzard/ros2_ws/install/radar_pkg/lib/pkgconfig/radar_pkg.pc'
+[1.537s] Level 1:colcon.colcon_core.environment:checking '/home/blizzard/ros2_ws/install/radar_pkg/lib/python3.10/site-packages'
+[1.540s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/blizzard/ros2_ws/build/radar_pkg' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/blizzard/ros2_ws/build/radar_pkg
+[1.549s] Level 1:colcon.colcon_core.environment:checking '/home/blizzard/ros2_ws/install/radar_pkg/bin'
+[1.550s] INFO:colcon.colcon_core.shell:Creating package script '/home/blizzard/ros2_ws/install/radar_pkg/share/radar_pkg/package.ps1'
+[1.551s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/blizzard/ros2_ws/install/radar_pkg/share/radar_pkg/package.dsv'
+[1.552s] INFO:colcon.colcon_core.shell:Creating package script '/home/blizzard/ros2_ws/install/radar_pkg/share/radar_pkg/package.sh'
+[1.553s] INFO:colcon.colcon_core.shell:Creating package script '/home/blizzard/ros2_ws/install/radar_pkg/share/radar_pkg/package.bash'
+[1.554s] INFO:colcon.colcon_core.shell:Creating package script '/home/blizzard/ros2_ws/install/radar_pkg/share/radar_pkg/package.zsh'
+[1.555s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/blizzard/ros2_ws/install/radar_pkg/share/colcon-core/packages/radar_pkg)
+[1.561s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(radar_pkg)
+[1.562s] Level 1:colcon.colcon_core.environment:checking '/home/blizzard/ros2_ws/install/radar_pkg' for CMake module files
+[1.563s] Level 1:colcon.colcon_core.environment:checking '/home/blizzard/ros2_ws/install/radar_pkg' for CMake config files
+[1.564s] Level 1:colcon.colcon_core.shell:create_environment_hook('radar_pkg', 'cmake_prefix_path')
+[1.564s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/blizzard/ros2_ws/install/radar_pkg/share/radar_pkg/hook/cmake_prefix_path.ps1'
+[1.569s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/blizzard/ros2_ws/install/radar_pkg/share/radar_pkg/hook/cmake_prefix_path.dsv'
+[1.572s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/blizzard/ros2_ws/install/radar_pkg/share/radar_pkg/hook/cmake_prefix_path.sh'
+[1.576s] Level 1:colcon.colcon_core.environment:checking '/home/blizzard/ros2_ws/install/radar_pkg/lib'
+[1.577s] Level 1:colcon.colcon_core.environment:checking '/home/blizzard/ros2_ws/install/radar_pkg/bin'
+[1.577s] Level 1:colcon.colcon_core.environment:checking '/home/blizzard/ros2_ws/install/radar_pkg/lib/pkgconfig/radar_pkg.pc'
+[1.577s] Level 1:colcon.colcon_core.environment:checking '/home/blizzard/ros2_ws/install/radar_pkg/lib/python3.10/site-packages'
+[1.578s] Level 1:colcon.colcon_core.environment:checking '/home/blizzard/ros2_ws/install/radar_pkg/bin'
+[1.579s] INFO:colcon.colcon_core.shell:Creating package script '/home/blizzard/ros2_ws/install/radar_pkg/share/radar_pkg/package.ps1'
+[1.580s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/blizzard/ros2_ws/install/radar_pkg/share/radar_pkg/package.dsv'
+[1.581s] INFO:colcon.colcon_core.shell:Creating package script '/home/blizzard/ros2_ws/install/radar_pkg/share/radar_pkg/package.sh'
+[1.584s] INFO:colcon.colcon_core.shell:Creating package script '/home/blizzard/ros2_ws/install/radar_pkg/share/radar_pkg/package.bash'
+[1.586s] INFO:colcon.colcon_core.shell:Creating package script '/home/blizzard/ros2_ws/install/radar_pkg/share/radar_pkg/package.zsh'
+[1.588s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/blizzard/ros2_ws/install/radar_pkg/share/colcon-core/packages/radar_pkg)
+[1.591s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(ssr_pkg)
+[1.591s] Level 1:colcon.colcon_core.environment:checking '/home/blizzard/ros2_ws/install/ssr_pkg' for CMake module files
+[1.592s] Level 1:colcon.colcon_core.environment:checking '/home/blizzard/ros2_ws/install/ssr_pkg' for CMake config files
+[1.594s] Level 1:colcon.colcon_core.shell:create_environment_hook('ssr_pkg', 'cmake_prefix_path')
+[1.594s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/blizzard/ros2_ws/install/ssr_pkg/share/ssr_pkg/hook/cmake_prefix_path.ps1'
+[1.596s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/blizzard/ros2_ws/build/ssr_pkg' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/blizzard/ros2_ws/build/ssr_pkg
+[1.596s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/blizzard/ros2_ws/install/ssr_pkg/share/ssr_pkg/hook/cmake_prefix_path.dsv'
+[1.597s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/blizzard/ros2_ws/install/ssr_pkg/share/ssr_pkg/hook/cmake_prefix_path.sh'
+[1.598s] Level 1:colcon.colcon_core.environment:checking '/home/blizzard/ros2_ws/install/ssr_pkg/lib'
+[1.599s] Level 1:colcon.colcon_core.environment:checking '/home/blizzard/ros2_ws/install/ssr_pkg/bin'
+[1.599s] Level 1:colcon.colcon_core.environment:checking '/home/blizzard/ros2_ws/install/ssr_pkg/lib/pkgconfig/ssr_pkg.pc'
+[1.599s] Level 1:colcon.colcon_core.environment:checking '/home/blizzard/ros2_ws/install/ssr_pkg/lib/python3.10/site-packages'
+[1.608s] Level 1:colcon.colcon_core.environment:checking '/home/blizzard/ros2_ws/install/ssr_pkg/bin'
+[1.611s] INFO:colcon.colcon_core.shell:Creating package script '/home/blizzard/ros2_ws/install/ssr_pkg/share/ssr_pkg/package.ps1'
+[1.613s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/blizzard/ros2_ws/install/ssr_pkg/share/ssr_pkg/package.dsv'
+[1.614s] INFO:colcon.colcon_core.shell:Creating package script '/home/blizzard/ros2_ws/install/ssr_pkg/share/ssr_pkg/package.sh'
+[1.627s] INFO:colcon.colcon_core.shell:Creating package script '/home/blizzard/ros2_ws/install/ssr_pkg/share/ssr_pkg/package.bash'
+[1.628s] INFO:colcon.colcon_core.shell:Creating package script '/home/blizzard/ros2_ws/install/ssr_pkg/share/ssr_pkg/package.zsh'
+[1.629s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/blizzard/ros2_ws/install/ssr_pkg/share/colcon-core/packages/ssr_pkg)
+[1.630s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(ssr_pkg)
+[1.631s] Level 1:colcon.colcon_core.environment:checking '/home/blizzard/ros2_ws/install/ssr_pkg' for CMake module files
+[1.633s] Level 1:colcon.colcon_core.environment:checking '/home/blizzard/ros2_ws/install/ssr_pkg' for CMake config files
+[1.638s] Level 1:colcon.colcon_core.shell:create_environment_hook('ssr_pkg', 'cmake_prefix_path')
+[1.640s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/blizzard/ros2_ws/install/ssr_pkg/share/ssr_pkg/hook/cmake_prefix_path.ps1'
+[1.642s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/blizzard/ros2_ws/install/ssr_pkg/share/ssr_pkg/hook/cmake_prefix_path.dsv'
+[1.643s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/blizzard/ros2_ws/install/ssr_pkg/share/ssr_pkg/hook/cmake_prefix_path.sh'
+[1.646s] Level 1:colcon.colcon_core.environment:checking '/home/blizzard/ros2_ws/install/ssr_pkg/lib'
+[1.647s] Level 1:colcon.colcon_core.environment:checking '/home/blizzard/ros2_ws/install/ssr_pkg/bin'
+[1.647s] Level 1:colcon.colcon_core.environment:checking '/home/blizzard/ros2_ws/install/ssr_pkg/lib/pkgconfig/ssr_pkg.pc'
+[1.649s] Level 1:colcon.colcon_core.environment:checking '/home/blizzard/ros2_ws/install/ssr_pkg/lib/python3.10/site-packages'
+[1.649s] Level 1:colcon.colcon_core.environment:checking '/home/blizzard/ros2_ws/install/ssr_pkg/bin'
+[1.658s] INFO:colcon.colcon_core.shell:Creating package script '/home/blizzard/ros2_ws/install/ssr_pkg/share/ssr_pkg/package.ps1'
+[1.664s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/blizzard/ros2_ws/install/ssr_pkg/share/ssr_pkg/package.dsv'
+[1.665s] INFO:colcon.colcon_core.shell:Creating package script '/home/blizzard/ros2_ws/install/ssr_pkg/share/ssr_pkg/package.sh'
+[1.666s] INFO:colcon.colcon_core.shell:Creating package script '/home/blizzard/ros2_ws/install/ssr_pkg/share/ssr_pkg/package.bash'
+[1.674s] INFO:colcon.colcon_core.shell:Creating package script '/home/blizzard/ros2_ws/install/ssr_pkg/share/ssr_pkg/package.zsh'
+[1.676s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/blizzard/ros2_ws/install/ssr_pkg/share/colcon-core/packages/ssr_pkg)
+[1.677s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(vel_pkg)
+[1.679s] Level 1:colcon.colcon_core.environment:checking '/home/blizzard/ros2_ws/install/vel_pkg' for CMake module files
+[1.678s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/blizzard/ros2_ws/build/vel_pkg' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/blizzard/ros2_ws/build/vel_pkg
+[1.680s] Level 1:colcon.colcon_core.environment:checking '/home/blizzard/ros2_ws/install/vel_pkg' for CMake config files
+[1.681s] Level 1:colcon.colcon_core.shell:create_environment_hook('vel_pkg', 'cmake_prefix_path')
+[1.682s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/blizzard/ros2_ws/install/vel_pkg/share/vel_pkg/hook/cmake_prefix_path.ps1'
+[1.683s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/blizzard/ros2_ws/install/vel_pkg/share/vel_pkg/hook/cmake_prefix_path.dsv'
+[1.683s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/blizzard/ros2_ws/install/vel_pkg/share/vel_pkg/hook/cmake_prefix_path.sh'
+[1.685s] Level 1:colcon.colcon_core.environment:checking '/home/blizzard/ros2_ws/install/vel_pkg/lib'
+[1.685s] Level 1:colcon.colcon_core.environment:checking '/home/blizzard/ros2_ws/install/vel_pkg/bin'
+[1.685s] Level 1:colcon.colcon_core.environment:checking '/home/blizzard/ros2_ws/install/vel_pkg/lib/pkgconfig/vel_pkg.pc'
+[1.686s] Level 1:colcon.colcon_core.environment:checking '/home/blizzard/ros2_ws/install/vel_pkg/lib/python3.10/site-packages'
+[1.686s] Level 1:colcon.colcon_core.environment:checking '/home/blizzard/ros2_ws/install/vel_pkg/bin'
+[1.687s] INFO:colcon.colcon_core.shell:Creating package script '/home/blizzard/ros2_ws/install/vel_pkg/share/vel_pkg/package.ps1'
+[1.688s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/blizzard/ros2_ws/install/vel_pkg/share/vel_pkg/package.dsv'
+[1.692s] INFO:colcon.colcon_core.shell:Creating package script '/home/blizzard/ros2_ws/install/vel_pkg/share/vel_pkg/package.sh'
+[1.694s] INFO:colcon.colcon_core.shell:Creating package script '/home/blizzard/ros2_ws/install/vel_pkg/share/vel_pkg/package.bash'
+[1.696s] INFO:colcon.colcon_core.shell:Creating package script '/home/blizzard/ros2_ws/install/vel_pkg/share/vel_pkg/package.zsh'
+[1.697s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/blizzard/ros2_ws/install/vel_pkg/share/colcon-core/packages/vel_pkg)
+[1.699s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(vel_pkg)
+[1.700s] Level 1:colcon.colcon_core.environment:checking '/home/blizzard/ros2_ws/install/vel_pkg' for CMake module files
+[1.701s] Level 1:colcon.colcon_core.environment:checking '/home/blizzard/ros2_ws/install/vel_pkg' for CMake config files
+[1.703s] Level 1:colcon.colcon_core.shell:create_environment_hook('vel_pkg', 'cmake_prefix_path')
+[1.704s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/blizzard/ros2_ws/install/vel_pkg/share/vel_pkg/hook/cmake_prefix_path.ps1'
+[1.705s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/blizzard/ros2_ws/install/vel_pkg/share/vel_pkg/hook/cmake_prefix_path.dsv'
+[1.706s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/blizzard/ros2_ws/install/vel_pkg/share/vel_pkg/hook/cmake_prefix_path.sh'
+[1.707s] Level 1:colcon.colcon_core.environment:checking '/home/blizzard/ros2_ws/install/vel_pkg/lib'
+[1.710s] Level 1:colcon.colcon_core.environment:checking '/home/blizzard/ros2_ws/install/vel_pkg/bin'
+[1.711s] Level 1:colcon.colcon_core.environment:checking '/home/blizzard/ros2_ws/install/vel_pkg/lib/pkgconfig/vel_pkg.pc'
+[1.711s] Level 1:colcon.colcon_core.environment:checking '/home/blizzard/ros2_ws/install/vel_pkg/lib/python3.10/site-packages'
+[1.712s] Level 1:colcon.colcon_core.environment:checking '/home/blizzard/ros2_ws/install/vel_pkg/bin'
+[1.714s] INFO:colcon.colcon_core.shell:Creating package script '/home/blizzard/ros2_ws/install/vel_pkg/share/vel_pkg/package.ps1'
+[1.715s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/blizzard/ros2_ws/install/vel_pkg/share/vel_pkg/package.dsv'
+[1.717s] INFO:colcon.colcon_core.shell:Creating package script '/home/blizzard/ros2_ws/install/vel_pkg/share/vel_pkg/package.sh'
+[1.718s] INFO:colcon.colcon_core.shell:Creating package script '/home/blizzard/ros2_ws/install/vel_pkg/share/vel_pkg/package.bash'
+[1.719s] INFO:colcon.colcon_core.shell:Creating package script '/home/blizzard/ros2_ws/install/vel_pkg/share/vel_pkg/package.zsh'
+[1.720s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/blizzard/ros2_ws/install/vel_pkg/share/colcon-core/packages/vel_pkg)
+[2.376s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/blizzard/ros2_ws/build/wpr_simulation2' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/blizzard/ros2_ws/build/wpr_simulation2 -- -j8 -l8
+[2.381s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/blizzard/ros2_ws/build/wpr_simulation2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/blizzard/ros2_ws/build/wpr_simulation2
+[2.472s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/blizzard/ros2_ws/src/pkg02_hello_py': PYTHONPATH=/home/blizzard/ros2_ws/build/pkg02_hello_py/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/blizzard/ros2_ws/install/pkg02_hello_py/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/pkg02_hello_py build --build-base /home/blizzard/ros2_ws/build/pkg02_hello_py/build install --record /home/blizzard/ros2_ws/build/pkg02_hello_py/install.log --single-version-externally-managed install_data
+[2.492s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(wpr_simulation2)
+[2.492s] Level 1:colcon.colcon_core.environment:checking '/home/blizzard/ros2_ws/install/wpr_simulation2' for CMake module files
+[2.497s] Level 1:colcon.colcon_core.environment:checking '/home/blizzard/ros2_ws/install/wpr_simulation2' for CMake config files
+[2.502s] Level 1:colcon.colcon_core.shell:create_environment_hook('wpr_simulation2', 'cmake_prefix_path')
+[2.503s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/blizzard/ros2_ws/install/wpr_simulation2/share/wpr_simulation2/hook/cmake_prefix_path.ps1'
+[2.505s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/blizzard/ros2_ws/build/wpr_simulation2' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/blizzard/ros2_ws/build/wpr_simulation2
+[2.505s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/blizzard/ros2_ws/install/wpr_simulation2/share/wpr_simulation2/hook/cmake_prefix_path.dsv'
+[2.506s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/blizzard/ros2_ws/install/wpr_simulation2/share/wpr_simulation2/hook/cmake_prefix_path.sh'
+[2.507s] Level 1:colcon.colcon_core.environment:checking '/home/blizzard/ros2_ws/install/wpr_simulation2/lib'
+[2.507s] Level 1:colcon.colcon_core.shell:create_environment_hook('wpr_simulation2', 'ld_library_path_lib')
+[2.507s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/blizzard/ros2_ws/install/wpr_simulation2/share/wpr_simulation2/hook/ld_library_path_lib.ps1'
+[2.508s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/blizzard/ros2_ws/install/wpr_simulation2/share/wpr_simulation2/hook/ld_library_path_lib.dsv'
+[2.508s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/blizzard/ros2_ws/install/wpr_simulation2/share/wpr_simulation2/hook/ld_library_path_lib.sh'
+[2.509s] Level 1:colcon.colcon_core.environment:checking '/home/blizzard/ros2_ws/install/wpr_simulation2/bin'
+[2.509s] Level 1:colcon.colcon_core.environment:checking '/home/blizzard/ros2_ws/install/wpr_simulation2/lib/pkgconfig/wpr_simulation2.pc'
+[2.509s] Level 1:colcon.colcon_core.environment:checking '/home/blizzard/ros2_ws/install/wpr_simulation2/lib/python3.10/site-packages'
+[2.510s] Level 1:colcon.colcon_core.environment:checking '/home/blizzard/ros2_ws/install/wpr_simulation2/bin'
+[2.510s] INFO:colcon.colcon_core.shell:Creating package script '/home/blizzard/ros2_ws/install/wpr_simulation2/share/wpr_simulation2/package.ps1'
+[2.511s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/blizzard/ros2_ws/install/wpr_simulation2/share/wpr_simulation2/package.dsv'
+[2.512s] INFO:colcon.colcon_core.shell:Creating package script '/home/blizzard/ros2_ws/install/wpr_simulation2/share/wpr_simulation2/package.sh'
+[2.513s] INFO:colcon.colcon_core.shell:Creating package script '/home/blizzard/ros2_ws/install/wpr_simulation2/share/wpr_simulation2/package.bash'
+[2.513s] INFO:colcon.colcon_core.shell:Creating package script '/home/blizzard/ros2_ws/install/wpr_simulation2/share/wpr_simulation2/package.zsh'
+[2.514s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/blizzard/ros2_ws/install/wpr_simulation2/share/colcon-core/packages/wpr_simulation2)
+[2.515s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(wpr_simulation2)
+[2.515s] Level 1:colcon.colcon_core.environment:checking '/home/blizzard/ros2_ws/install/wpr_simulation2' for CMake module files
+[2.516s] Level 1:colcon.colcon_core.environment:checking '/home/blizzard/ros2_ws/install/wpr_simulation2' for CMake config files
+[2.517s] Level 1:colcon.colcon_core.shell:create_environment_hook('wpr_simulation2', 'cmake_prefix_path')
+[2.518s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/blizzard/ros2_ws/install/wpr_simulation2/share/wpr_simulation2/hook/cmake_prefix_path.ps1'
+[2.519s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/blizzard/ros2_ws/install/wpr_simulation2/share/wpr_simulation2/hook/cmake_prefix_path.dsv'
+[2.519s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/blizzard/ros2_ws/install/wpr_simulation2/share/wpr_simulation2/hook/cmake_prefix_path.sh'
+[2.521s] Level 1:colcon.colcon_core.environment:checking '/home/blizzard/ros2_ws/install/wpr_simulation2/lib'
+[2.521s] Level 1:colcon.colcon_core.shell:create_environment_hook('wpr_simulation2', 'ld_library_path_lib')
+[2.521s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/blizzard/ros2_ws/install/wpr_simulation2/share/wpr_simulation2/hook/ld_library_path_lib.ps1'
+[2.522s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/blizzard/ros2_ws/install/wpr_simulation2/share/wpr_simulation2/hook/ld_library_path_lib.dsv'
+[2.523s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/blizzard/ros2_ws/install/wpr_simulation2/share/wpr_simulation2/hook/ld_library_path_lib.sh'
+[2.523s] Level 1:colcon.colcon_core.environment:checking '/home/blizzard/ros2_ws/install/wpr_simulation2/bin'
+[2.523s] Level 1:colcon.colcon_core.environment:checking '/home/blizzard/ros2_ws/install/wpr_simulation2/lib/pkgconfig/wpr_simulation2.pc'
+[2.524s] Level 1:colcon.colcon_core.environment:checking '/home/blizzard/ros2_ws/install/wpr_simulation2/lib/python3.10/site-packages'
+[2.524s] Level 1:colcon.colcon_core.environment:checking '/home/blizzard/ros2_ws/install/wpr_simulation2/bin'
+[2.525s] INFO:colcon.colcon_core.shell:Creating package script '/home/blizzard/ros2_ws/install/wpr_simulation2/share/wpr_simulation2/package.ps1'
+[2.527s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/blizzard/ros2_ws/install/wpr_simulation2/share/wpr_simulation2/package.dsv'
+[2.528s] INFO:colcon.colcon_core.shell:Creating package script '/home/blizzard/ros2_ws/install/wpr_simulation2/share/wpr_simulation2/package.sh'
+[2.529s] INFO:colcon.colcon_core.shell:Creating package script '/home/blizzard/ros2_ws/install/wpr_simulation2/share/wpr_simulation2/package.bash'
+[2.530s] INFO:colcon.colcon_core.shell:Creating package script '/home/blizzard/ros2_ws/install/wpr_simulation2/share/wpr_simulation2/package.zsh'
+[2.531s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/blizzard/ros2_ws/install/wpr_simulation2/share/colcon-core/packages/wpr_simulation2)
+[3.091s] Level 1:colcon.colcon_core.environment:checking '/home/blizzard/ros2_ws/install/pkg02_hello_py' for CMake module files
+[3.092s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/blizzard/ros2_ws/src/pkg02_hello_py' returned '0': PYTHONPATH=/home/blizzard/ros2_ws/build/pkg02_hello_py/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/blizzard/ros2_ws/install/pkg02_hello_py/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/pkg02_hello_py build --build-base /home/blizzard/ros2_ws/build/pkg02_hello_py/build install --record /home/blizzard/ros2_ws/build/pkg02_hello_py/install.log --single-version-externally-managed install_data
+[3.093s] Level 1:colcon.colcon_core.environment:checking '/home/blizzard/ros2_ws/install/pkg02_hello_py' for CMake config files
+[3.093s] Level 1:colcon.colcon_core.environment:checking '/home/blizzard/ros2_ws/install/pkg02_hello_py/lib'
+[3.093s] Level 1:colcon.colcon_core.environment:checking '/home/blizzard/ros2_ws/install/pkg02_hello_py/bin'
+[3.094s] Level 1:colcon.colcon_core.environment:checking '/home/blizzard/ros2_ws/install/pkg02_hello_py/lib/pkgconfig/pkg02_hello_py.pc'
+[3.094s] Level 1:colcon.colcon_core.environment:checking '/home/blizzard/ros2_ws/install/pkg02_hello_py/lib/python3.10/site-packages'
+[3.094s] Level 1:colcon.colcon_core.shell:create_environment_hook('pkg02_hello_py', 'pythonpath')
+[3.094s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/blizzard/ros2_ws/install/pkg02_hello_py/share/pkg02_hello_py/hook/pythonpath.ps1'
+[3.095s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/blizzard/ros2_ws/install/pkg02_hello_py/share/pkg02_hello_py/hook/pythonpath.dsv'
+[3.096s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/blizzard/ros2_ws/install/pkg02_hello_py/share/pkg02_hello_py/hook/pythonpath.sh'
+[3.097s] Level 1:colcon.colcon_core.environment:checking '/home/blizzard/ros2_ws/install/pkg02_hello_py/bin'
+[3.097s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(pkg02_hello_py)
+[3.097s] INFO:colcon.colcon_core.shell:Creating package script '/home/blizzard/ros2_ws/install/pkg02_hello_py/share/pkg02_hello_py/package.ps1'
+[3.098s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/blizzard/ros2_ws/install/pkg02_hello_py/share/pkg02_hello_py/package.dsv'
+[3.099s] INFO:colcon.colcon_core.shell:Creating package script '/home/blizzard/ros2_ws/install/pkg02_hello_py/share/pkg02_hello_py/package.sh'
+[3.100s] INFO:colcon.colcon_core.shell:Creating package script '/home/blizzard/ros2_ws/install/pkg02_hello_py/share/pkg02_hello_py/package.bash'
+[3.101s] INFO:colcon.colcon_core.shell:Creating package script '/home/blizzard/ros2_ws/install/pkg02_hello_py/share/pkg02_hello_py/package.zsh'
+[3.102s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/blizzard/ros2_ws/install/pkg02_hello_py/share/colcon-core/packages/pkg02_hello_py)
+[6.225s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/blizzard/ros2_ws/build/pkg01_helloworld' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/blizzard/ros2_ws/build/pkg01_helloworld -- -j8 -l8
+[6.227s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/blizzard/ros2_ws/build/pkg01_helloworld': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/blizzard/ros2_ws/build/pkg01_helloworld
+[6.243s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(pkg01_helloworld)
+[6.243s] Level 1:colcon.colcon_core.environment:checking '/home/blizzard/ros2_ws/install/pkg01_helloworld' for CMake module files
+[6.244s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/blizzard/ros2_ws/build/pkg01_helloworld' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/blizzard/ros2_ws/build/pkg01_helloworld
+[6.245s] Level 1:colcon.colcon_core.environment:checking '/home/blizzard/ros2_ws/install/pkg01_helloworld' for CMake config files
+[6.245s] Level 1:colcon.colcon_core.shell:create_environment_hook('pkg01_helloworld', 'cmake_prefix_path')
+[6.245s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/blizzard/ros2_ws/install/pkg01_helloworld/share/pkg01_helloworld/hook/cmake_prefix_path.ps1'
+[6.246s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/blizzard/ros2_ws/install/pkg01_helloworld/share/pkg01_helloworld/hook/cmake_prefix_path.dsv'
+[6.246s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/blizzard/ros2_ws/install/pkg01_helloworld/share/pkg01_helloworld/hook/cmake_prefix_path.sh'
+[6.247s] Level 1:colcon.colcon_core.environment:checking '/home/blizzard/ros2_ws/install/pkg01_helloworld/lib'
+[6.247s] Level 1:colcon.colcon_core.environment:checking '/home/blizzard/ros2_ws/install/pkg01_helloworld/bin'
+[6.247s] Level 1:colcon.colcon_core.environment:checking '/home/blizzard/ros2_ws/install/pkg01_helloworld/lib/pkgconfig/pkg01_helloworld.pc'
+[6.248s] Level 1:colcon.colcon_core.environment:checking '/home/blizzard/ros2_ws/install/pkg01_helloworld/lib/python3.10/site-packages'
+[6.248s] Level 1:colcon.colcon_core.environment:checking '/home/blizzard/ros2_ws/install/pkg01_helloworld/bin'
+[6.248s] INFO:colcon.colcon_core.shell:Creating package script '/home/blizzard/ros2_ws/install/pkg01_helloworld/share/pkg01_helloworld/package.ps1'
+[6.250s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/blizzard/ros2_ws/install/pkg01_helloworld/share/pkg01_helloworld/package.dsv'
+[6.251s] INFO:colcon.colcon_core.shell:Creating package script '/home/blizzard/ros2_ws/install/pkg01_helloworld/share/pkg01_helloworld/package.sh'
+[6.252s] INFO:colcon.colcon_core.shell:Creating package script '/home/blizzard/ros2_ws/install/pkg01_helloworld/share/pkg01_helloworld/package.bash'
+[6.252s] INFO:colcon.colcon_core.shell:Creating package script '/home/blizzard/ros2_ws/install/pkg01_helloworld/share/pkg01_helloworld/package.zsh'
+[6.253s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/blizzard/ros2_ws/install/pkg01_helloworld/share/colcon-core/packages/pkg01_helloworld)
+[6.253s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(pkg01_helloworld)
+[6.254s] Level 1:colcon.colcon_core.environment:checking '/home/blizzard/ros2_ws/install/pkg01_helloworld' for CMake module files
+[6.254s] Level 1:colcon.colcon_core.environment:checking '/home/blizzard/ros2_ws/install/pkg01_helloworld' for CMake config files
+[6.255s] Level 1:colcon.colcon_core.shell:create_environment_hook('pkg01_helloworld', 'cmake_prefix_path')
+[6.255s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/blizzard/ros2_ws/install/pkg01_helloworld/share/pkg01_helloworld/hook/cmake_prefix_path.ps1'
+[6.255s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/blizzard/ros2_ws/install/pkg01_helloworld/share/pkg01_helloworld/hook/cmake_prefix_path.dsv'
+[6.256s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/blizzard/ros2_ws/install/pkg01_helloworld/share/pkg01_helloworld/hook/cmake_prefix_path.sh'
+[6.257s] Level 1:colcon.colcon_core.environment:checking '/home/blizzard/ros2_ws/install/pkg01_helloworld/lib'
+[6.257s] Level 1:colcon.colcon_core.environment:checking '/home/blizzard/ros2_ws/install/pkg01_helloworld/bin'
+[6.257s] Level 1:colcon.colcon_core.environment:checking '/home/blizzard/ros2_ws/install/pkg01_helloworld/lib/pkgconfig/pkg01_helloworld.pc'
+[6.257s] Level 1:colcon.colcon_core.environment:checking '/home/blizzard/ros2_ws/install/pkg01_helloworld/lib/python3.10/site-packages'
+[6.257s] Level 1:colcon.colcon_core.environment:checking '/home/blizzard/ros2_ws/install/pkg01_helloworld/bin'
+[6.258s] INFO:colcon.colcon_core.shell:Creating package script '/home/blizzard/ros2_ws/install/pkg01_helloworld/share/pkg01_helloworld/package.ps1'
+[6.258s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/blizzard/ros2_ws/install/pkg01_helloworld/share/pkg01_helloworld/package.dsv'
+[6.259s] INFO:colcon.colcon_core.shell:Creating package script '/home/blizzard/ros2_ws/install/pkg01_helloworld/share/pkg01_helloworld/package.sh'
+[6.260s] INFO:colcon.colcon_core.shell:Creating package script '/home/blizzard/ros2_ws/install/pkg01_helloworld/share/pkg01_helloworld/package.bash'
+[6.260s] INFO:colcon.colcon_core.shell:Creating package script '/home/blizzard/ros2_ws/install/pkg01_helloworld/share/pkg01_helloworld/package.zsh'
+[6.261s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/blizzard/ros2_ws/install/pkg01_helloworld/share/colcon-core/packages/pkg01_helloworld)
+[6.261s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:closing loop
+[6.262s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:loop closed
+[6.262s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete finished with '0'
+[6.262s] DEBUG:colcon.colcon_core.event_reactor:joining thread
+[6.271s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.terminal_notifier': Not used on non-Darwin systems
+[6.271s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.win32': Not used on non-Windows systems
+[6.271s] INFO:colcon.colcon_notification.desktop_notification:Sending desktop notification using 'notify2'
+[6.300s] DEBUG:colcon.colcon_core.event_reactor:joined thread
+[6.300s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/blizzard/ros2_ws/install/local_setup.ps1'
+[6.302s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/blizzard/ros2_ws/install/_local_setup_util_ps1.py'
+[6.305s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/blizzard/ros2_ws/install/setup.ps1'
+[6.307s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/blizzard/ros2_ws/install/local_setup.sh'
+[6.308s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/blizzard/ros2_ws/install/_local_setup_util_sh.py'
+[6.308s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/blizzard/ros2_ws/install/setup.sh'
+[6.310s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/blizzard/ros2_ws/install/local_setup.bash'
+[6.311s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/blizzard/ros2_ws/install/setup.bash'
+[6.313s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/blizzard/ros2_ws/install/local_setup.zsh'
+[6.313s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/blizzard/ros2_ws/install/setup.zsh'

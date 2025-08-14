@@ -1,0 +1,1 @@
+/home/blizzard/ros2_ws/build/ssr_pkg/ament_cmake_environment_hooks/local_setup.zsh

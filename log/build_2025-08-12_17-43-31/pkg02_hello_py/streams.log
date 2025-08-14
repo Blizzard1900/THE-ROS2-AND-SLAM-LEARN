@@ -1,0 +1,24 @@
+[1.059s] Invoking command in '/home/blizzard/ros2_ws/src/pkg02_hello_py': PYTHONPATH=/home/blizzard/ros2_ws/build/pkg02_hello_py/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/blizzard/ros2_ws/install/pkg02_hello_py/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/pkg02_hello_py build --build-base /home/blizzard/ros2_ws/build/pkg02_hello_py/build install --record /home/blizzard/ros2_ws/build/pkg02_hello_py/install.log --single-version-externally-managed install_data
+[1.473s] running egg_info
+[1.474s] writing ../../build/pkg02_hello_py/pkg02_hello_py.egg-info/PKG-INFO
+[1.474s] writing dependency_links to ../../build/pkg02_hello_py/pkg02_hello_py.egg-info/dependency_links.txt
+[1.475s] writing entry points to ../../build/pkg02_hello_py/pkg02_hello_py.egg-info/entry_points.txt
+[1.475s] writing requirements to ../../build/pkg02_hello_py/pkg02_hello_py.egg-info/requires.txt
+[1.475s] writing top-level names to ../../build/pkg02_hello_py/pkg02_hello_py.egg-info/top_level.txt
+[1.478s] reading manifest file '../../build/pkg02_hello_py/pkg02_hello_py.egg-info/SOURCES.txt'
+[1.479s] writing manifest file '../../build/pkg02_hello_py/pkg02_hello_py.egg-info/SOURCES.txt'
+[1.479s] running build
+[1.479s] running build_py
+[1.479s] copying pkg02_hello_py/helloworld.py -> /home/blizzard/ros2_ws/build/pkg02_hello_py/build/lib/pkg02_hello_py
+[1.480s] running install
+[1.481s] running install_lib
+[1.482s] copying /home/blizzard/ros2_ws/build/pkg02_hello_py/build/lib/pkg02_hello_py/helloworld.py -> /home/blizzard/ros2_ws/install/pkg02_hello_py/lib/python3.10/site-packages/pkg02_hello_py
+[1.483s] byte-compiling /home/blizzard/ros2_ws/install/pkg02_hello_py/lib/python3.10/site-packages/pkg02_hello_py/helloworld.py to helloworld.cpython-310.pyc
+[1.483s] running install_data
+[1.483s] running install_egg_info
+[1.486s] removing '/home/blizzard/ros2_ws/install/pkg02_hello_py/lib/python3.10/site-packages/pkg02_hello_py-0.0.0-py3.10.egg-info' (and everything under it)
+[1.486s] Copying ../../build/pkg02_hello_py/pkg02_hello_py.egg-info to /home/blizzard/ros2_ws/install/pkg02_hello_py/lib/python3.10/site-packages/pkg02_hello_py-0.0.0-py3.10.egg-info
+[1.487s] running install_scripts
+[1.517s] Installing helloworld script to /home/blizzard/ros2_ws/install/pkg02_hello_py/lib/pkg02_hello_py
+[1.518s] writing list of installed files to '/home/blizzard/ros2_ws/build/pkg02_hello_py/install.log'
+[1.552s] Invoked command in '/home/blizzard/ros2_ws/src/pkg02_hello_py' returned '0': PYTHONPATH=/home/blizzard/ros2_ws/build/pkg02_hello_py/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/blizzard/ros2_ws/install/pkg02_hello_py/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/pkg02_hello_py build --build-base /home/blizzard/ros2_ws/build/pkg02_hello_py/build install --record /home/blizzard/ros2_ws/build/pkg02_hello_py/install.log --single-version-externally-managed install_data

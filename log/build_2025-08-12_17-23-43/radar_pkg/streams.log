@@ -1,0 +1,24 @@
+[0.708s] Invoking command in '/home/blizzard/ros2_ws/build/radar_pkg': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/blizzard/ros2_ws/build/radar_pkg -- -j8 -l8
+[0.888s] [ 50%] Built target radar_behavior
+[0.901s] [100%] Built target radar_node
+[1.071s] Invoked command in '/home/blizzard/ros2_ws/build/radar_pkg' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/blizzard/ros2_ws/build/radar_pkg -- -j8 -l8
+[1.074s] Invoking command in '/home/blizzard/ros2_ws/build/radar_pkg': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/blizzard/ros2_ws/build/radar_pkg
+[1.106s] -- Install configuration: ""
+[1.106s] -- Up-to-date: /home/blizzard/ros2_ws/install/radar_pkg/share/ament_index/resource_index/package_run_dependencies/radar_pkg
+[1.110s] -- Up-to-date: /home/blizzard/ros2_ws/install/radar_pkg/share/ament_index/resource_index/parent_prefix_path/radar_pkg
+[1.110s] -- Up-to-date: /home/blizzard/ros2_ws/install/radar_pkg/share/radar_pkg/environment/ament_prefix_path.sh
+[1.110s] -- Up-to-date: /home/blizzard/ros2_ws/install/radar_pkg/share/radar_pkg/environment/ament_prefix_path.dsv
+[1.111s] -- Up-to-date: /home/blizzard/ros2_ws/install/radar_pkg/share/radar_pkg/environment/path.sh
+[1.111s] -- Up-to-date: /home/blizzard/ros2_ws/install/radar_pkg/share/radar_pkg/environment/path.dsv
+[1.111s] -- Up-to-date: /home/blizzard/ros2_ws/install/radar_pkg/share/radar_pkg/local_setup.bash
+[1.111s] -- Up-to-date: /home/blizzard/ros2_ws/install/radar_pkg/share/radar_pkg/local_setup.sh
+[1.111s] -- Up-to-date: /home/blizzard/ros2_ws/install/radar_pkg/share/radar_pkg/local_setup.zsh
+[1.111s] -- Up-to-date: /home/blizzard/ros2_ws/install/radar_pkg/share/radar_pkg/local_setup.dsv
+[1.112s] -- Installing: /home/blizzard/ros2_ws/install/radar_pkg/share/radar_pkg/package.dsv
+[1.112s] -- Up-to-date: /home/blizzard/ros2_ws/install/radar_pkg/share/ament_index/resource_index/packages/radar_pkg
+[1.112s] -- Up-to-date: /home/blizzard/ros2_ws/install/radar_pkg/share/radar_pkg/cmake/radar_pkgConfig.cmake
+[1.112s] -- Up-to-date: /home/blizzard/ros2_ws/install/radar_pkg/share/radar_pkg/cmake/radar_pkgConfig-version.cmake
+[1.112s] -- Up-to-date: /home/blizzard/ros2_ws/install/radar_pkg/share/radar_pkg/package.xml
+[1.112s] -- Up-to-date: /home/blizzard/ros2_ws/install/radar_pkg/lib/radar_pkg/radar_node
+[1.112s] -- Up-to-date: /home/blizzard/ros2_ws/install/radar_pkg/lib/radar_pkg/radar_behavior
+[1.122s] Invoked command in '/home/blizzard/ros2_ws/build/radar_pkg' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/blizzard/ros2_ws/build/radar_pkg

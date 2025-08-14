@@ -1,0 +1,86 @@
+[0.009s] Invoking command in '/home/blizzard/ros2_ws/build/vel_pkg': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/blizzard/ros2_ws/build/vel_pkg -- -j8 -l8
+[0.053s] [35m[1mConsolidate compiler generated dependencies of target vel_node[0m
+[0.069s] [ 50%] [32mBuilding CXX object CMakeFiles/vel_node.dir/src/vel_node.cpp.o[0m
+[2.566s] [01m[K/home/blizzard/ros2_ws/src/vel_pkg/src/vel_node.cpp:[m[K In function ‘[01m[Kint main(int, char**)[m[K’:
+[2.567s] [01m[K/home/blizzard/ros2_ws/src/vel_pkg/src/vel_node.cpp:14:40:[m[K [01;31m[Kerror: [m[K‘[01m[Kgeometry_msgs[m[K’ was not declared in this scope
+[2.567s]    14 |     auto vel_pub = n->create_publisher<[01;31m[Kgeometry_msgs[m[K::msg::Twist>("/cmd_vel" , 10);
+[2.567s]       |                                        [01;31m[K^~~~~~~~~~~~~[m[K
+[2.567s] [01m[K/home/blizzard/ros2_ws/src/vel_pkg/src/vel_node.cpp:14:23:[m[K [01;31m[Kerror: [m[Kparse error in template argument list
+[2.567s]    14 |     auto vel_pub = n->[01;31m[Kcreate_publisher<geometry_msgs::msg::Twist>[m[K("/cmd_vel" , 10);
+[2.567s]       |                       [01;31m[K^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[2.567s] [01m[K/home/blizzard/ros2_ws/src/vel_pkg/src/vel_node.cpp:14:66:[m[K [01;31m[Kerror: [m[Kno matching function for call to ‘[01m[Krclcpp::Node::create_publisher<<expression error> >(const char [9], int)[m[K’
+[2.567s]    14 |     auto vel_pub = [01;31m[Kn->create_publisher<geometry_msgs::msg::Twist>("/cmd_vel" , 10)[m[K;
+[2.567s]       |                    [01;31m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~[m[K
+[2.567s] In file included from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors/single_threaded_executor.hpp:28[m[K,
+[2.568s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:22[m[K,
+[2.568s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp:155[m[K,
+[2.568s]                  from [01m[K/home/blizzard/ros2_ws/src/vel_pkg/src/vel_node.cpp:1[m[K:
+[2.568s] [01m[K/opt/ros/humble/include/rclcpp/rclcpp/node.hpp:195:3:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Ktemplate<class MessageT, class AllocatorT, class PublisherT> std::shared_ptr<PublisherT> rclcpp::Node::create_publisher(const string&, const rclcpp::QoS&, const rclcpp::PublisherOptionsWithAllocator<AllocatorT>&)[m[K’
+[2.568s]   195 |   [01;36m[Kcreate_publisher[m[K(
+[2.568s]       |   [01;36m[K^~~~~~~~~~~~~~~~[m[K
+[2.568s] [01m[K/opt/ros/humble/include/rclcpp/rclcpp/node.hpp:195:3:[m[K [01;36m[Knote: [m[K  template argument deduction/substitution failed:
+[2.568s] [01m[K/home/blizzard/ros2_ws/src/vel_pkg/src/vel_node.cpp:14:66:[m[K [01;31m[Kerror: [m[Ktemplate argument 1 is invalid
+[2.568s]    14 |     auto vel_pub = [01;31m[Kn->create_publisher<geometry_msgs::msg::Twist>("/cmd_vel" , 10)[m[K;
+[2.568s]       |                    [01;31m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~[m[K
+[2.568s] [01m[K/home/blizzard/ros2_ws/src/vel_pkg/src/vel_node.cpp:17:5:[m[K [01;31m[Kerror: [m[K‘[01m[Kgeometry_msgs[m[K’ is not a class, namespace, or enumeration
+[2.569s]    17 |     [01;31m[Kgeometry_msgs[m[K::msg::Twist msg;
+[2.569s]       |     [01;31m[K^~~~~~~~~~~~~[m[K
+[2.569s] [01m[K/home/blizzard/ros2_ws/src/vel_pkg/src/vel_node.cpp:19:5:[m[K [01;31m[Kerror: [m[K‘[01m[Kmsg[m[K’ was not declared in this scope
+[2.569s]    19 |     [01;31m[Kmsg[m[K.linear.x = 0.1;
+[2.569s]       |     [01;31m[K^~~[m[K
+[2.569s] [01m[K/home/blizzard/ros2_ws/src/vel_pkg/src/vel_node.cpp:19:5:[m[K [01;36m[Knote: [m[Ksuggested alternatives:
+[2.569s] In file included from [01m[K/opt/ros/humble/include/builtin_interfaces/builtin_interfaces/msg/duration.hpp:7[m[K,
+[2.569s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/duration.hpp:20[m[K,
+[2.569s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/qos.hpp:20[m[K,
+[2.569s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/node_interfaces/node_graph_interface.hpp:32[m[K,
+[2.570s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/client.hpp:42[m[K,
+[2.570s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/callback_group.hpp:24[m[K,
+[2.570s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/any_executable.hpp:20[m[K,
+[2.570s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategy.hpp:25[m[K,
+[2.572s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategies.hpp:18[m[K,
+[2.573s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executor_options.hpp:20[m[K,
+[2.573s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executor.hpp:37[m[K,
+[2.573s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors/multi_threaded_executor.hpp:25[m[K,
+[2.573s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:21[m[K,
+[2.573s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp:155[m[K,
+[2.573s]                  from [01m[K/home/blizzard/ros2_ws/src/vel_pkg/src/vel_node.cpp:1[m[K:
+[2.573s] [01m[K/opt/ros/humble/include/builtin_interfaces/builtin_interfaces/msg/detail/duration__struct.hpp:27:11:[m[K [01;36m[Knote: [m[K  ‘[01m[Kbuiltin_interfaces::msg[m[K’
+[2.573s]    27 | namespace [01;36m[Kmsg[m[K
+[2.573s]       |           [01;36m[K^~~[m[K
+[2.573s] In file included from [01m[K/opt/ros/humble/include/rcl_interfaces/rcl_interfaces/msg/set_parameters_result.hpp:7[m[K,
+[2.574s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/qos_overriding_options.hpp:28[m[K,
+[2.574s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/subscription_options.hpp:30[m[K,
+[2.574s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/subscription.hpp:45[m[K,
+[2.574s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/any_executable.hpp:25[m[K,
+[2.574s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategy.hpp:25[m[K,
+[2.574s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategies.hpp:18[m[K,
+[2.574s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executor_options.hpp:20[m[K,
+[2.574s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executor.hpp:37[m[K,
+[2.574s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors/multi_threaded_executor.hpp:25[m[K,
+[2.574s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:21[m[K,
+[2.575s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp:155[m[K,
+[2.575s]                  from [01m[K/home/blizzard/ros2_ws/src/vel_pkg/src/vel_node.cpp:1[m[K:
+[2.575s] [01m[K/opt/ros/humble/include/rcl_interfaces/rcl_interfaces/msg/detail/set_parameters_result__struct.hpp:27:11:[m[K [01;36m[Knote: [m[K  ‘[01m[Krcl_interfaces::msg[m[K’
+[2.575s]    27 | namespace [01;36m[Kmsg[m[K
+[2.575s]       |           [01;36m[K^~~[m[K
+[2.575s] In file included from [01m[K/opt/ros/humble/include/statistics_msgs/statistics_msgs/msg/detail/metrics_message__struct.hpp:23[m[K,
+[2.575s]                  from [01m[K/opt/ros/humble/include/statistics_msgs/statistics_msgs/msg/metrics_message.hpp:7[m[K,
+[2.575s]                  from [01m[K/opt/ros/humble/include/libstatistics_collector/libstatistics_collector/collector/generate_statistics_message.hpp:21[m[K,
+[2.575s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/topic_statistics/subscription_topic_statistics.hpp:23[m[K,
+[2.575s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/subscription.hpp:50[m[K,
+[2.575s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/any_executable.hpp:25[m[K,
+[2.575s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategy.hpp:25[m[K,
+[2.576s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategies.hpp:18[m[K,
+[2.576s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executor_options.hpp:20[m[K,
+[2.576s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executor.hpp:37[m[K,
+[2.576s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors/multi_threaded_executor.hpp:25[m[K,
+[2.576s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:21[m[K,
+[2.576s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp:155[m[K,
+[2.576s]                  from [01m[K/home/blizzard/ros2_ws/src/vel_pkg/src/vel_node.cpp:1[m[K:
+[2.576s] [01m[K/opt/ros/humble/include/statistics_msgs/statistics_msgs/msg/detail/statistic_data_point__struct.hpp:27:11:[m[K [01;36m[Knote: [m[K  ‘[01m[Kstatistics_msgs::msg[m[K’
+[2.576s]    27 | namespace [01;36m[Kmsg[m[K
+[2.577s]       |           [01;36m[K^~~[m[K
+[3.087s] gmake[2]: *** [CMakeFiles/vel_node.dir/build.make:76: CMakeFiles/vel_node.dir/src/vel_node.cpp.o] Error 1
+[3.087s] gmake[1]: *** [CMakeFiles/Makefile2:137: CMakeFiles/vel_node.dir/all] Error 2
+[3.087s] gmake: *** [Makefile:146: all] Error 2
+[3.090s] Invoked command in '/home/blizzard/ros2_ws/build/vel_pkg' returned '2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/blizzard/ros2_ws/build/vel_pkg -- -j8 -l8

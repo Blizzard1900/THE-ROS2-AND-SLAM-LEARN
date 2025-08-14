@@ -1,0 +1,2 @@
+Invoking command in '/home/blizzard/ros2_ws/build/map_pkg': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake /home/blizzard/ros2_ws/src/map_pkg -DCMAKE_INSTALL_PREFIX=/home/blizzard/ros2_ws/install/map_pkg
+Invoked command in '/home/blizzard/ros2_ws/build/map_pkg' returned '1': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake /home/blizzard/ros2_ws/src/map_pkg -DCMAKE_INSTALL_PREFIX=/home/blizzard/ros2_ws/install/map_pkg

@@ -1,0 +1,7 @@
+{
+  "package_name": "base_interfaces_demo",
+  "non_idl_tuples": [
+    "/home/blizzard/ros2_ws/src/base_interfaces_demo:msg/Student.msg",
+    "/home/blizzard/ros2_ws/src/base_interfaces_demo:srv/AddInts.srv"
+  ]
+}

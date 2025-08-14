@@ -1,0 +1,1 @@
+ament_cmake_symlink_install_targets("TARGET_FILES" "/home/blizzard/ros2_ws/build/ssr_pkg/chao_node" "/home/blizzard/ros2_ws/build/ssr_pkg/yao_node" "TARGETS" "chao_node" "yao_node" "DESTINATION" "lib/ssr_pkg")

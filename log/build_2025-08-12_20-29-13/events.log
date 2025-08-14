@@ -1,0 +1,345 @@
+[0.000000] (-) TimerEvent: {}
+[0.000819] (-) JobUnselected: {'identifier': 'atr_pkg'}
+[0.000915] (-) JobUnselected: {'identifier': 'cpp01_topic'}
+[0.000963] (-) JobUnselected: {'identifier': 'cpp02_service'}
+[0.001181] (-) JobUnselected: {'identifier': 'cpp07_exercise'}
+[0.001220] (-) JobUnselected: {'identifier': 'map_pkg'}
+[0.001253] (-) JobUnselected: {'identifier': 'pkg01_helloworld'}
+[0.001286] (-) JobUnselected: {'identifier': 'pkg02_hello_py'}
+[0.001316] (-) JobUnselected: {'identifier': 'py01_topic'}
+[0.001347] (-) JobUnselected: {'identifier': 'py02_service'}
+[0.001377] (-) JobUnselected: {'identifier': 'radar_pkg'}
+[0.001406] (-) JobUnselected: {'identifier': 'ssr_pkg'}
+[0.001436] (-) JobUnselected: {'identifier': 'vel_pkg'}
+[0.001466] (-) JobUnselected: {'identifier': 'wpr_simulation2'}
+[0.001499] (base_interfaces_demo) JobQueued: {'identifier': 'base_interfaces_demo', 'dependencies': OrderedDict()}
+[0.001535] (base_interfaces_demo) JobStarted: {'identifier': 'base_interfaces_demo'}
+[0.012867] (base_interfaces_demo) JobProgress: {'identifier': 'base_interfaces_demo', 'progress': 'cmake'}
+[0.013665] (base_interfaces_demo) JobProgress: {'identifier': 'base_interfaces_demo', 'progress': 'build'}
+[0.014841] (base_interfaces_demo) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/blizzard/ros2_ws/build/base_interfaces_demo', '--', '-j8', '-l8'], 'cwd': '/home/blizzard/ros2_ws/build/base_interfaces_demo', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('HTTPS_PROXY', 'http://127.0.0.1:7890/'), ('no_proxy', 'localhost,127.0.0.0/8,::1'), ('USER', 'blizzard'), ('LC_TIME', 'zh_CN.UTF-8'), ('all_proxy', 'socks://127.0.0.1:7890/'), ('XDG_SESSION_TYPE', 'x11'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/home/blizzard/ros2_ws/install/wpr_simulation2/lib:/home/blizzard/ros2_ws/install/base_interfaces_demo/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:'), ('HOME', '/home/blizzard'), ('DESKTOP_SESSION', 'ubuntu'), ('NO_PROXY', 'localhost,127.0.0.0/8,::1'), ('GAZEBO_MASTER_URI', 'http://localhost:11345'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('LC_MONETARY', 'zh_CN.UTF-8'), ('SYSTEMD_EXEC_PID', '3857'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('https_proxy', 'http://127.0.0.1:7890'), ('COLCON_PREFIX_PATH', '/home/blizzard/ros2_ws/install'), ('ROS_DISTRO', 'humble'), ('GTK_IM_MODULE', 'ibus'), ('LOGNAME', 'blizzard'), ('ALL_PROXY', 'socks://127.0.0.1:7890/'), ('http_proxy', 'http://127.0.0.1:7890'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'blizzard'), ('TERM', 'xterm-256color'), ('GAZEBO_MODEL_PATH', '/usr/share/gazebo-11/models:'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('WINDOWPATH', '2'), ('OGRE_RESOURCE_PATH', '/usr/lib/x86_64-linux-gnu/OGRE-1.9.0'), ('PATH', '/opt/ros/humble/bin:/home/blizzard/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/blizzard-Legion-Y7000-2019-PG0:@/tmp/.ICE-unix/1762,unix/blizzard-Legion-Y7000-2019-PG0:/tmp/.ICE-unix/1762'), ('XDG_MENU_PREFIX', 'gnome-'), ('LC_ADDRESS', 'zh_CN.UTF-8'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/a5cf2edd_5fa3_4f20_90ee_ecb82549f07c'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':1'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('LC_TELEPHONE', 'zh_CN.UTF-8'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/gdm/Xauthority'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('GNOME_TERMINAL_SERVICE', ':1.98'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/home/blizzard/ros2_ws/install/wpr_simulation2:/home/blizzard/ros2_ws/install/vel_pkg:/home/blizzard/ros2_ws/install/ssr_pkg:/home/blizzard/ros2_ws/install/radar_pkg:/home/blizzard/ros2_ws/install/pkg02_hello_py:/home/blizzard/ros2_ws/install/pkg01_helloworld:/home/blizzard/ros2_ws/install/map_pkg:/home/blizzard/ros2_ws/install/cpp07_exercise:/home/blizzard/ros2_ws/install/cpp01_topic:/home/blizzard/ros2_ws/install/base_interfaces_demo:/home/blizzard/ros2_ws/install/atr_pkg:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LC_NAME', 'zh_CN.UTF-8'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('LC_MEASUREMENT', 'zh_CN.UTF-8'), ('GPG_AGENT_INFO', '/run/user/1000/gnupg/S.gpg-agent:0:1'), ('GAZEBO_RESOURCE_PATH', '/usr/share/gazebo-11:'), ('LC_IDENTIFICATION', 'zh_CN.UTF-8'), ('GAZEBO_MODEL_DATABASE_URI', 'http://models.gazebosim.org'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/blizzard/ros2_ws/build/base_interfaces_demo'), ('LC_ALL', 'en_US.UTF-8'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('GAZEBO_PLUGIN_PATH', '/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/blizzard/ros2_ws/install/wpr_simulation2/local/lib/python3.10/dist-packages:/home/blizzard/ros2_ws/install/pkg02_hello_py/lib/python3.10/site-packages:/home/blizzard/ros2_ws/install/base_interfaces_demo/local/lib/python3.10/dist-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('HTTP_PROXY', 'http://127.0.0.1:7890/'), ('LC_NUMERIC', 'zh_CN.UTF-8'), ('LC_PAPER', 'zh_CN.UTF-8'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/home/blizzard/ros2_ws/install/wpr_simulation2:/home/blizzard/ros2_ws/install/vel_pkg:/home/blizzard/ros2_ws/install/ssr_pkg:/home/blizzard/ros2_ws/install/radar_pkg:/home/blizzard/ros2_ws/install/map_pkg:/home/blizzard/ros2_ws/install/cpp07_exercise:/home/blizzard/ros2_ws/install/cpp01_topic:/home/blizzard/ros2_ws/install/base_interfaces_demo:/home/blizzard/ros2_ws/install/pkg02_hello_py:/home/blizzard/ros2_ws/install/pkg01_helloworld:/home/blizzard/ros2_ws/install/atr_pkg:/opt/ros/humble')]), 'shell': False}
+[0.049740] (base_interfaces_demo) StdoutLine: {'line': b'-- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)\n'}
+[0.099538] (-) TimerEvent: {}
+[0.199897] (-) TimerEvent: {}
+[0.257564] (base_interfaces_demo) StdoutLine: {'line': b'-- Found rosidl_default_generators: 1.2.0 (/opt/ros/humble/share/rosidl_default_generators/cmake)\n'}
+[0.261386] (base_interfaces_demo) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[0.265785] (base_interfaces_demo) StdoutLine: {'line': b'-- Found rosidl_adapter: 3.1.7 (/opt/ros/humble/share/rosidl_adapter/cmake)\n'}
+[0.300054] (-) TimerEvent: {}
+[0.312410] (base_interfaces_demo) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[0.400143] (-) TimerEvent: {}
+[0.500432] (-) TimerEvent: {}
+[0.600770] (-) TimerEvent: {}
+[0.701080] (-) TimerEvent: {}
+[0.735250] (base_interfaces_demo) StdoutLine: {'line': b'-- Found ament_cmake_ros: 0.10.0 (/opt/ros/humble/share/ament_cmake_ros/cmake)\n'}
+[0.801181] (-) TimerEvent: {}
+[0.901524] (-) TimerEvent: {}
+[0.996926] (base_interfaces_demo) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[1.001642] (-) TimerEvent: {}
+[1.101960] (-) TimerEvent: {}
+[1.202310] (-) TimerEvent: {}
+[1.302622] (-) TimerEvent: {}
+[1.342614] (base_interfaces_demo) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[1.380052] (base_interfaces_demo) StdoutLine: {'line': b'-- Found python_cmake_module: 0.10.0 (/opt/ros/humble/share/python_cmake_module/cmake)\n'}
+[1.402757] (-) TimerEvent: {}
+[1.417244] (base_interfaces_demo) StdoutLine: {'line': b'-- Using PYTHON_EXECUTABLE: /usr/bin/python3\n'}
+[1.417519] (base_interfaces_demo) StdoutLine: {'line': b'-- Using PYTHON_INCLUDE_DIRS: /usr/include/python3.10\n'}
+[1.417670] (base_interfaces_demo) StdoutLine: {'line': b'-- Using PYTHON_LIBRARIES: /usr/lib/x86_64-linux-gnu/libpython3.10.so\n'}
+[1.436971] (base_interfaces_demo) StdoutLine: {'line': b'-- Found ament_lint_auto: 0.12.14 (/opt/ros/humble/share/ament_lint_auto/cmake)\n'}
+[1.452277] (base_interfaces_demo) StdoutLine: {'line': b"-- Added test 'lint_cmake' to check CMake code style\n"}
+[1.454342] (base_interfaces_demo) StdoutLine: {'line': b"-- Added test 'xmllint' to check XML markup files\n"}
+[1.457923] (base_interfaces_demo) StdoutLine: {'line': b'-- Configuring done\n'}
+[1.502895] (-) TimerEvent: {}
+[1.518047] (base_interfaces_demo) StdoutLine: {'line': b'-- Generating done\n'}
+[1.535770] (base_interfaces_demo) StdoutLine: {'line': b'-- Build files have been written to: /home/blizzard/ros2_ws/build/base_interfaces_demo\n'}
+[1.573871] (base_interfaces_demo) StdoutLine: {'line': b'[  2%] \x1b[34m\x1b[1mGenerating C code for ROS interfaces\x1b[0m\n'}
+[1.592040] (base_interfaces_demo) StdoutLine: {'line': b'[  5%] \x1b[34m\x1b[1mGenerating C++ code for ROS interfaces\x1b[0m\n'}
+[1.603035] (-) TimerEvent: {}
+[1.604509] (base_interfaces_demo) StdoutLine: {'line': b'[  5%] Built target ament_cmake_python_copy_base_interfaces_demo\n'}
+[1.703140] (-) TimerEvent: {}
+[1.803495] (-) TimerEvent: {}
+[1.903859] (-) TimerEvent: {}
+[2.004247] (-) TimerEvent: {}
+[2.104598] (-) TimerEvent: {}
+[2.139098] (base_interfaces_demo) StdoutLine: {'line': b'running egg_info\n'}
+[2.140765] (base_interfaces_demo) StdoutLine: {'line': b'writing base_interfaces_demo.egg-info/PKG-INFO\n'}
+[2.141214] (base_interfaces_demo) StdoutLine: {'line': b'writing dependency_links to base_interfaces_demo.egg-info/dependency_links.txt\n'}
+[2.141555] (base_interfaces_demo) StdoutLine: {'line': b'writing top-level names to base_interfaces_demo.egg-info/top_level.txt\n'}
+[2.143435] (base_interfaces_demo) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target base_interfaces_demo__rosidl_generator_c\x1b[0m\n'}
+[2.147532] (base_interfaces_demo) StdoutLine: {'line': b"reading manifest file 'base_interfaces_demo.egg-info/SOURCES.txt'\n"}
+[2.148949] (base_interfaces_demo) StdoutLine: {'line': b"writing manifest file 'base_interfaces_demo.egg-info/SOURCES.txt'\n"}
+[2.160288] (base_interfaces_demo) StdoutLine: {'line': b'[ 10%] \x1b[32mBuilding C object CMakeFiles/base_interfaces_demo__rosidl_generator_c.dir/rosidl_generator_c/base_interfaces_demo/msg/detail/student__functions.c.o\x1b[0m\n'}
+[2.160529] (base_interfaces_demo) StdoutLine: {'line': b'[ 10%] \x1b[32mBuilding C object CMakeFiles/base_interfaces_demo__rosidl_generator_c.dir/rosidl_generator_c/base_interfaces_demo/srv/detail/add_ints__functions.c.o\x1b[0m\n'}
+[2.204779] (-) TimerEvent: {}
+[2.205705] (base_interfaces_demo) StdoutLine: {'line': b'[ 10%] Built target ament_cmake_python_build_base_interfaces_demo_egg\n'}
+[2.218823] (base_interfaces_demo) StdoutLine: {'line': b'[ 10%] Built target base_interfaces_demo__cpp\n'}
+[2.233553] (base_interfaces_demo) StdoutLine: {'line': b'[ 12%] \x1b[34m\x1b[1mGenerating C++ introspection for ROS interfaces\x1b[0m\n'}
+[2.234377] (base_interfaces_demo) StdoutLine: {'line': b'[ 15%] \x1b[34m\x1b[1mGenerating C++ type support dispatch for ROS interfaces\x1b[0m\n'}
+[2.237103] (base_interfaces_demo) StdoutLine: {'line': b'[ 17%] \x1b[34m\x1b[1mGenerating C++ type support for eProsima Fast-RTPS\x1b[0m\n'}
+[2.262983] (base_interfaces_demo) StdoutLine: {'line': b'[ 20%] \x1b[32m\x1b[1mLinking C shared library libbase_interfaces_demo__rosidl_generator_c.so\x1b[0m\n'}
+[2.304890] (-) TimerEvent: {}
+[2.317036] (base_interfaces_demo) StdoutLine: {'line': b'[ 20%] Built target base_interfaces_demo__rosidl_generator_c\n'}
+[2.336727] (base_interfaces_demo) StdoutLine: {'line': b'[ 25%] \x1b[34m\x1b[1mGenerating C type support dispatch for ROS interfaces\x1b[0m\n'}
+[2.337048] (base_interfaces_demo) StdoutLine: {'line': b'[ 25%] \x1b[34m\x1b[1mGenerating C type support for eProsima Fast-RTPS\x1b[0m\n'}
+[2.338697] (base_interfaces_demo) StdoutLine: {'line': b'[ 28%] \x1b[34m\x1b[1mGenerating C introspection for ROS interfaces\x1b[0m\n'}
+[2.405026] (-) TimerEvent: {}
+[2.505641] (-) TimerEvent: {}
+[2.606080] (-) TimerEvent: {}
+[2.706461] (-) TimerEvent: {}
+[2.808037] (-) TimerEvent: {}
+[2.817266] (base_interfaces_demo) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target base_interfaces_demo__rosidl_typesupport_cpp\x1b[0m\n'}
+[2.844162] (base_interfaces_demo) StdoutLine: {'line': b'[ 30%] \x1b[32mBuilding CXX object CMakeFiles/base_interfaces_demo__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/base_interfaces_demo/srv/add_ints__type_support.cpp.o\x1b[0m\n'}
+[2.850225] (base_interfaces_demo) StdoutLine: {'line': b'[ 33%] \x1b[32mBuilding CXX object CMakeFiles/base_interfaces_demo__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/base_interfaces_demo/msg/student__type_support.cpp.o\x1b[0m\n'}
+[2.877556] (base_interfaces_demo) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target base_interfaces_demo__rosidl_typesupport_c\x1b[0m\n'}
+[2.903882] (base_interfaces_demo) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target base_interfaces_demo__rosidl_typesupport_introspection_cpp\x1b[0m\n'}
+[2.909036] (-) TimerEvent: {}
+[2.911081] (base_interfaces_demo) StdoutLine: {'line': b'[ 35%] \x1b[32mBuilding CXX object CMakeFiles/base_interfaces_demo__rosidl_typesupport_c.dir/rosidl_typesupport_c/base_interfaces_demo/srv/add_ints__type_support.cpp.o\x1b[0m\n'}
+[2.912516] (base_interfaces_demo) StdoutLine: {'line': b'[ 38%] \x1b[32mBuilding CXX object CMakeFiles/base_interfaces_demo__rosidl_typesupport_c.dir/rosidl_typesupport_c/base_interfaces_demo/msg/student__type_support.cpp.o\x1b[0m\n'}
+[2.937500] (base_interfaces_demo) StdoutLine: {'line': b'[ 41%] \x1b[32mBuilding CXX object CMakeFiles/base_interfaces_demo__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/base_interfaces_demo/msg/detail/student__type_support.cpp.o\x1b[0m\n'}
+[2.979309] (base_interfaces_demo) StdoutLine: {'line': b'[ 43%] \x1b[32mBuilding CXX object CMakeFiles/base_interfaces_demo__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/base_interfaces_demo/srv/detail/add_ints__type_support.cpp.o\x1b[0m\n'}
+[2.993387] (base_interfaces_demo) StdoutLine: {'line': b'[ 46%] \x1b[32m\x1b[1mLinking CXX shared library libbase_interfaces_demo__rosidl_typesupport_c.so\x1b[0m\n'}
+[2.996227] (base_interfaces_demo) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target base_interfaces_demo__rosidl_typesupport_fastrtps_cpp\x1b[0m\n'}
+[3.012044] (-) TimerEvent: {}
+[3.023724] (base_interfaces_demo) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target base_interfaces_demo__rosidl_typesupport_introspection_c\x1b[0m\n'}
+[3.034028] (base_interfaces_demo) StdoutLine: {'line': b'[ 48%] \x1b[32mBuilding CXX object CMakeFiles/base_interfaces_demo__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/base_interfaces_demo/msg/detail/dds_fastrtps/student__type_support.cpp.o\x1b[0m\n'}
+[3.052651] (base_interfaces_demo) StdoutLine: {'line': b'[ 51%] \x1b[32mBuilding C object CMakeFiles/base_interfaces_demo__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/base_interfaces_demo/msg/detail/student__type_support.c.o\x1b[0m\n'}
+[3.096036] (base_interfaces_demo) StdoutLine: {'line': b'[ 51%] Built target base_interfaces_demo__rosidl_typesupport_c\n'}
+[3.110131] (base_interfaces_demo) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target base_interfaces_demo__rosidl_typesupport_fastrtps_c\x1b[0m\n'}
+[3.111651] (base_interfaces_demo) StdoutLine: {'line': b'[ 53%] \x1b[32mBuilding C object CMakeFiles/base_interfaces_demo__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/base_interfaces_demo/srv/detail/add_ints__type_support.c.o\x1b[0m\n'}
+[3.112122] (-) TimerEvent: {}
+[3.134554] (base_interfaces_demo) StdoutLine: {'line': b'[ 56%] \x1b[32mBuilding CXX object CMakeFiles/base_interfaces_demo__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/base_interfaces_demo/srv/detail/dds_fastrtps/add_ints__type_support.cpp.o\x1b[0m\n'}
+[3.135561] (base_interfaces_demo) StdoutLine: {'line': b'[ 58%] \x1b[32mBuilding CXX object CMakeFiles/base_interfaces_demo__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/base_interfaces_demo/msg/detail/student__type_support_c.cpp.o\x1b[0m\n'}
+[3.188938] (base_interfaces_demo) StdoutLine: {'line': b'[ 61%] \x1b[32m\x1b[1mLinking C shared library libbase_interfaces_demo__rosidl_typesupport_introspection_c.so\x1b[0m\n'}
+[3.214409] (-) TimerEvent: {}
+[3.255066] (base_interfaces_demo) StdoutLine: {'line': b'[ 61%] Built target base_interfaces_demo__rosidl_typesupport_introspection_c\n'}
+[3.274788] (base_interfaces_demo) StdoutLine: {'line': b'[ 64%] \x1b[32mBuilding CXX object CMakeFiles/base_interfaces_demo__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/base_interfaces_demo/srv/detail/add_ints__type_support_c.cpp.o\x1b[0m\n'}
+[3.314165] (-) TimerEvent: {}
+[3.414749] (-) TimerEvent: {}
+[3.515752] (-) TimerEvent: {}
+[3.615788] (base_interfaces_demo) StdoutLine: {'line': b'[ 66%] \x1b[32m\x1b[1mLinking CXX shared library libbase_interfaces_demo__rosidl_typesupport_cpp.so\x1b[0m\n'}
+[3.616117] (-) TimerEvent: {}
+[3.718303] (-) TimerEvent: {}
+[3.730763] (base_interfaces_demo) StdoutLine: {'line': b'[ 66%] Built target base_interfaces_demo__rosidl_typesupport_cpp\n'}
+[3.818849] (-) TimerEvent: {}
+[3.920536] (-) TimerEvent: {}
+[4.021392] (-) TimerEvent: {}
+[4.075650] (base_interfaces_demo) StdoutLine: {'line': b'[ 69%] \x1b[32m\x1b[1mLinking CXX shared library libbase_interfaces_demo__rosidl_typesupport_introspection_cpp.so\x1b[0m\n'}
+[4.117016] (base_interfaces_demo) StdoutLine: {'line': b'[ 71%] \x1b[32m\x1b[1mLinking CXX shared library libbase_interfaces_demo__rosidl_typesupport_fastrtps_c.so\x1b[0m\n'}
+[4.121522] (-) TimerEvent: {}
+[4.186792] (base_interfaces_demo) StdoutLine: {'line': b'[ 71%] Built target base_interfaces_demo__rosidl_typesupport_introspection_cpp\n'}
+[4.221647] (-) TimerEvent: {}
+[4.242812] (base_interfaces_demo) StdoutLine: {'line': b'[ 71%] Built target base_interfaces_demo__rosidl_typesupport_fastrtps_c\n'}
+[4.247144] (base_interfaces_demo) StdoutLine: {'line': b'[ 74%] \x1b[32m\x1b[1mLinking CXX shared library libbase_interfaces_demo__rosidl_typesupport_fastrtps_cpp.so\x1b[0m\n'}
+[4.321750] (-) TimerEvent: {}
+[4.357397] (base_interfaces_demo) StdoutLine: {'line': b'[ 74%] Built target base_interfaces_demo__rosidl_typesupport_fastrtps_cpp\n'}
+[4.384633] (base_interfaces_demo) StdoutLine: {'line': b'[ 74%] Built target base_interfaces_demo\n'}
+[4.413225] (base_interfaces_demo) StdoutLine: {'line': b'[ 76%] \x1b[34m\x1b[1mGenerating Python code for ROS interfaces\x1b[0m\n'}
+[4.421876] (-) TimerEvent: {}
+[4.522176] (-) TimerEvent: {}
+[4.622494] (-) TimerEvent: {}
+[4.722828] (-) TimerEvent: {}
+[4.823172] (-) TimerEvent: {}
+[4.923510] (-) TimerEvent: {}
+[5.023798] (-) TimerEvent: {}
+[5.124148] (-) TimerEvent: {}
+[5.169664] (base_interfaces_demo) StdoutLine: {'line': b'[ 76%] Built target base_interfaces_demo__py\n'}
+[5.183911] (base_interfaces_demo) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target base_interfaces_demo__rosidl_generator_py\x1b[0m\n'}
+[5.200962] (base_interfaces_demo) StdoutLine: {'line': b'[ 82%] \x1b[32mBuilding C object CMakeFiles/base_interfaces_demo__rosidl_generator_py.dir/rosidl_generator_py/base_interfaces_demo/msg/_student_s.c.o\x1b[0m\n'}
+[5.201257] (base_interfaces_demo) StdoutLine: {'line': b'[ 82%] \x1b[32mBuilding C object CMakeFiles/base_interfaces_demo__rosidl_generator_py.dir/rosidl_generator_py/base_interfaces_demo/srv/_add_ints_s.c.o\x1b[0m\n'}
+[5.224284] (-) TimerEvent: {}
+[5.324650] (-) TimerEvent: {}
+[5.354215] (base_interfaces_demo) StdoutLine: {'line': b'[ 84%] \x1b[32m\x1b[1mLinking C shared library rosidl_generator_py/base_interfaces_demo/libbase_interfaces_demo__rosidl_generator_py.so\x1b[0m\n'}
+[5.410878] (base_interfaces_demo) StdoutLine: {'line': b'[ 84%] Built target base_interfaces_demo__rosidl_generator_py\n'}
+[5.424790] (base_interfaces_demo) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target base_interfaces_demo__rosidl_typesupport_introspection_c__pyext\x1b[0m\n'}
+[5.425222] (-) TimerEvent: {}
+[5.425414] (base_interfaces_demo) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target base_interfaces_demo__rosidl_typesupport_c__pyext\x1b[0m\n'}
+[5.425579] (base_interfaces_demo) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target base_interfaces_demo__rosidl_typesupport_fastrtps_c__pyext\x1b[0m\n'}
+[5.444476] (base_interfaces_demo) StdoutLine: {'line': b'[ 87%] \x1b[32mBuilding C object CMakeFiles/base_interfaces_demo__rosidl_typesupport_c__pyext.dir/rosidl_generator_py/base_interfaces_demo/_base_interfaces_demo_s.ep.rosidl_typesupport_c.c.o\x1b[0m\n'}
+[5.444859] (base_interfaces_demo) StdoutLine: {'line': b'[ 89%] \x1b[32mBuilding C object CMakeFiles/base_interfaces_demo__rosidl_typesupport_introspection_c__pyext.dir/rosidl_generator_py/base_interfaces_demo/_base_interfaces_demo_s.ep.rosidl_typesupport_introspection_c.c.o\x1b[0m\n'}
+[5.449239] (base_interfaces_demo) StdoutLine: {'line': b'[ 92%] \x1b[32mBuilding C object CMakeFiles/base_interfaces_demo__rosidl_typesupport_fastrtps_c__pyext.dir/rosidl_generator_py/base_interfaces_demo/_base_interfaces_demo_s.ep.rosidl_typesupport_fastrtps_c.c.o\x1b[0m\n'}
+[5.530480] (-) TimerEvent: {}
+[5.616773] (base_interfaces_demo) StdoutLine: {'line': b'[ 94%] \x1b[32m\x1b[1mLinking C shared library rosidl_generator_py/base_interfaces_demo/base_interfaces_demo_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so\x1b[0m\n'}
+[5.630604] (-) TimerEvent: {}
+[5.662193] (base_interfaces_demo) StdoutLine: {'line': b'[ 97%] \x1b[32m\x1b[1mLinking C shared library rosidl_generator_py/base_interfaces_demo/base_interfaces_demo_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so\x1b[0m\n'}
+[5.671871] (base_interfaces_demo) StdoutLine: {'line': b'[100%] \x1b[32m\x1b[1mLinking C shared library rosidl_generator_py/base_interfaces_demo/base_interfaces_demo_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so\x1b[0m\n'}
+[5.672300] (base_interfaces_demo) StdoutLine: {'line': b'[100%] Built target base_interfaces_demo__rosidl_typesupport_introspection_c__pyext\n'}
+[5.717738] (base_interfaces_demo) StdoutLine: {'line': b'[100%] Built target base_interfaces_demo__rosidl_typesupport_c__pyext\n'}
+[5.727095] (base_interfaces_demo) StdoutLine: {'line': b'[100%] Built target base_interfaces_demo__rosidl_typesupport_fastrtps_c__pyext\n'}
+[5.730715] (-) TimerEvent: {}
+[5.745397] (base_interfaces_demo) CommandEnded: {'returncode': 0}
+[5.746850] (base_interfaces_demo) JobProgress: {'identifier': 'base_interfaces_demo', 'progress': 'install'}
+[5.759551] (base_interfaces_demo) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/blizzard/ros2_ws/build/base_interfaces_demo'], 'cwd': '/home/blizzard/ros2_ws/build/base_interfaces_demo', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('HTTPS_PROXY', 'http://127.0.0.1:7890/'), ('no_proxy', 'localhost,127.0.0.0/8,::1'), ('USER', 'blizzard'), ('LC_TIME', 'zh_CN.UTF-8'), ('all_proxy', 'socks://127.0.0.1:7890/'), ('XDG_SESSION_TYPE', 'x11'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/home/blizzard/ros2_ws/install/wpr_simulation2/lib:/home/blizzard/ros2_ws/install/base_interfaces_demo/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:'), ('HOME', '/home/blizzard'), ('DESKTOP_SESSION', 'ubuntu'), ('NO_PROXY', 'localhost,127.0.0.0/8,::1'), ('GAZEBO_MASTER_URI', 'http://localhost:11345'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('LC_MONETARY', 'zh_CN.UTF-8'), ('SYSTEMD_EXEC_PID', '3857'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('https_proxy', 'http://127.0.0.1:7890'), ('COLCON_PREFIX_PATH', '/home/blizzard/ros2_ws/install'), ('ROS_DISTRO', 'humble'), ('GTK_IM_MODULE', 'ibus'), ('LOGNAME', 'blizzard'), ('ALL_PROXY', 'socks://127.0.0.1:7890/'), ('http_proxy', 'http://127.0.0.1:7890'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'blizzard'), ('TERM', 'xterm-256color'), ('GAZEBO_MODEL_PATH', '/usr/share/gazebo-11/models:'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('WINDOWPATH', '2'), ('OGRE_RESOURCE_PATH', '/usr/lib/x86_64-linux-gnu/OGRE-1.9.0'), ('PATH', '/opt/ros/humble/bin:/home/blizzard/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/blizzard-Legion-Y7000-2019-PG0:@/tmp/.ICE-unix/1762,unix/blizzard-Legion-Y7000-2019-PG0:/tmp/.ICE-unix/1762'), ('XDG_MENU_PREFIX', 'gnome-'), ('LC_ADDRESS', 'zh_CN.UTF-8'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/a5cf2edd_5fa3_4f20_90ee_ecb82549f07c'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':1'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('LC_TELEPHONE', 'zh_CN.UTF-8'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/gdm/Xauthority'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('GNOME_TERMINAL_SERVICE', ':1.98'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/home/blizzard/ros2_ws/install/wpr_simulation2:/home/blizzard/ros2_ws/install/vel_pkg:/home/blizzard/ros2_ws/install/ssr_pkg:/home/blizzard/ros2_ws/install/radar_pkg:/home/blizzard/ros2_ws/install/pkg02_hello_py:/home/blizzard/ros2_ws/install/pkg01_helloworld:/home/blizzard/ros2_ws/install/map_pkg:/home/blizzard/ros2_ws/install/cpp07_exercise:/home/blizzard/ros2_ws/install/cpp01_topic:/home/blizzard/ros2_ws/install/base_interfaces_demo:/home/blizzard/ros2_ws/install/atr_pkg:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LC_NAME', 'zh_CN.UTF-8'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('LC_MEASUREMENT', 'zh_CN.UTF-8'), ('GPG_AGENT_INFO', '/run/user/1000/gnupg/S.gpg-agent:0:1'), ('GAZEBO_RESOURCE_PATH', '/usr/share/gazebo-11:'), ('LC_IDENTIFICATION', 'zh_CN.UTF-8'), ('GAZEBO_MODEL_DATABASE_URI', 'http://models.gazebosim.org'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/blizzard/ros2_ws/build/base_interfaces_demo'), ('LC_ALL', 'en_US.UTF-8'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('GAZEBO_PLUGIN_PATH', '/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/blizzard/ros2_ws/install/wpr_simulation2/local/lib/python3.10/dist-packages:/home/blizzard/ros2_ws/install/pkg02_hello_py/lib/python3.10/site-packages:/home/blizzard/ros2_ws/install/base_interfaces_demo/local/lib/python3.10/dist-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('HTTP_PROXY', 'http://127.0.0.1:7890/'), ('LC_NUMERIC', 'zh_CN.UTF-8'), ('LC_PAPER', 'zh_CN.UTF-8'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/home/blizzard/ros2_ws/install/wpr_simulation2:/home/blizzard/ros2_ws/install/vel_pkg:/home/blizzard/ros2_ws/install/ssr_pkg:/home/blizzard/ros2_ws/install/radar_pkg:/home/blizzard/ros2_ws/install/map_pkg:/home/blizzard/ros2_ws/install/cpp07_exercise:/home/blizzard/ros2_ws/install/cpp01_topic:/home/blizzard/ros2_ws/install/base_interfaces_demo:/home/blizzard/ros2_ws/install/pkg02_hello_py:/home/blizzard/ros2_ws/install/pkg01_helloworld:/home/blizzard/ros2_ws/install/atr_pkg:/opt/ros/humble')]), 'shell': False}
+[5.770821] (base_interfaces_demo) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[5.771141] (base_interfaces_demo) StdoutLine: {'line': b'-- Installing: /home/blizzard/ros2_ws/install/base_interfaces_demo/share/ament_index/resource_index/rosidl_interfaces/base_interfaces_demo\n'}
+[5.771394] (base_interfaces_demo) StdoutLine: {'line': b'-- Up-to-date: /home/blizzard/ros2_ws/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo\n'}
+[5.771569] (base_interfaces_demo) StdoutLine: {'line': b'-- Up-to-date: /home/blizzard/ros2_ws/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo/msg\n'}
+[5.771734] (base_interfaces_demo) StdoutLine: {'line': b'-- Installing: /home/blizzard/ros2_ws/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo/msg/student.h\n'}
+[5.772137] (base_interfaces_demo) StdoutLine: {'line': b'-- Up-to-date: /home/blizzard/ros2_ws/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo/msg/detail\n'}
+[5.772459] (base_interfaces_demo) StdoutLine: {'line': b'-- Installing: /home/blizzard/ros2_ws/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo/msg/detail/student__type_support.h\n'}
+[5.772700] (base_interfaces_demo) StdoutLine: {'line': b'-- Installing: /home/blizzard/ros2_ws/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo/msg/detail/student__functions.c\n'}
+[5.772852] (base_interfaces_demo) StdoutLine: {'line': b'-- Installing: /home/blizzard/ros2_ws/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo/msg/detail/student__struct.h\n'}
+[5.772972] (base_interfaces_demo) StdoutLine: {'line': b'-- Installing: /home/blizzard/ros2_ws/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo/msg/detail/student__functions.h\n'}
+[5.773150] (base_interfaces_demo) StdoutLine: {'line': b'-- Up-to-date: /home/blizzard/ros2_ws/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo/msg/rosidl_generator_c__visibility_control.h\n'}
+[5.773239] (base_interfaces_demo) StdoutLine: {'line': b'-- Installing: /home/blizzard/ros2_ws/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo/srv\n'}
+[5.773322] (base_interfaces_demo) StdoutLine: {'line': b'-- Installing: /home/blizzard/ros2_ws/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo/srv/detail\n'}
+[5.773403] (base_interfaces_demo) StdoutLine: {'line': b'-- Installing: /home/blizzard/ros2_ws/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo/srv/detail/add_ints__struct.h\n'}
+[5.773493] (base_interfaces_demo) StdoutLine: {'line': b'-- Installing: /home/blizzard/ros2_ws/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo/srv/detail/add_ints__type_support.h\n'}
+[5.773581] (base_interfaces_demo) StdoutLine: {'line': b'-- Installing: /home/blizzard/ros2_ws/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo/srv/detail/add_ints__functions.c\n'}
+[5.773667] (base_interfaces_demo) StdoutLine: {'line': b'-- Installing: /home/blizzard/ros2_ws/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo/srv/detail/add_ints__functions.h\n'}
+[5.773754] (base_interfaces_demo) StdoutLine: {'line': b'-- Installing: /home/blizzard/ros2_ws/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo/srv/add_ints.h\n'}
+[5.773841] (base_interfaces_demo) StdoutLine: {'line': b'-- Up-to-date: /home/blizzard/ros2_ws/install/base_interfaces_demo/share/base_interfaces_demo/environment/library_path.sh\n'}
+[5.773934] (base_interfaces_demo) StdoutLine: {'line': b'-- Installing: /home/blizzard/ros2_ws/install/base_interfaces_demo/share/base_interfaces_demo/environment/library_path.dsv\n'}
+[5.774133] (base_interfaces_demo) StdoutLine: {'line': b'-- Installing: /home/blizzard/ros2_ws/install/base_interfaces_demo/lib/libbase_interfaces_demo__rosidl_generator_c.so\n'}
+[5.774309] (base_interfaces_demo) StdoutLine: {'line': b'-- Set runtime path of "/home/blizzard/ros2_ws/install/base_interfaces_demo/lib/libbase_interfaces_demo__rosidl_generator_c.so" to ""\n'}
+[5.774392] (base_interfaces_demo) StdoutLine: {'line': b'-- Up-to-date: /home/blizzard/ros2_ws/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo\n'}
+[5.774472] (base_interfaces_demo) StdoutLine: {'line': b'-- Up-to-date: /home/blizzard/ros2_ws/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo/msg\n'}
+[5.774563] (base_interfaces_demo) StdoutLine: {'line': b'-- Up-to-date: /home/blizzard/ros2_ws/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo/msg/detail\n'}
+[5.774650] (base_interfaces_demo) StdoutLine: {'line': b'-- Installing: /home/blizzard/ros2_ws/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo/msg/detail/student__rosidl_typesupport_fastrtps_c.h\n'}
+[5.774737] (base_interfaces_demo) StdoutLine: {'line': b'-- Up-to-date: /home/blizzard/ros2_ws/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo/msg/rosidl_typesupport_fastrtps_c__visibility_control.h\n'}
+[5.774823] (base_interfaces_demo) StdoutLine: {'line': b'-- Up-to-date: /home/blizzard/ros2_ws/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo/srv\n'}
+[5.774934] (base_interfaces_demo) StdoutLine: {'line': b'-- Up-to-date: /home/blizzard/ros2_ws/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo/srv/detail\n'}
+[5.775040] (base_interfaces_demo) StdoutLine: {'line': b'-- Installing: /home/blizzard/ros2_ws/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo/srv/detail/add_ints__rosidl_typesupport_fastrtps_c.h\n'}
+[5.775137] (base_interfaces_demo) StdoutLine: {'line': b'-- Installing: /home/blizzard/ros2_ws/install/base_interfaces_demo/lib/libbase_interfaces_demo__rosidl_typesupport_fastrtps_c.so\n'}
+[5.775285] (base_interfaces_demo) StdoutLine: {'line': b'-- Set runtime path of "/home/blizzard/ros2_ws/install/base_interfaces_demo/lib/libbase_interfaces_demo__rosidl_typesupport_fastrtps_c.so" to ""\n'}
+[5.775517] (base_interfaces_demo) StdoutLine: {'line': b'-- Up-to-date: /home/blizzard/ros2_ws/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo\n'}
+[5.775621] (base_interfaces_demo) StdoutLine: {'line': b'-- Up-to-date: /home/blizzard/ros2_ws/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo/msg\n'}
+[5.775757] (base_interfaces_demo) StdoutLine: {'line': b'-- Up-to-date: /home/blizzard/ros2_ws/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo/msg/rosidl_typesupport_introspection_c__visibility_control.h\n'}
+[5.775960] (base_interfaces_demo) StdoutLine: {'line': b'-- Up-to-date: /home/blizzard/ros2_ws/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo/msg/detail\n'}
+[5.776080] (base_interfaces_demo) StdoutLine: {'line': b'-- Installing: /home/blizzard/ros2_ws/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo/msg/detail/student__rosidl_typesupport_introspection_c.h\n'}
+[5.776177] (base_interfaces_demo) StdoutLine: {'line': b'-- Installing: /home/blizzard/ros2_ws/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo/msg/detail/student__type_support.c\n'}
+[5.776323] (base_interfaces_demo) StdoutLine: {'line': b'-- Up-to-date: /home/blizzard/ros2_ws/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo/srv\n'}
+[5.776470] (base_interfaces_demo) StdoutLine: {'line': b'-- Up-to-date: /home/blizzard/ros2_ws/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo/srv/detail\n'}
+[5.776677] (base_interfaces_demo) StdoutLine: {'line': b'-- Installing: /home/blizzard/ros2_ws/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo/srv/detail/add_ints__rosidl_typesupport_introspection_c.h\n'}
+[5.776897] (base_interfaces_demo) StdoutLine: {'line': b'-- Installing: /home/blizzard/ros2_ws/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo/srv/detail/add_ints__type_support.c\n'}
+[5.777034] (base_interfaces_demo) StdoutLine: {'line': b'-- Installing: /home/blizzard/ros2_ws/install/base_interfaces_demo/lib/libbase_interfaces_demo__rosidl_typesupport_introspection_c.so\n'}
+[5.777262] (base_interfaces_demo) StdoutLine: {'line': b'-- Set runtime path of "/home/blizzard/ros2_ws/install/base_interfaces_demo/lib/libbase_interfaces_demo__rosidl_typesupport_introspection_c.so" to ""\n'}
+[5.777965] (base_interfaces_demo) StdoutLine: {'line': b'-- Installing: /home/blizzard/ros2_ws/install/base_interfaces_demo/lib/libbase_interfaces_demo__rosidl_typesupport_c.so\n'}
+[5.778238] (base_interfaces_demo) StdoutLine: {'line': b'-- Set runtime path of "/home/blizzard/ros2_ws/install/base_interfaces_demo/lib/libbase_interfaces_demo__rosidl_typesupport_c.so" to ""\n'}
+[5.778467] (base_interfaces_demo) StdoutLine: {'line': b'-- Up-to-date: /home/blizzard/ros2_ws/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo\n'}
+[5.778591] (base_interfaces_demo) StdoutLine: {'line': b'-- Up-to-date: /home/blizzard/ros2_ws/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo/msg\n'}
+[5.778750] (base_interfaces_demo) StdoutLine: {'line': b'-- Up-to-date: /home/blizzard/ros2_ws/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo/msg/detail\n'}
+[5.778877] (base_interfaces_demo) StdoutLine: {'line': b'-- Installing: /home/blizzard/ros2_ws/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo/msg/detail/student__type_support.hpp\n'}
+[5.779062] (base_interfaces_demo) StdoutLine: {'line': b'-- Installing: /home/blizzard/ros2_ws/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo/msg/detail/student__traits.hpp\n'}
+[5.779258] (base_interfaces_demo) StdoutLine: {'line': b'-- Installing: /home/blizzard/ros2_ws/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo/msg/detail/student__struct.hpp\n'}
+[5.779378] (base_interfaces_demo) StdoutLine: {'line': b'-- Installing: /home/blizzard/ros2_ws/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo/msg/detail/student__builder.hpp\n'}
+[5.779493] (base_interfaces_demo) StdoutLine: {'line': b'-- Installing: /home/blizzard/ros2_ws/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo/msg/student.hpp\n'}
+[5.779663] (base_interfaces_demo) StdoutLine: {'line': b'-- Up-to-date: /home/blizzard/ros2_ws/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo/msg/rosidl_generator_cpp__visibility_control.hpp\n'}
+[5.779867] (base_interfaces_demo) StdoutLine: {'line': b'-- Up-to-date: /home/blizzard/ros2_ws/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo/srv\n'}
+[5.779999] (base_interfaces_demo) StdoutLine: {'line': b'-- Up-to-date: /home/blizzard/ros2_ws/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo/srv/detail\n'}
+[5.780133] (base_interfaces_demo) StdoutLine: {'line': b'-- Installing: /home/blizzard/ros2_ws/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo/srv/detail/add_ints__struct.hpp\n'}
+[5.780235] (base_interfaces_demo) StdoutLine: {'line': b'-- Installing: /home/blizzard/ros2_ws/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo/srv/detail/add_ints__builder.hpp\n'}
+[5.780331] (base_interfaces_demo) StdoutLine: {'line': b'-- Installing: /home/blizzard/ros2_ws/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo/srv/detail/add_ints__type_support.hpp\n'}
+[5.780450] (base_interfaces_demo) StdoutLine: {'line': b'-- Installing: /home/blizzard/ros2_ws/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo/srv/detail/add_ints__traits.hpp\n'}
+[5.780652] (base_interfaces_demo) StdoutLine: {'line': b'-- Installing: /home/blizzard/ros2_ws/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo/srv/add_ints.hpp\n'}
+[5.780879] (base_interfaces_demo) StdoutLine: {'line': b'-- Up-to-date: /home/blizzard/ros2_ws/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo\n'}
+[5.780983] (base_interfaces_demo) StdoutLine: {'line': b'-- Up-to-date: /home/blizzard/ros2_ws/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo/msg\n'}
+[5.781078] (base_interfaces_demo) StdoutLine: {'line': b'-- Up-to-date: /home/blizzard/ros2_ws/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo/msg/detail\n'}
+[5.781167] (base_interfaces_demo) StdoutLine: {'line': b'-- Installing: /home/blizzard/ros2_ws/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo/msg/detail/student__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[5.781257] (base_interfaces_demo) StdoutLine: {'line': b'-- Up-to-date: /home/blizzard/ros2_ws/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo/msg/detail/dds_fastrtps\n'}
+[5.781345] (base_interfaces_demo) StdoutLine: {'line': b'-- Up-to-date: /home/blizzard/ros2_ws/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h\n'}
+[5.781472] (base_interfaces_demo) StdoutLine: {'line': b'-- Up-to-date: /home/blizzard/ros2_ws/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo/srv\n'}
+[5.781559] (base_interfaces_demo) StdoutLine: {'line': b'-- Up-to-date: /home/blizzard/ros2_ws/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo/srv/detail\n'}
+[5.781646] (base_interfaces_demo) StdoutLine: {'line': b'-- Installing: /home/blizzard/ros2_ws/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo/srv/detail/dds_fastrtps\n'}
+[5.781734] (base_interfaces_demo) StdoutLine: {'line': b'-- Installing: /home/blizzard/ros2_ws/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo/srv/detail/add_ints__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[5.781822] (base_interfaces_demo) StdoutLine: {'line': b'-- Installing: /home/blizzard/ros2_ws/install/base_interfaces_demo/lib/libbase_interfaces_demo__rosidl_typesupport_fastrtps_cpp.so\n'}
+[5.781946] (base_interfaces_demo) StdoutLine: {'line': b'-- Set runtime path of "/home/blizzard/ros2_ws/install/base_interfaces_demo/lib/libbase_interfaces_demo__rosidl_typesupport_fastrtps_cpp.so" to ""\n'}
+[5.782119] (base_interfaces_demo) StdoutLine: {'line': b'-- Up-to-date: /home/blizzard/ros2_ws/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo\n'}
+[5.782207] (base_interfaces_demo) StdoutLine: {'line': b'-- Up-to-date: /home/blizzard/ros2_ws/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo/msg\n'}
+[5.782292] (base_interfaces_demo) StdoutLine: {'line': b'-- Up-to-date: /home/blizzard/ros2_ws/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo/msg/detail\n'}
+[5.782378] (base_interfaces_demo) StdoutLine: {'line': b'-- Installing: /home/blizzard/ros2_ws/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo/msg/detail/student__type_support.cpp\n'}
+[5.782466] (base_interfaces_demo) StdoutLine: {'line': b'-- Installing: /home/blizzard/ros2_ws/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo/msg/detail/student__rosidl_typesupport_introspection_cpp.hpp\n'}
+[5.782611] (base_interfaces_demo) StdoutLine: {'line': b'-- Up-to-date: /home/blizzard/ros2_ws/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo/srv\n'}
+[5.782693] (base_interfaces_demo) StdoutLine: {'line': b'-- Up-to-date: /home/blizzard/ros2_ws/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo/srv/detail\n'}
+[5.782773] (base_interfaces_demo) StdoutLine: {'line': b'-- Installing: /home/blizzard/ros2_ws/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo/srv/detail/add_ints__rosidl_typesupport_introspection_cpp.hpp\n'}
+[5.782853] (base_interfaces_demo) StdoutLine: {'line': b'-- Installing: /home/blizzard/ros2_ws/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo/srv/detail/add_ints__type_support.cpp\n'}
+[5.782935] (base_interfaces_demo) StdoutLine: {'line': b'-- Installing: /home/blizzard/ros2_ws/install/base_interfaces_demo/lib/libbase_interfaces_demo__rosidl_typesupport_introspection_cpp.so\n'}
+[5.783067] (base_interfaces_demo) StdoutLine: {'line': b'-- Set runtime path of "/home/blizzard/ros2_ws/install/base_interfaces_demo/lib/libbase_interfaces_demo__rosidl_typesupport_introspection_cpp.so" to ""\n'}
+[5.783202] (base_interfaces_demo) StdoutLine: {'line': b'-- Installing: /home/blizzard/ros2_ws/install/base_interfaces_demo/lib/libbase_interfaces_demo__rosidl_typesupport_cpp.so\n'}
+[5.783502] (base_interfaces_demo) StdoutLine: {'line': b'-- Set runtime path of "/home/blizzard/ros2_ws/install/base_interfaces_demo/lib/libbase_interfaces_demo__rosidl_typesupport_cpp.so" to ""\n'}
+[5.783609] (base_interfaces_demo) StdoutLine: {'line': b'-- Up-to-date: /home/blizzard/ros2_ws/install/base_interfaces_demo/share/base_interfaces_demo/environment/pythonpath.sh\n'}
+[5.783721] (base_interfaces_demo) StdoutLine: {'line': b'-- Installing: /home/blizzard/ros2_ws/install/base_interfaces_demo/share/base_interfaces_demo/environment/pythonpath.dsv\n'}
+[5.783823] (base_interfaces_demo) StdoutLine: {'line': b'-- Up-to-date: /home/blizzard/ros2_ws/install/base_interfaces_demo/local/lib/python3.10/dist-packages/base_interfaces_demo-0.0.0-py3.10.egg-info\n'}
+[5.783938] (base_interfaces_demo) StdoutLine: {'line': b'-- Installing: /home/blizzard/ros2_ws/install/base_interfaces_demo/local/lib/python3.10/dist-packages/base_interfaces_demo-0.0.0-py3.10.egg-info/SOURCES.txt\n'}
+[5.784107] (base_interfaces_demo) StdoutLine: {'line': b'-- Installing: /home/blizzard/ros2_ws/install/base_interfaces_demo/local/lib/python3.10/dist-packages/base_interfaces_demo-0.0.0-py3.10.egg-info/top_level.txt\n'}
+[5.784248] (base_interfaces_demo) StdoutLine: {'line': b'-- Installing: /home/blizzard/ros2_ws/install/base_interfaces_demo/local/lib/python3.10/dist-packages/base_interfaces_demo-0.0.0-py3.10.egg-info/dependency_links.txt\n'}
+[5.784381] (base_interfaces_demo) StdoutLine: {'line': b'-- Installing: /home/blizzard/ros2_ws/install/base_interfaces_demo/local/lib/python3.10/dist-packages/base_interfaces_demo-0.0.0-py3.10.egg-info/PKG-INFO\n'}
+[5.784512] (base_interfaces_demo) StdoutLine: {'line': b'-- Up-to-date: /home/blizzard/ros2_ws/install/base_interfaces_demo/local/lib/python3.10/dist-packages/base_interfaces_demo\n'}
+[5.784643] (base_interfaces_demo) StdoutLine: {'line': b'-- Installing: /home/blizzard/ros2_ws/install/base_interfaces_demo/local/lib/python3.10/dist-packages/base_interfaces_demo/base_interfaces_demo_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so\n'}
+[5.784759] (base_interfaces_demo) StdoutLine: {'line': b'-- Installing: /home/blizzard/ros2_ws/install/base_interfaces_demo/local/lib/python3.10/dist-packages/base_interfaces_demo/libbase_interfaces_demo__rosidl_generator_py.so\n'}
+[5.784882] (base_interfaces_demo) StdoutLine: {'line': b'-- Up-to-date: /home/blizzard/ros2_ws/install/base_interfaces_demo/local/lib/python3.10/dist-packages/base_interfaces_demo/msg\n'}
+[5.785030] (base_interfaces_demo) StdoutLine: {'line': b'-- Installing: /home/blizzard/ros2_ws/install/base_interfaces_demo/local/lib/python3.10/dist-packages/base_interfaces_demo/msg/_student.py\n'}
+[5.785176] (base_interfaces_demo) StdoutLine: {'line': b'-- Installing: /home/blizzard/ros2_ws/install/base_interfaces_demo/local/lib/python3.10/dist-packages/base_interfaces_demo/msg/_student_s.c\n'}
+[5.785306] (base_interfaces_demo) StdoutLine: {'line': b'-- Installing: /home/blizzard/ros2_ws/install/base_interfaces_demo/local/lib/python3.10/dist-packages/base_interfaces_demo/msg/__init__.py\n'}
+[5.785429] (base_interfaces_demo) StdoutLine: {'line': b'-- Installing: /home/blizzard/ros2_ws/install/base_interfaces_demo/local/lib/python3.10/dist-packages/base_interfaces_demo/_base_interfaces_demo_s.ep.rosidl_typesupport_fastrtps_c.c\n'}
+[5.785557] (base_interfaces_demo) StdoutLine: {'line': b'-- Installing: /home/blizzard/ros2_ws/install/base_interfaces_demo/local/lib/python3.10/dist-packages/base_interfaces_demo/_base_interfaces_demo_s.ep.rosidl_typesupport_introspection_c.c\n'}
+[5.785695] (base_interfaces_demo) StdoutLine: {'line': b'-- Installing: /home/blizzard/ros2_ws/install/base_interfaces_demo/local/lib/python3.10/dist-packages/base_interfaces_demo/_base_interfaces_demo_s.ep.rosidl_typesupport_c.c\n'}
+[5.785854] (base_interfaces_demo) StdoutLine: {'line': b'-- Installing: /home/blizzard/ros2_ws/install/base_interfaces_demo/local/lib/python3.10/dist-packages/base_interfaces_demo/__init__.py\n'}
+[5.786009] (base_interfaces_demo) StdoutLine: {'line': b'-- Installing: /home/blizzard/ros2_ws/install/base_interfaces_demo/local/lib/python3.10/dist-packages/base_interfaces_demo/srv\n'}
+[5.786149] (base_interfaces_demo) StdoutLine: {'line': b'-- Installing: /home/blizzard/ros2_ws/install/base_interfaces_demo/local/lib/python3.10/dist-packages/base_interfaces_demo/srv/_add_ints_s.c\n'}
+[5.786276] (base_interfaces_demo) StdoutLine: {'line': b'-- Installing: /home/blizzard/ros2_ws/install/base_interfaces_demo/local/lib/python3.10/dist-packages/base_interfaces_demo/srv/_add_ints.py\n'}
+[5.786391] (base_interfaces_demo) StdoutLine: {'line': b'-- Installing: /home/blizzard/ros2_ws/install/base_interfaces_demo/local/lib/python3.10/dist-packages/base_interfaces_demo/srv/__init__.py\n'}
+[5.786512] (base_interfaces_demo) StdoutLine: {'line': b'-- Installing: /home/blizzard/ros2_ws/install/base_interfaces_demo/local/lib/python3.10/dist-packages/base_interfaces_demo/base_interfaces_demo_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so\n'}
+[5.786631] (base_interfaces_demo) StdoutLine: {'line': b'-- Installing: /home/blizzard/ros2_ws/install/base_interfaces_demo/local/lib/python3.10/dist-packages/base_interfaces_demo/base_interfaces_demo_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so\n'}
+[5.830813] (-) TimerEvent: {}
+[5.841138] (base_interfaces_demo) StdoutLine: {'line': b"Listing '/home/blizzard/ros2_ws/install/base_interfaces_demo/local/lib/python3.10/dist-packages/base_interfaces_demo'...\n"}
+[5.841427] (base_interfaces_demo) StdoutLine: {'line': b"Compiling '/home/blizzard/ros2_ws/install/base_interfaces_demo/local/lib/python3.10/dist-packages/base_interfaces_demo/__init__.py'...\n"}
+[5.841593] (base_interfaces_demo) StdoutLine: {'line': b"Listing '/home/blizzard/ros2_ws/install/base_interfaces_demo/local/lib/python3.10/dist-packages/base_interfaces_demo/msg'...\n"}
+[5.841737] (base_interfaces_demo) StdoutLine: {'line': b"Compiling '/home/blizzard/ros2_ws/install/base_interfaces_demo/local/lib/python3.10/dist-packages/base_interfaces_demo/msg/__init__.py'...\n"}
+[5.841895] (base_interfaces_demo) StdoutLine: {'line': b"Compiling '/home/blizzard/ros2_ws/install/base_interfaces_demo/local/lib/python3.10/dist-packages/base_interfaces_demo/msg/_student.py'...\n"}
+[5.842052] (base_interfaces_demo) StdoutLine: {'line': b"Listing '/home/blizzard/ros2_ws/install/base_interfaces_demo/local/lib/python3.10/dist-packages/base_interfaces_demo/srv'...\n"}
+[5.842194] (base_interfaces_demo) StdoutLine: {'line': b"Compiling '/home/blizzard/ros2_ws/install/base_interfaces_demo/local/lib/python3.10/dist-packages/base_interfaces_demo/srv/__init__.py'...\n"}
+[5.842330] (base_interfaces_demo) StdoutLine: {'line': b"Compiling '/home/blizzard/ros2_ws/install/base_interfaces_demo/local/lib/python3.10/dist-packages/base_interfaces_demo/srv/_add_ints.py'...\n"}
+[5.849460] (base_interfaces_demo) StdoutLine: {'line': b'-- Installing: /home/blizzard/ros2_ws/install/base_interfaces_demo/local/lib/python3.10/dist-packages/base_interfaces_demo/base_interfaces_demo_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so\n'}
+[5.849799] (base_interfaces_demo) StdoutLine: {'line': b'-- Set runtime path of "/home/blizzard/ros2_ws/install/base_interfaces_demo/local/lib/python3.10/dist-packages/base_interfaces_demo/base_interfaces_demo_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so" to ""\n'}
+[5.850013] (base_interfaces_demo) StdoutLine: {'line': b'-- Installing: /home/blizzard/ros2_ws/install/base_interfaces_demo/local/lib/python3.10/dist-packages/base_interfaces_demo/base_interfaces_demo_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so\n'}
+[5.850333] (base_interfaces_demo) StdoutLine: {'line': b'-- Set runtime path of "/home/blizzard/ros2_ws/install/base_interfaces_demo/local/lib/python3.10/dist-packages/base_interfaces_demo/base_interfaces_demo_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so" to ""\n'}
+[5.850552] (base_interfaces_demo) StdoutLine: {'line': b'-- Installing: /home/blizzard/ros2_ws/install/base_interfaces_demo/local/lib/python3.10/dist-packages/base_interfaces_demo/base_interfaces_demo_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so\n'}
+[5.850901] (base_interfaces_demo) StdoutLine: {'line': b'-- Set runtime path of "/home/blizzard/ros2_ws/install/base_interfaces_demo/local/lib/python3.10/dist-packages/base_interfaces_demo/base_interfaces_demo_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so" to ""\n'}
+[5.851145] (base_interfaces_demo) StdoutLine: {'line': b'-- Installing: /home/blizzard/ros2_ws/install/base_interfaces_demo/lib/libbase_interfaces_demo__rosidl_generator_py.so\n'}
+[5.851516] (base_interfaces_demo) StdoutLine: {'line': b'-- Set runtime path of "/home/blizzard/ros2_ws/install/base_interfaces_demo/lib/libbase_interfaces_demo__rosidl_generator_py.so" to ""\n'}
+[5.851717] (base_interfaces_demo) StdoutLine: {'line': b'-- Up-to-date: /home/blizzard/ros2_ws/install/base_interfaces_demo/share/base_interfaces_demo/msg/Student.idl\n'}
+[5.851915] (base_interfaces_demo) StdoutLine: {'line': b'-- Installing: /home/blizzard/ros2_ws/install/base_interfaces_demo/share/base_interfaces_demo/srv/AddInts.idl\n'}
+[5.852140] (base_interfaces_demo) StdoutLine: {'line': b'-- Up-to-date: /home/blizzard/ros2_ws/install/base_interfaces_demo/share/base_interfaces_demo/msg/Student.msg\n'}
+[5.852289] (base_interfaces_demo) StdoutLine: {'line': b'-- Installing: /home/blizzard/ros2_ws/install/base_interfaces_demo/share/base_interfaces_demo/srv/AddInts.srv\n'}
+[5.852428] (base_interfaces_demo) StdoutLine: {'line': b'-- Installing: /home/blizzard/ros2_ws/install/base_interfaces_demo/share/base_interfaces_demo/srv/AddInts_Request.msg\n'}
+[5.852630] (base_interfaces_demo) StdoutLine: {'line': b'-- Installing: /home/blizzard/ros2_ws/install/base_interfaces_demo/share/base_interfaces_demo/srv/AddInts_Response.msg\n'}
+[5.852860] (base_interfaces_demo) StdoutLine: {'line': b'-- Up-to-date: /home/blizzard/ros2_ws/install/base_interfaces_demo/share/ament_index/resource_index/package_run_dependencies/base_interfaces_demo\n'}
+[5.853065] (base_interfaces_demo) StdoutLine: {'line': b'-- Installing: /home/blizzard/ros2_ws/install/base_interfaces_demo/share/ament_index/resource_index/parent_prefix_path/base_interfaces_demo\n'}
+[5.853217] (base_interfaces_demo) StdoutLine: {'line': b'-- Up-to-date: /home/blizzard/ros2_ws/install/base_interfaces_demo/share/base_interfaces_demo/environment/ament_prefix_path.sh\n'}
+[5.853361] (base_interfaces_demo) StdoutLine: {'line': b'-- Installing: /home/blizzard/ros2_ws/install/base_interfaces_demo/share/base_interfaces_demo/environment/ament_prefix_path.dsv\n'}
+[5.853502] (base_interfaces_demo) StdoutLine: {'line': b'-- Up-to-date: /home/blizzard/ros2_ws/install/base_interfaces_demo/share/base_interfaces_demo/environment/path.sh\n'}
+[5.853641] (base_interfaces_demo) StdoutLine: {'line': b'-- Installing: /home/blizzard/ros2_ws/install/base_interfaces_demo/share/base_interfaces_demo/environment/path.dsv\n'}
+[5.853827] (base_interfaces_demo) StdoutLine: {'line': b'-- Up-to-date: /home/blizzard/ros2_ws/install/base_interfaces_demo/share/base_interfaces_demo/local_setup.bash\n'}
+[5.854107] (base_interfaces_demo) StdoutLine: {'line': b'-- Up-to-date: /home/blizzard/ros2_ws/install/base_interfaces_demo/share/base_interfaces_demo/local_setup.sh\n'}
+[5.854266] (base_interfaces_demo) StdoutLine: {'line': b'-- Up-to-date: /home/blizzard/ros2_ws/install/base_interfaces_demo/share/base_interfaces_demo/local_setup.zsh\n'}
+[5.854643] (base_interfaces_demo) StdoutLine: {'line': b'-- Installing: /home/blizzard/ros2_ws/install/base_interfaces_demo/share/base_interfaces_demo/local_setup.dsv\n'}
+[5.854869] (base_interfaces_demo) StdoutLine: {'line': b'-- Installing: /home/blizzard/ros2_ws/install/base_interfaces_demo/share/base_interfaces_demo/package.dsv\n'}
+[5.855063] (base_interfaces_demo) StdoutLine: {'line': b'-- Up-to-date: /home/blizzard/ros2_ws/install/base_interfaces_demo/share/ament_index/resource_index/packages/base_interfaces_demo\n'}
+[5.855178] (base_interfaces_demo) StdoutLine: {'line': b'-- Up-to-date: /home/blizzard/ros2_ws/install/base_interfaces_demo/share/base_interfaces_demo/cmake/export_base_interfaces_demo__rosidl_generator_cExport.cmake\n'}
+[5.855279] (base_interfaces_demo) StdoutLine: {'line': b'-- Up-to-date: /home/blizzard/ros2_ws/install/base_interfaces_demo/share/base_interfaces_demo/cmake/export_base_interfaces_demo__rosidl_generator_cExport-noconfig.cmake\n'}
+[5.855376] (base_interfaces_demo) StdoutLine: {'line': b'-- Up-to-date: /home/blizzard/ros2_ws/install/base_interfaces_demo/share/base_interfaces_demo/cmake/export_base_interfaces_demo__rosidl_typesupport_fastrtps_cExport.cmake\n'}
+[5.855568] (base_interfaces_demo) StdoutLine: {'line': b'-- Up-to-date: /home/blizzard/ros2_ws/install/base_interfaces_demo/share/base_interfaces_demo/cmake/export_base_interfaces_demo__rosidl_typesupport_fastrtps_cExport-noconfig.cmake\n'}
+[5.855653] (base_interfaces_demo) StdoutLine: {'line': b'-- Up-to-date: /home/blizzard/ros2_ws/install/base_interfaces_demo/share/base_interfaces_demo/cmake/base_interfaces_demo__rosidl_typesupport_introspection_cExport.cmake\n'}
+[5.855742] (base_interfaces_demo) StdoutLine: {'line': b'-- Up-to-date: /home/blizzard/ros2_ws/install/base_interfaces_demo/share/base_interfaces_demo/cmake/base_interfaces_demo__rosidl_typesupport_introspection_cExport-noconfig.cmake\n'}
+[5.855836] (base_interfaces_demo) StdoutLine: {'line': b'-- Up-to-date: /home/blizzard/ros2_ws/install/base_interfaces_demo/share/base_interfaces_demo/cmake/base_interfaces_demo__rosidl_typesupport_cExport.cmake\n'}
+[5.855932] (base_interfaces_demo) StdoutLine: {'line': b'-- Up-to-date: /home/blizzard/ros2_ws/install/base_interfaces_demo/share/base_interfaces_demo/cmake/base_interfaces_demo__rosidl_typesupport_cExport-noconfig.cmake\n'}
+[5.856119] (base_interfaces_demo) StdoutLine: {'line': b'-- Up-to-date: /home/blizzard/ros2_ws/install/base_interfaces_demo/share/base_interfaces_demo/cmake/export_base_interfaces_demo__rosidl_generator_cppExport.cmake\n'}
+[5.856226] (base_interfaces_demo) StdoutLine: {'line': b'-- Up-to-date: /home/blizzard/ros2_ws/install/base_interfaces_demo/share/base_interfaces_demo/cmake/export_base_interfaces_demo__rosidl_typesupport_fastrtps_cppExport.cmake\n'}
+[5.856318] (base_interfaces_demo) StdoutLine: {'line': b'-- Up-to-date: /home/blizzard/ros2_ws/install/base_interfaces_demo/share/base_interfaces_demo/cmake/export_base_interfaces_demo__rosidl_typesupport_fastrtps_cppExport-noconfig.cmake\n'}
+[5.856405] (base_interfaces_demo) StdoutLine: {'line': b'-- Up-to-date: /home/blizzard/ros2_ws/install/base_interfaces_demo/share/base_interfaces_demo/cmake/base_interfaces_demo__rosidl_typesupport_introspection_cppExport.cmake\n'}
+[5.856491] (base_interfaces_demo) StdoutLine: {'line': b'-- Up-to-date: /home/blizzard/ros2_ws/install/base_interfaces_demo/share/base_interfaces_demo/cmake/base_interfaces_demo__rosidl_typesupport_introspection_cppExport-noconfig.cmake\n'}
+[5.856577] (base_interfaces_demo) StdoutLine: {'line': b'-- Up-to-date: /home/blizzard/ros2_ws/install/base_interfaces_demo/share/base_interfaces_demo/cmake/base_interfaces_demo__rosidl_typesupport_cppExport.cmake\n'}
+[5.856663] (base_interfaces_demo) StdoutLine: {'line': b'-- Up-to-date: /home/blizzard/ros2_ws/install/base_interfaces_demo/share/base_interfaces_demo/cmake/base_interfaces_demo__rosidl_typesupport_cppExport-noconfig.cmake\n'}
+[5.856761] (base_interfaces_demo) StdoutLine: {'line': b'-- Up-to-date: /home/blizzard/ros2_ws/install/base_interfaces_demo/share/base_interfaces_demo/cmake/export_base_interfaces_demo__rosidl_generator_pyExport.cmake\n'}
+[5.856923] (base_interfaces_demo) StdoutLine: {'line': b'-- Up-to-date: /home/blizzard/ros2_ws/install/base_interfaces_demo/share/base_interfaces_demo/cmake/export_base_interfaces_demo__rosidl_generator_pyExport-noconfig.cmake\n'}
+[5.857048] (base_interfaces_demo) StdoutLine: {'line': b'-- Installing: /home/blizzard/ros2_ws/install/base_interfaces_demo/share/base_interfaces_demo/cmake/rosidl_cmake-extras.cmake\n'}
+[5.857166] (base_interfaces_demo) StdoutLine: {'line': b'-- Up-to-date: /home/blizzard/ros2_ws/install/base_interfaces_demo/share/base_interfaces_demo/cmake/ament_cmake_export_include_directories-extras.cmake\n'}
+[5.857295] (base_interfaces_demo) StdoutLine: {'line': b'-- Up-to-date: /home/blizzard/ros2_ws/install/base_interfaces_demo/share/base_interfaces_demo/cmake/ament_cmake_export_libraries-extras.cmake\n'}
+[5.857436] (base_interfaces_demo) StdoutLine: {'line': b'-- Up-to-date: /home/blizzard/ros2_ws/install/base_interfaces_demo/share/base_interfaces_demo/cmake/ament_cmake_export_targets-extras.cmake\n'}
+[5.857592] (base_interfaces_demo) StdoutLine: {'line': b'-- Up-to-date: /home/blizzard/ros2_ws/install/base_interfaces_demo/share/base_interfaces_demo/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake\n'}
+[5.857732] (base_interfaces_demo) StdoutLine: {'line': b'-- Up-to-date: /home/blizzard/ros2_ws/install/base_interfaces_demo/share/base_interfaces_demo/cmake/ament_cmake_export_dependencies-extras.cmake\n'}
+[5.857871] (base_interfaces_demo) StdoutLine: {'line': b'-- Up-to-date: /home/blizzard/ros2_ws/install/base_interfaces_demo/share/base_interfaces_demo/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake\n'}
+[5.858026] (base_interfaces_demo) StdoutLine: {'line': b'-- Up-to-date: /home/blizzard/ros2_ws/install/base_interfaces_demo/share/base_interfaces_demo/cmake/base_interfaces_demoConfig.cmake\n'}
+[5.858186] (base_interfaces_demo) StdoutLine: {'line': b'-- Up-to-date: /home/blizzard/ros2_ws/install/base_interfaces_demo/share/base_interfaces_demo/cmake/base_interfaces_demoConfig-version.cmake\n'}
+[5.858289] (base_interfaces_demo) StdoutLine: {'line': b'-- Up-to-date: /home/blizzard/ros2_ws/install/base_interfaces_demo/share/base_interfaces_demo/package.xml\n'}
+[5.859341] (base_interfaces_demo) CommandEnded: {'returncode': 0}
+[5.888263] (base_interfaces_demo) JobEnded: {'identifier': 'base_interfaces_demo', 'rc': 0}
+[5.889176] (-) EventReactorShutdown: {}
