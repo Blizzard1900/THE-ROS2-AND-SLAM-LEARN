@@ -1,0 +1,55 @@
+cd ~/ros2_ws/src/wpr_simulation2/scripts
+./install_for_humble.sh
+
+cd ~/ros2_ws
+colcon build --symlink-install
+
+cd ~/ros2_ws
+colcon build --symlink-install
+
+ros2 launch wpr_simulation2 wpb_simple.launch.py 
+
+
+
+"/opt/ros/humble/include/**" # path of ros2
+
+# 1. creat a new software package
+ros2 pkg create ssr_pkg --build-type ament_cmake \
+  --dependencies rclpy rclcpp std_msgs  # creat in ROS2 humble and add needs
+
+# 2. in pks's src folder create a node cpp file
+
+# 3. include ROS2 files like head files
+
+# 4. rclcpp::init(); to init;
+
+# 5. "while(rclcpp::ok)" replace "while(true)";
+
+# 7. link files in CMakeLists.txt
+
+# 8. complie
+
+ros2 run ssr_pkg chao_node # run ssr_pkg's chao_node
+
+ros2 topic  echo xxx # display your meessage in subscriber
+ros2 topic list     ## check topic list
+ros2 topic hz xxx   ## xxx is the name of topic
+
+# if cout Chinese characters, it will not work should setlocale(LC_ALL, "zh_CN.UTF-8");
+
+# a node shared_ptr
+std::shared_ptr<rclcpp::Node> node = rclcpp::Node::make_shared("ma_node");
+
+# a subscriber using String type
+rclcpp::Subscription<std_msgs::msg::String>::SharedPtr sub = 
+        node->create_subscription<std_msgs::msg::String>(
+          "chat_group", 10, chao_callback);
+
+# rqt_graph show realate of topics subscriber and publisher
+
+rclcpp::spin_some(node); # this will call the callback function when a message is received
+
+loop_rate(10); # rated fun to 10hz
+
+ros2 run turtlesim turtlesim_node --ros-args --remap __ns:=/t1
+# /t1/turtlesim is this node name
